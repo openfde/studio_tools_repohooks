@@ -1,0 +1,78 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "37da1565_1749fe31",
+        "filename": "README.md",
+        "patchSetId": 4
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1086749
+      },
+      "writtenOn": "2016-03-09T20:46:54Z",
+      "side": 1,
+      "message": "Can this be run without calling \"repo upload\"? If yes, can we add a comment about how to run it.",
+      "revId": "82619cffe491cf7c85ad9f20a199e2e421c6b6be",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "37da1565_b78a2a9a",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1086749
+      },
+      "writtenOn": "2016-03-09T20:46:54Z",
+      "side": 1,
+      "message": "Should we send people to the README directly? Or will this show up as that once this CL lands.",
+      "range": {
+        "startLine": 50,
+        "startChar": 17,
+        "endLine": 50,
+        "endChar": 75
+      },
+      "revId": "82619cffe491cf7c85ad9f20a199e2e421c6b6be",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "37da1565_97e16e4b",
+        "filename": "pylintrc",
+        "patchSetId": 4
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1086749
+      },
+      "writtenOn": "2016-03-09T20:46:54Z",
+      "side": 1,
+      "message": "Can we use spaces here instead of tabs?",
+      "revId": "82619cffe491cf7c85ad9f20a199e2e421c6b6be",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "37da1565_f7d2f279",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 114,
+      "author": {
+        "id": 1086749
+      },
+      "writtenOn": "2016-03-09T20:46:54Z",
+      "side": 1,
+      "message": "Where does cpplint.py live?",
+      "revId": "82619cffe491cf7c85ad9f20a199e2e421c6b6be",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
