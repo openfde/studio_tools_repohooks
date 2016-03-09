@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "374855fd_9e4dfd14",
+        "filename": "README.md",
+        "patchSetId": 4
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-03-09T20:56:14Z",
+      "side": 1,
+      "message": "that was the intention.  lemme double check \u0026 update the docs.",
+      "parentUuid": "37da1565_1749fe31",
+      "revId": "82619cffe491cf7c85ad9f20a199e2e421c6b6be",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "37da1565_b78a2a9a",
         "filename": "pre-upload.py",
         "patchSetId": 4
@@ -30,6 +48,30 @@
       "writtenOn": "2016-03-09T20:46:54Z",
       "side": 1,
       "message": "Should we send people to the README directly? Or will this show up as that once this CL lands.",
+      "range": {
+        "startLine": 50,
+        "startChar": 17,
+        "endLine": 50,
+        "endChar": 75
+      },
+      "revId": "82619cffe491cf7c85ad9f20a199e2e421c6b6be",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "374855fd_5e68d564",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-03-09T20:56:14Z",
+      "side": 1,
+      "message": "README.md will show up there once it\u0027s been committed",
+      "parentUuid": "37da1565_b78a2a9a",
       "range": {
         "startLine": 50,
         "startChar": 17,
@@ -59,6 +101,24 @@
     },
     {
       "key": {
+        "uuid": "374855fd_7e659189",
+        "filename": "pylintrc",
+        "patchSetId": 4
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-03-09T20:56:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "37da1565_97e16e4b",
+      "revId": "82619cffe491cf7c85ad9f20a199e2e421c6b6be",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "37da1565_f7d2f279",
         "filename": "rh/hooks.py",
         "patchSetId": 4
@@ -70,6 +130,24 @@
       "writtenOn": "2016-03-09T20:46:54Z",
       "side": 1,
       "message": "Where does cpplint.py live?",
+      "revId": "82619cffe491cf7c85ad9f20a199e2e421c6b6be",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "374855fd_1e624d83",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 114,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-03-09T20:56:14Z",
+      "side": 1,
+      "message": "for now, $PATH.  we\u0027ll want to internalize most, if not all, of our linters into external/ and such.  but cpplint is very hairy (google3/Chromium forks if not more) and i don\u0027t want to hold things up trying to square that away.",
+      "parentUuid": "37da1565_f7d2f279",
       "revId": "82619cffe491cf7c85ad9f20a199e2e421c6b6be",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
