@@ -1,0 +1,302 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "37da1565_fd82d3f3",
+        "filename": "README.md",
+        "patchSetId": 5
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1076778
+      },
+      "writtenOn": "2016-03-10T02:23:04Z",
+      "side": 1,
+      "message": "Just to be clear here... this is an example name that you can set for the script, and can be an arbitrary value?  And isn\u0027t actually supposed to be set to \"name\" in the .cfg?  i.e. the hook isn\u0027t reliant on some field called \"name\" being set in the .cfg.  As an example, this might be more clear with real-ish values for this field rather than generics, like:\n\nmy_script_name \u003d my_script.sh --arg1 value",
+      "range": {
+        "startLine": 31,
+        "startChar": 0,
+        "endLine": 31,
+        "endChar": 4
+      },
+      "revId": "448fa6a5b83f28cb32253bc460070a4fef132f11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "37da1565_5d29e7ce",
+        "filename": "README.md",
+        "patchSetId": 5
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1076778
+      },
+      "writtenOn": "2016-03-10T02:23:04Z",
+      "side": 1,
+      "message": "sp: completely",
+      "range": {
+        "startLine": 58,
+        "startChar": 24,
+        "endLine": 58,
+        "endChar": 33
+      },
+      "revId": "448fa6a5b83f28cb32253bc460070a4fef132f11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "37da1565_5d5b275b",
+        "filename": "README.md",
+        "patchSetId": 5
+      },
+      "lineNbr": 88,
+      "author": {
+        "id": 1076778
+      },
+      "writtenOn": "2016-03-10T02:23:04Z",
+      "side": 1,
+      "message": "nit: this looks syntactically odd to me, I don\u0027t think normally the \u0027U\u0027 should be capitalized after an \"i.e.\" or \"e.g.\".  It also might be better looking if it was changed to a comma, with lowercase: \"Quoting is handled naturally, i.e. use ...\"",
+      "range": {
+        "startLine": 88,
+        "startChar": 28,
+        "endLine": 88,
+        "endChar": 37
+      },
+      "revId": "448fa6a5b83f28cb32253bc460070a4fef132f11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "37da1565_9debcf9a",
+        "filename": "pre-upload.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1076778
+      },
+      "writtenOn": "2016-03-10T02:23:04Z",
+      "side": 1,
+      "message": "nit: period at end.",
+      "revId": "448fa6a5b83f28cb32253bc460070a4fef132f11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "37da1565_ddb397c8",
+        "filename": "pre-upload.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 63,
+      "author": {
+        "id": 1076778
+      },
+      "writtenOn": "2016-03-10T02:23:04Z",
+      "side": 1,
+      "message": "nit: All the other docstrings in this file start the description with a capital letter and put a period at the end.  Would be nice to remain consistent.",
+      "range": {
+        "startLine": 60,
+        "startChar": 6,
+        "endLine": 63,
+        "endChar": 46
+      },
+      "revId": "448fa6a5b83f28cb32253bc460070a4fef132f11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "37da1565_bdcfab2a",
+        "filename": "pre-upload.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1076778
+      },
+      "writtenOn": "2016-03-10T02:23:04Z",
+      "side": 1,
+      "message": "Is this argument necessary?  Doesn\u0027t seem to be used, if its needed for prototype compatibility with some other code, perhaps it should be named _unused_ so that running pylint on itself wouldn\u0027t raise the unused variable warning.  At the least, if its not used it should probably mention why in the docstring.  Also, should it have the underscore prepended to the variable name?  Only naming convention I\u0027m familiar with that is for internal class variables, not for function variables.",
+      "range": {
+        "startLine": 93,
+        "startChar": 23,
+        "endLine": 93,
+        "endChar": 31
+      },
+      "revId": "448fa6a5b83f28cb32253bc460070a4fef132f11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "37da1565_9dd4efbb",
+        "filename": "pre-upload.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 99,
+      "author": {
+        "id": 1076778
+      },
+      "writtenOn": "2016-03-10T02:23:04Z",
+      "side": 1,
+      "message": "nit: match the argument name \u0027_project\u0027",
+      "range": {
+        "startLine": 99,
+        "startChar": 6,
+        "endLine": 99,
+        "endChar": 13
+      },
+      "revId": "448fa6a5b83f28cb32253bc460070a4fef132f11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "37da1565_1d6b5fc0",
+        "filename": "pre-upload.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 122,
+      "author": {
+        "id": 1076778
+      },
+      "writtenOn": "2016-03-10T02:23:04Z",
+      "side": 1,
+      "message": "I guess I\u0027m not fully opposed to this, but it seems odd for a function to return True when there are errors, and False when everything went fine.",
+      "range": {
+        "startLine": 122,
+        "startChar": 6,
+        "endLine": 122,
+        "endChar": 77
+      },
+      "revId": "448fa6a5b83f28cb32253bc460070a4fef132f11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "37da1565_fd4ad354",
+        "filename": "pre-upload.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 141,
+      "author": {
+        "id": 1076778
+      },
+      "writtenOn": "2016-03-10T02:23:04Z",
+      "side": 1,
+      "message": "nit: Capital \u0027Hooks\u0027 and period at end.",
+      "range": {
+        "startLine": 141,
+        "startChar": 6,
+        "endLine": 141,
+        "endChar": 60
+      },
+      "revId": "448fa6a5b83f28cb32253bc460070a4fef132f11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "37da1565_fde4138d",
+        "filename": "pre-upload.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 204,
+      "author": {
+        "id": 1076778
+      },
+      "writtenOn": "2016-03-10T02:23:04Z",
+      "side": 1,
+      "message": "nit: Super nitpicky, don\u0027t actually have to fix this one.  But the OCD side of me wants to point out that the functions above uses the variable \u0027error_found\u0027 while this function and the ones below use \u0027found_error\u0027.",
+      "range": {
+        "startLine": 204,
+        "startChar": 4,
+        "endLine": 204,
+        "endChar": 15
+      },
+      "revId": "448fa6a5b83f28cb32253bc460070a4fef132f11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "37da1565_bdee8b69",
+        "filename": "pre-upload.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 236,
+      "author": {
+        "id": 1076778
+      },
+      "writtenOn": "2016-03-10T02:23:04Z",
+      "side": 1,
+      "message": "nit: period at end.",
+      "revId": "448fa6a5b83f28cb32253bc460070a4fef132f11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "37da1565_1d17df24",
+        "filename": "pre-upload.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 257,
+      "author": {
+        "id": 1076778
+      },
+      "writtenOn": "2016-03-10T02:23:04Z",
+      "side": 1,
+      "message": "sp: normalize",
+      "range": {
+        "startLine": 257,
+        "startChar": 12,
+        "endLine": 257,
+        "endChar": 21
+      },
+      "revId": "448fa6a5b83f28cb32253bc460070a4fef132f11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "37da1565_5dc447b2",
+        "filename": "rh/hooks.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1076778
+      },
+      "writtenOn": "2016-03-10T02:23:04Z",
+      "side": 1,
+      "message": "nit: period at end.",
+      "revId": "448fa6a5b83f28cb32253bc460070a4fef132f11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "37da1565_1dcebfd2",
+        "filename": "rh/hooks.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1076778
+      },
+      "writtenOn": "2016-03-10T02:23:04Z",
+      "side": 1,
+      "message": "nit: period at end, capitalization at beginning.",
+      "revId": "448fa6a5b83f28cb32253bc460070a4fef132f11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
