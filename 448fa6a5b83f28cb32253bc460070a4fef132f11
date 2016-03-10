@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "374855fd_9e7bbd01",
+        "filename": "README.md",
+        "patchSetId": 5
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-03-10T02:54:13Z",
+      "side": 1,
+      "message": "i\u0027ll clarify that this field is largely arbitrary",
+      "parentUuid": "37da1565_fd82d3f3",
+      "range": {
+        "startLine": 31,
+        "startChar": 0,
+        "endLine": 31,
+        "endChar": 4
+      },
+      "revId": "448fa6a5b83f28cb32253bc460070a4fef132f11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "37da1565_5d29e7ce",
         "filename": "README.md",
         "patchSetId": 5
@@ -36,6 +60,30 @@
       "writtenOn": "2016-03-10T02:23:04Z",
       "side": 1,
       "message": "sp: completely",
+      "range": {
+        "startLine": 58,
+        "startChar": 24,
+        "endLine": 58,
+        "endChar": 33
+      },
+      "revId": "448fa6a5b83f28cb32253bc460070a4fef132f11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "374855fd_be80f921",
+        "filename": "README.md",
+        "patchSetId": 5
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-03-10T02:54:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "37da1565_5d29e7ce",
       "range": {
         "startLine": 58,
         "startChar": 24,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "374855fd_5e769517",
+        "filename": "README.md",
+        "patchSetId": 5
+      },
+      "lineNbr": 88,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-03-10T02:54:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "37da1565_5d5b275b",
+      "range": {
+        "startLine": 88,
+        "startChar": 28,
+        "endLine": 88,
+        "endChar": 37
+      },
+      "revId": "448fa6a5b83f28cb32253bc460070a4fef132f11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "37da1565_9debcf9a",
         "filename": "pre-upload.py",
         "patchSetId": 5
@@ -88,6 +160,24 @@
     },
     {
       "key": {
+        "uuid": "374855fd_7e735126",
+        "filename": "pre-upload.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-03-10T02:54:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "37da1565_9debcf9a",
+      "revId": "448fa6a5b83f28cb32253bc460070a4fef132f11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "37da1565_ddb397c8",
         "filename": "pre-upload.py",
         "patchSetId": 5
@@ -99,6 +189,30 @@
       "writtenOn": "2016-03-10T02:23:04Z",
       "side": 1,
       "message": "nit: All the other docstrings in this file start the description with a capital letter and put a period at the end.  Would be nice to remain consistent.",
+      "range": {
+        "startLine": 60,
+        "startChar": 6,
+        "endLine": 63,
+        "endChar": 46
+      },
+      "revId": "448fa6a5b83f28cb32253bc460070a4fef132f11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "374855fd_1e700d17",
+        "filename": "pre-upload.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 63,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-03-10T02:54:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "37da1565_ddb397c8",
       "range": {
         "startLine": 60,
         "startChar": 6,
@@ -134,6 +248,30 @@
     },
     {
       "key": {
+        "uuid": "374855fd_e194a05f",
+        "filename": "pre-upload.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-03-10T02:54:13Z",
+      "side": 1,
+      "message": "this was in the old code and it made sense there where the pre-upload code had project-specific information encoded in it.  it doesn\u0027t make sense in this implementation (where we won\u0027t have any project-specific details to begin with), so i can punt it.\n\nwe don\u0027t need \"unused_\" as a prefix ... that\u0027s what the \"_\" does and our pylint settings do.  we\u0027ve long used this convention in CrOS.",
+      "parentUuid": "37da1565_bdcfab2a",
+      "range": {
+        "startLine": 93,
+        "startChar": 23,
+        "endLine": 93,
+        "endChar": 31
+      },
+      "revId": "448fa6a5b83f28cb32253bc460070a4fef132f11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "37da1565_9dd4efbb",
         "filename": "pre-upload.py",
         "patchSetId": 5
@@ -145,6 +283,30 @@
       "writtenOn": "2016-03-10T02:23:04Z",
       "side": 1,
       "message": "nit: match the argument name \u0027_project\u0027",
+      "range": {
+        "startLine": 99,
+        "startChar": 6,
+        "endLine": 99,
+        "endChar": 13
+      },
+      "revId": "448fa6a5b83f28cb32253bc460070a4fef132f11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "374855fd_3e6dc941",
+        "filename": "pre-upload.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 99,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-03-10T02:54:13Z",
+      "side": 1,
+      "message": "the _ is used to indicate it\u0027s unused, but we don\u0027t place that marker in the docstrings",
+      "parentUuid": "37da1565_9dd4efbb",
       "range": {
         "startLine": 99,
         "startChar": 6,
@@ -180,6 +342,30 @@
     },
     {
       "key": {
+        "uuid": "374855fd_019aec8a",
+        "filename": "pre-upload.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 122,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-03-10T02:54:13Z",
+      "side": 1,
+      "message": "i don\u0027t feel strongly either way",
+      "parentUuid": "37da1565_1d6b5fc0",
+      "range": {
+        "startLine": 122,
+        "startChar": 6,
+        "endLine": 122,
+        "endChar": 77
+      },
+      "revId": "448fa6a5b83f28cb32253bc460070a4fef132f11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "37da1565_fd4ad354",
         "filename": "pre-upload.py",
         "patchSetId": 5
@@ -191,6 +377,30 @@
       "writtenOn": "2016-03-10T02:23:04Z",
       "side": 1,
       "message": "nit: Capital \u0027Hooks\u0027 and period at end.",
+      "range": {
+        "startLine": 141,
+        "startChar": 6,
+        "endLine": 141,
+        "endChar": 60
+      },
+      "revId": "448fa6a5b83f28cb32253bc460070a4fef132f11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "374855fd_a19e987b",
+        "filename": "pre-upload.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 141,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-03-10T02:54:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "37da1565_fd4ad354",
       "range": {
         "startLine": 141,
         "startChar": 6,
@@ -226,6 +436,30 @@
     },
     {
       "key": {
+        "uuid": "374855fd_c1a3a4c8",
+        "filename": "pre-upload.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 204,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-03-10T02:54:13Z",
+      "side": 1,
+      "message": "it\u0027s been fixed now that the return values have changed",
+      "parentUuid": "37da1565_fde4138d",
+      "range": {
+        "startLine": 204,
+        "startChar": 4,
+        "endLine": 204,
+        "endChar": 15
+      },
+      "revId": "448fa6a5b83f28cb32253bc460070a4fef132f11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "37da1565_bdee8b69",
         "filename": "pre-upload.py",
         "patchSetId": 5
@@ -237,6 +471,24 @@
       "writtenOn": "2016-03-10T02:23:04Z",
       "side": 1,
       "message": "nit: period at end.",
+      "revId": "448fa6a5b83f28cb32253bc460070a4fef132f11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "374855fd_61a970a8",
+        "filename": "pre-upload.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 236,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-03-10T02:54:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "37da1565_bdee8b69",
       "revId": "448fa6a5b83f28cb32253bc460070a4fef132f11",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -266,6 +518,30 @@
     },
     {
       "key": {
+        "uuid": "374855fd_81a6fcd5",
+        "filename": "pre-upload.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 257,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-03-10T02:54:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "37da1565_1d17df24",
+      "range": {
+        "startLine": 257,
+        "startChar": 12,
+        "endLine": 257,
+        "endChar": 21
+      },
+      "revId": "448fa6a5b83f28cb32253bc460070a4fef132f11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "37da1565_5dc447b2",
         "filename": "rh/hooks.py",
         "patchSetId": 5
@@ -283,6 +559,24 @@
     },
     {
       "key": {
+        "uuid": "374855fd_21b36816",
+        "filename": "rh/hooks.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-03-10T02:54:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "37da1565_5dc447b2",
+      "revId": "448fa6a5b83f28cb32253bc460070a4fef132f11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "37da1565_1dcebfd2",
         "filename": "rh/hooks.py",
         "patchSetId": 5
@@ -294,6 +588,24 @@
       "writtenOn": "2016-03-10T02:23:04Z",
       "side": 1,
       "message": "nit: period at end, capitalization at beginning.",
+      "revId": "448fa6a5b83f28cb32253bc460070a4fef132f11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "374855fd_41b0f406",
+        "filename": "rh/hooks.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-03-10T02:54:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "37da1565_1dcebfd2",
       "revId": "448fa6a5b83f28cb32253bc460070a4fef132f11",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
