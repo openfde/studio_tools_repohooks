@@ -296,6 +296,30 @@
     },
     {
       "key": {
+        "uuid": "374855fd_a15458f4",
+        "filename": "pre-upload.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-03-10T21:17:42Z",
+      "side": 1,
+      "message": "most people don\u0027t want to read/learn pylintrc ;).  this code is pylint clean too since it has that presubmit enabled for this repo.",
+      "parentUuid": "b7ae05f8_5223d4ed",
+      "range": {
+        "startLine": 93,
+        "startChar": 23,
+        "endLine": 93,
+        "endChar": 31
+      },
+      "revId": "448fa6a5b83f28cb32253bc460070a4fef132f11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "37da1565_9dd4efbb",
         "filename": "pre-upload.py",
         "patchSetId": 5
