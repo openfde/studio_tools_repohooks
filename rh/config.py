@@ -96,6 +96,9 @@ class PreSubmitConfig(object):
     BUILTIN_HOOKS_SECTION = 'Builtin Hooks'
     BUILTIN_HOOKS_OPTIONS_SECTION = 'Builtin Hooks Options'
 
+    # Set of ignored hook sections, used by legacy ChromeOS PRESUBMIT.cfg files.
+    IGNORED_HOOKS_SECTIONS = set(('Hook Overrides',))
+
     def __init__(self, path=''):
         """Initialize.
 
@@ -153,8 +156,11 @@ class PreSubmitConfig(object):
             self.BUILTIN_HOOKS_SECTION,
             self.BUILTIN_HOOKS_OPTIONS_SECTION,
         ))
-        bad_sections = set(config.sections()) - valid_sections
-        if bad_sections:
+        possibly_ignored_sections = set(config.sections()) - valid_sections
+        bad_sections = possibly_ignored_sections - self.IGNORED_HOOKS_SECTIONS
+        if possibly_ignored_sections and not bad_sections:
+            print('Ignored sections: %s' % possibly_ignored_sections)
+        elif bad_sections:
             raise ValidationError('%s: unknown sections: %s' %
                                   (self.path, bad_sections))
 
