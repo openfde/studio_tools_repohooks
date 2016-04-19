@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "684110d7_7f77cfd6",
+        "filename": "pylint.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-04-19T22:59:08Z",
+      "side": 1,
+      "message": "if we\u0027re going to expose a subset of the pylint interface, maybe composing this array on the fly is better ?\n\n cmd \u003d [\u0027pylint\u0027, \u0027--rcfile\u0027, pylintrc] + opts.files\n if opts.init_hook:\n   cmd +\u003d [\u0027--init-hook\u0027, opts.init_hook]",
+      "revId": "949582abb698ce7fc20def1c1bf50e3b41d8056e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
