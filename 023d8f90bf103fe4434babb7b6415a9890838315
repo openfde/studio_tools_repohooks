@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c86bdc68_c5b389c4",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 131,
+      "author": {
+        "id": 1076778
+      },
+      "writtenOn": "2016-04-20T22:38:21Z",
+      "side": 1,
+      "message": "I\u0027m not sure if this is meant to enforce only one bug per line as well as only using a colon separator.  But I have seen some AOSP commits with bug lines like:\n\nBug: 123124, 3532423, 12345\n\nand\n\nBug\u003d1221412\n\nI believe the post-merge bug reporter does support these formats for reporting the CL info back to the bug.  If we wanted to also support these, maybe change the regex to something like:\n\nr\u0027^%s(: |\u003d)([0-9]+(, )?)+$\u0027 % (field,)",
+      "revId": "023d8f90bf103fe4434babb7b6415a9890838315",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
