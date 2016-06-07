@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "034320e3_639c166e",
+        "filename": "tools/pylint.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1076778
+      },
+      "writtenOn": "2016-06-07T22:19:43Z",
+      "side": 1,
+      "message": "what is your specific use case for adding in the unknown arguments?  I ask, because since the opts.files is an nargs\u003d\u0027+\u0027 parameter, attempting to pass in other flags can be quite tricky with argparse.\n\nSpecifically, I believe only boolean type flags can be passed in (\u0027--flag1\u0027, \u0027-flag2\u0027).  If you try to pass in a flag with a value, the value will instead be added to the opts.files variable:\n\n\u003e\u003e\u003e parser.parse_known_args([\u0027--test2\u0027, \u0027test2val\u0027, \u0027foo.cc\u0027, \u0027bar.cc\u0027, \u0027baz.cc\u0027])\n(Namespace(executable_path\u003d\u0027pylint\u0027, files\u003d[\u0027test2val\u0027, \u0027foo.cc\u0027, \u0027bar.cc\u0027, \u0027baz.cc\u0027], init_hook\u003dNone, no_rcfile\u003dFalse), [\u0027--test2\u0027])\n\nIf you mix multiple flags after trying to do this, it gets even worse:\n\n\u003e\u003e\u003e parser.parse_known_args([\u0027--test2\u0027, \u0027test2val\u0027, \u0027--test3\u0027, \u0027foo.cc\u0027, \u0027bar.cc\u0027, \u0027baz.cc\u0027])\n(Namespace(executable_path\u003d\u0027pylint\u0027, files\u003d[\u0027test2val\u0027], init_hook\u003dNone, no_rcfile\u003dFalse), [\u0027--test2\u0027, \u0027--test3\u0027, \u0027foo.cc\u0027, \u0027bar.cc\u0027, \u0027baz.cc\u0027])\n\nWhile it might not be specifically wrong to allow passing all unknown flags to the executable, this argparse behavior (especially the second one) could lead to the possibility of pylint not actually running correctly.",
+      "range": {
+        "startLine": 56,
+        "startChar": 11,
+        "endLine": 56,
+        "endChar": 18
+      },
+      "revId": "3572e0ab2fd9debe0de5d2eed711309a3976040b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
