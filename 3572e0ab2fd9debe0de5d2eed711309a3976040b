@@ -22,6 +22,30 @@
       "revId": "3572e0ab2fd9debe0de5d2eed711309a3976040b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "034320e3_a3a53e14",
+        "filename": "tools/pylint.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1076778
+      },
+      "writtenOn": "2016-06-07T22:47:41Z",
+      "side": 1,
+      "message": "Also should mention, non-boolean flags can still be passed if you pass it as one argument, i.e. \u0027--flag\u003dvalue\u0027.  So as long as gpylint supports parsing parameters like that, it should work fine.  But just have to be diligent to make sure to always pass variables that way.",
+      "parentUuid": "034320e3_639c166e",
+      "range": {
+        "startLine": 56,
+        "startChar": 11,
+        "endLine": 56,
+        "endChar": 18
+      },
+      "revId": "3572e0ab2fd9debe0de5d2eed711309a3976040b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
