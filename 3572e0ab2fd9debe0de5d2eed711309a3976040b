@@ -46,6 +46,30 @@
       "revId": "3572e0ab2fd9debe0de5d2eed711309a3976040b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "034320e3_c31f2a4a",
+        "filename": "tools/pylint.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1108498
+      },
+      "writtenOn": "2016-06-07T22:51:20Z",
+      "side": 1,
+      "message": "To be able to pass gpylint arguments.  Specifically, we disable certain rules, as needed.\n\nIn our specific case, we do the following in the PREUPLOAD.cfg\n\npylint\u003d--executable-path gpylint --no-rcfile --disable\u003dg-unknown-interpreter ${PREUPLOAD_FILES}\n\nArgpase is fine with it because there are no spaces and gpylint is fine with it because gflags accepts both --disable\u003dg-unknown-interpreter and --disable g-unknown-interpreter.  We just have to make sure we use the first style to prevent the second part of the argument from being treated as a file.\n\nEssentially, these unknown args are an attempt to make gpylint semi-configurable based on the repo.",
+      "parentUuid": "034320e3_639c166e",
+      "range": {
+        "startLine": 56,
+        "startChar": 11,
+        "endLine": 56,
+        "endChar": 18
+      },
+      "revId": "3572e0ab2fd9debe0de5d2eed711309a3976040b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
