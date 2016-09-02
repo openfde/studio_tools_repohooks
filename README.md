@@ -84,6 +84,8 @@ This section allows for turning on common/builtin hooks.  There are a bunch of
 canned hooks already included geared towards AOSP style guidelines.
 
 * `checkpatch`: Run commits through the Linux kernel's `checkpatch.pl` script.
+* `clang_format`: Run git-clang-format against the commit. The default style is
+  `file`.
 * `commit_msg_bug_field`: Require a valid `Bug:` line.
 * `commit_msg_changeid_field`: Require a valid `Change-Id:` Gerrit line.
 * `commit_msg_test_field`: Require a `Test:` line.
@@ -152,7 +154,6 @@ These are notes for people updating the `pre-upload.py` hook itself:
 * Should make file extension filters configurable.  All hooks currently declare
   their own list of files like `.cc` and `.py` and `.xml`.
 * Add more checkers.
-  * `clang-format`: Checks style/formatting of code.
   * `clang-check`: Runs static analyzers against code.
   * License checking (like require AOSP header).
   * Whitespace checking (trailing/tab mixing/etc...).

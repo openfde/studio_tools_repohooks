@@ -20,6 +20,7 @@ from __future__ import print_function
 import errno
 import functools
 import os
+import platform
 import signal
 import subprocess
 import sys
@@ -510,3 +511,11 @@ def collection(classname, **kwargs):
     new_class.__repr__ = sn_repr
 
     return new_class
+
+
+def get_host_os():
+    system = platform.system()
+    if 'Darwin' in system or 'Macintosh' in system:
+        return 'darwin-x86'
+    else:
+        return 'linux-x86'

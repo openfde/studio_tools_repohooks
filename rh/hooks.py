@@ -98,8 +98,17 @@ def _update_options(options, diff):
     return ret
 
 
+# The root of the Android checkout.
+ANDROID_ROOT = os.path.realpath(__file__ + '/../../../..')
+
 # Where helper programs exist.
 TOOLS_DIR = os.path.realpath(__file__ + '/../../tools')
+
+
+def get_clang_binary_path():
+    return os.path.join(ANDROID_ROOT, 'prebuilts/clang/host',
+                        rh.utils.get_host_os(), 'clang-stable/bin')
+
 
 def get_helper_path(tool):
     """Return the full path to the helper |tool|."""
@@ -122,6 +131,17 @@ def check_checkpatch(project, commit, desc, diff, options=()):
     cmd = [tool, '-', '--root', project.dir] + list(options)
     return check_custom(project, commit, desc, diff, options=cmd,
                         input=rh.git.get_patch(commit))
+
+
+def check_clang_format(project, commit, desc, diff, options=()):
+    """Run git clang-format on the commit."""
+    if not options:
+        options = ('--style=file', '--commit=%s^' % commit)
+
+    tool = get_helper_path('clang-format.py')
+    clang_format_binary = os.path.join(get_clang_binary_path(), 'clang-format')
+    cmd = [tool, '--binary', clang_format_binary] + list(options)
+    return check_custom(project, commit, desc, diff, options=cmd)
 
 
 def check_commit_msg_bug_field(project, commit, desc, _diff, options=()):
@@ -317,6 +337,7 @@ def check_xmllint(project, commit, desc, diff, options=()):
 # Note: Make sure to keep the top level README.md up to date when adding more!
 BUILTIN_HOOKS = {
     'checkpatch': check_checkpatch,
+    'clang_format': check_clang_format,
     'commit_msg_bug_field': check_commit_msg_bug_field,
     'commit_msg_changeid_field': check_commit_msg_changeid_field,
     'commit_msg_test_field': check_commit_msg_test_field,
