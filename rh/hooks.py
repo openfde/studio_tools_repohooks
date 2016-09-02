@@ -124,6 +124,18 @@ def check_checkpatch(project, commit, desc, diff, options=()):
                         input=rh.git.get_patch(commit))
 
 
+def check_clang_format(project, commit, desc, diff, options=()):
+    """Run git clang-format on the commit."""
+    if not options:
+        # TODO(b/31227107): Use prebuilt binaries for clang-format.
+        options = ('--style=file', '--fallback-style=Google', '--commit',
+                   commit)
+
+    tool = get_helper_path('clang-format.py')
+    cmd = [tool, '--commit', commit] + list(options)
+    return check_custom(project, commit, desc, diff, options=cmd)
+
+
 def check_commit_msg_bug_field(project, commit, desc, _diff, options=()):
     """Check the commit message for a 'Bug:' line."""
     field = 'Bug'
@@ -317,6 +329,7 @@ def check_xmllint(project, commit, desc, diff, options=()):
 # Note: Make sure to keep the top level README.md up to date when adding more!
 BUILTIN_HOOKS = {
     'checkpatch': check_checkpatch,
+    'clang_format': check_clang_format,
     'commit_msg_bug_field': check_commit_msg_bug_field,
     'commit_msg_changeid_field': check_commit_msg_changeid_field,
     'commit_msg_test_field': check_commit_msg_test_field,
