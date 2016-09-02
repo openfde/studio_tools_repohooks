@@ -19,6 +19,7 @@ from __future__ import print_function
 
 import json
 import os
+import platform
 import re
 import sys
 
@@ -98,6 +99,41 @@ def _update_options(options, diff):
     return ret
 
 
+def _get_build_os_name():
+    """Gets the build OS name.
+
+    Returns:
+      A string in a format usable to get prebuilt tool paths.
+    """
+    system = platform.system()
+    if 'Darwin' in system or 'Macintosh' in system:
+        return 'darwin-x86'
+    else:
+        return 'linux-x86'
+
+
+def _update_tool_path(tool_paths, tool_name):
+    """Update various place holders in |tool_path| and return the new path.
+
+    If the tool does not exist in the overriden tool_paths dictionary, the tool
+    name will be returned and will be run from the user's $PATH.
+
+    Returns:
+      The path of the tool with all optional place holders expanded.
+    """
+    if not tool_paths or tool_name not in tool_paths:
+        return tool_name
+    components = []
+    for component in os.path.normpath(tool_paths[tool_name]).split(os.sep):
+        if component == '${REPO_ROOT}':
+            components.append(rh.git.find_repo_root())
+        elif component == '${BUILD_OS}':
+            components.append(_get_build_os_name())
+        else:
+            components.append(component)
+    return os.sep.join(components)
+
+
 # Where helper programs exist.
 TOOLS_DIR = os.path.realpath(__file__ + '/../../tools')
 
@@ -122,6 +158,20 @@ def check_checkpatch(project, commit, desc, diff, options=()):
     cmd = [tool, '-', '--root', project.dir] + list(options)
     return check_custom(project, commit, desc, diff, options=cmd,
                         input=rh.git.get_patch(commit))
+
+
+def check_clang_format(project, commit, desc, diff, options=(),
+                       tool_paths=None):
+    """Run git clang-format on the commit."""
+    if not options:
+        options = ('--style=file', '--commit=%s' % commit)
+
+    tool = get_helper_path('clang-format.py')
+    clang_format = _update_tool_path(tool_paths, 'clang-format')
+    git_clang_format = _update_tool_path(tool_paths, 'git-clang-format')
+    cmd = [tool, '--clang-format', clang_format,
+           '--git-clang-format', git_clang_format] + list(options)
+    return check_custom(project, commit, desc, diff, options=cmd)
 
 
 def check_commit_msg_bug_field(project, commit, desc, _diff, options=()):
@@ -317,6 +367,7 @@ def check_xmllint(project, commit, desc, diff, options=()):
 # Note: Make sure to keep the top level README.md up to date when adding more!
 BUILTIN_HOOKS = {
     'checkpatch': check_checkpatch,
+    'clang_format': check_clang_format,
     'commit_msg_bug_field': check_commit_msg_bug_field,
     'commit_msg_changeid_field': check_commit_msg_changeid_field,
     'commit_msg_test_field': check_commit_msg_test_field,
@@ -325,4 +376,11 @@ BUILTIN_HOOKS = {
     'jsonlint': check_json,
     'pylint': check_pylint,
     'xmllint': check_xmllint,
+}
+
+# Additional tools that the hooks can call with their default values.
+# Note: Make sure to keep the top level README.md up to date when adding more!
+TOOL_PATHS = {
+    'clang-format': 'clang-format',
+    'git-clang-format': 'git-clang-format',
 }
