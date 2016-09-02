@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "56088b1b_f83cb121",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 155,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-09-02T23:20:05Z",
+      "side": 1,
+      "message": "We just added/updated our clang-stable symlink in prebuilts/clang/host/linux-x86/ (or darwin-x86). From there, clang-format will be in the bin/ directory.",
+      "revId": "f397049ed4d42758ddb49a5f5df1070019bac746",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "56088b1b_b836393e",
+        "filename": "tools/clang-format.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-09-02T23:20:05Z",
+      "side": 1,
+      "message": "I am moving this into prebuilts/clang/host/linux-x86/clang-stable/bin as well. The one in external/ isn\u0027t necessarily updated as frequently to match the clang-format that we are shipping as part of prebuilts.",
+      "range": {
+        "startLine": 27,
+        "startChar": 19,
+        "endLine": 27,
+        "endChar": 69
+      },
+      "revId": "f397049ed4d42758ddb49a5f5df1070019bac746",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
