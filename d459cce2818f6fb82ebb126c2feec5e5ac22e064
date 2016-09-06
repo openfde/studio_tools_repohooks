@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "d649db7c_4d3411ec",
+        "filename": "tools/clang-format.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1066743
+      },
+      "writtenOn": "2016-09-06T16:48:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "96bcc398_2a9e7f56",
+      "revId": "d459cce2818f6fb82ebb126c2feec5e5ac22e064",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "96bcc398_cab243ed",
         "filename": "tools/clang-format.py",
         "patchSetId": 3
@@ -30,6 +48,24 @@
       "writtenOn": "2016-09-03T05:22:52Z",
       "side": 1,
       "message": "all funcs should have a docstring",
+      "revId": "d459cce2818f6fb82ebb126c2feec5e5ac22e064",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d649db7c_2d29d58f",
+        "filename": "tools/clang-format.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1066743
+      },
+      "writtenOn": "2016-09-06T16:48:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "96bcc398_cab243ed",
       "revId": "d459cce2818f6fb82ebb126c2feec5e5ac22e064",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
