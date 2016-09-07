@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "96ff636b_c60e6292",
+        "filename": "rh/config.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 164,
+      "author": {
+        "id": 1066743
+      },
+      "writtenOn": "2016-09-07T15:14:27Z",
+      "side": 1,
+      "message": "This hack was needed to avoid pylint from flagging \u0027tool_paths\u0027 as an argument in all builtin hooks :/",
+      "range": {
+        "startLine": 164,
+        "startChar": 31,
+        "endLine": 164,
+        "endChar": 64
+      },
+      "revId": "038871de887b5460c2cf9604ad85d8458718fb93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
