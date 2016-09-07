@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "d6b2bb10_9cb3e5a2",
+        "filename": "README.md",
+        "patchSetId": 5
+      },
+      "lineNbr": 170,
+      "author": {
+        "id": 1066743
+      },
+      "writtenOn": "2016-09-07T16:18:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "36b157f2_f73980dd",
+      "range": {
+        "startLine": 170,
+        "startChar": 6,
+        "endLine": 170,
+        "endChar": 11
+      },
+      "revId": "038871de887b5460c2cf9604ad85d8458718fb93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "36b157f2_175434f8",
         "filename": "README.md",
         "patchSetId": 5
@@ -42,6 +66,24 @@
     },
     {
       "key": {
+        "uuid": "d6b2bb10_7ca9392d",
+        "filename": "README.md",
+        "patchSetId": 5
+      },
+      "lineNbr": 174,
+      "author": {
+        "id": 1066743
+      },
+      "writtenOn": "2016-09-07T16:18:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "36b157f2_175434f8",
+      "revId": "038871de887b5460c2cf9604ad85d8458718fb93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "36b157f2_3759382f",
         "filename": "README.md",
         "patchSetId": 5
@@ -53,6 +95,30 @@
       "writtenOn": "2016-09-07T15:49:49Z",
       "side": 1,
       "message": "\"top of the git project\"",
+      "range": {
+        "startLine": 176,
+        "startChar": 27,
+        "endLine": 176,
+        "endChar": 34
+      },
+      "revId": "038871de887b5460c2cf9604ad85d8458718fb93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d6b2bb10_5ca67d5f",
+        "filename": "README.md",
+        "patchSetId": 5
+      },
+      "lineNbr": 176,
+      "author": {
+        "id": 1066743
+      },
+      "writtenOn": "2016-09-07T16:18:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "36b157f2_3759382f",
       "range": {
         "startLine": 176,
         "startChar": 27,
@@ -112,6 +178,30 @@
     },
     {
       "key": {
+        "uuid": "962843c7_0a37d03c",
+        "filename": "rh/config.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 164,
+      "author": {
+        "id": 1066743
+      },
+      "writtenOn": "2016-09-07T16:18:45Z",
+      "side": 1,
+      "message": "This is the new system -- a new arg is passed to all builtin hooks that declare \u0027tool_paths\u0027 as an arg.\n\nUnfortunately, since pylint forces me to prefix all unused args with an underscore, I cannot use functools.partial to bind tool_paths for all builtin hooks since the name does not match sometimes.\n\nAnother option is to pass in a wrapper object (called config? context?) that contains both the options and the tool_paths, so that there are no unused arguments.",
+      "parentUuid": "36b157f2_575eac17",
+      "range": {
+        "startLine": 164,
+        "startChar": 31,
+        "endLine": 164,
+        "endChar": 64
+      },
+      "revId": "038871de887b5460c2cf9604ad85d8458718fb93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "36b157f2_7763b0e0",
         "filename": "rh/hooks.py",
         "patchSetId": 5
@@ -123,6 +213,24 @@
       "writtenOn": "2016-09-07T15:49:49Z",
       "side": 1,
       "message": "trailing triple quotes should be on a line by itself\n\nsince you\u0027re documenting the return, should read:\n\n Returns:\n   A string representing the current build OS platform.\n\nyes, i was a bit lazy in this module in documenting things.  i\u0027ll try to rectify that.",
+      "revId": "038871de887b5460c2cf9604ad85d8458718fb93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d6b2bb10_9c6885ec",
+        "filename": "rh/hooks.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 105,
+      "author": {
+        "id": 1066743
+      },
+      "writtenOn": "2016-09-07T16:18:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "36b157f2_7763b0e0",
       "revId": "038871de887b5460c2cf9604ad85d8458718fb93",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -152,6 +260,30 @@
     },
     {
       "key": {
+        "uuid": "d6b2bb10_7c6ed9f7",
+        "filename": "rh/hooks.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 166,
+      "author": {
+        "id": 1066743
+      },
+      "writtenOn": "2016-09-07T16:18:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "36b157f2_97476447",
+      "range": {
+        "startLine": 166,
+        "startChar": 17,
+        "endLine": 166,
+        "endChar": 52
+      },
+      "revId": "038871de887b5460c2cf9604ad85d8458718fb93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "36b157f2_b7446843",
         "filename": "tools/clang-format.py",
         "patchSetId": 5
@@ -163,6 +295,24 @@
       "writtenOn": "2016-09-07T15:49:49Z",
       "side": 1,
       "message": "period at the end to match other options",
+      "revId": "038871de887b5460c2cf9604ad85d8458718fb93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d6b2bb10_5c6b1de6",
+        "filename": "tools/clang-format.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1066743
+      },
+      "writtenOn": "2016-09-07T16:18:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "36b157f2_b7446843",
       "revId": "038871de887b5460c2cf9604ad85d8458718fb93",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -192,6 +342,30 @@
     },
     {
       "key": {
+        "uuid": "d6b2bb10_9c364509",
+        "filename": "tools/clang-format.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 1066743
+      },
+      "writtenOn": "2016-09-07T16:18:45Z",
+      "side": 1,
+      "message": "git-clang-format always uses the non-raw diff, and there\u0027s unfortunately no way to override that.",
+      "parentUuid": "36b157f2_d751dc03",
+      "range": {
+        "startLine": 68,
+        "startChar": 0,
+        "endLine": 70,
+        "endChar": 74
+      },
+      "revId": "038871de887b5460c2cf9604ad85d8458718fb93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "36b157f2_177d1478",
         "filename": "tools/clang-format.py",
         "patchSetId": 5
@@ -209,6 +383,24 @@
     },
     {
       "key": {
+        "uuid": "d6b2bb10_3c7851b9",
+        "filename": "tools/clang-format.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1066743
+      },
+      "writtenOn": "2016-09-07T16:18:45Z",
+      "side": 1,
+      "message": "I was using it to make the list stand out a bit more, but I can remove it.",
+      "parentUuid": "36b157f2_177d1478",
+      "revId": "038871de887b5460c2cf9604ad85d8458718fb93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "36b157f2_f74ee05e",
         "filename": "tools/clang-format.py",
         "patchSetId": 5
@@ -220,6 +412,30 @@
       "writtenOn": "2016-09-07T15:49:49Z",
       "side": 1,
       "message": "use rh.shell.cmd_to_str instead",
+      "range": {
+        "startLine": 77,
+        "startChar": 47,
+        "endLine": 77,
+        "endChar": 60
+      },
+      "revId": "038871de887b5460c2cf9604ad85d8458718fb93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d6b2bb10_1c7595c1",
+        "filename": "tools/clang-format.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1066743
+      },
+      "writtenOn": "2016-09-07T16:18:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "36b157f2_f74ee05e",
       "range": {
         "startLine": 77,
         "startChar": 47,
