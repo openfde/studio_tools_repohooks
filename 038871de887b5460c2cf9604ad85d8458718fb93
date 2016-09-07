@@ -226,6 +226,30 @@
     },
     {
       "key": {
+        "uuid": "36f237e7_efa10104",
+        "filename": "rh/config.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 164,
+      "author": {
+        "id": 1066743
+      },
+      "writtenOn": "2016-09-07T19:41:05Z",
+      "side": 1,
+      "message": "pylint also does not like this:\n\nW:150, 4: Statement seems to have no effect (pointless-statement)\n\nI\u0027ll do it the other way, by passing in a context object with the options and the tool paths.",
+      "parentUuid": "36b157f2_77d81071",
+      "range": {
+        "startLine": 164,
+        "startChar": 31,
+        "endLine": 164,
+        "endChar": 64
+      },
+      "revId": "038871de887b5460c2cf9604ad85d8458718fb93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "36b157f2_7763b0e0",
         "filename": "rh/hooks.py",
         "patchSetId": 5
@@ -278,6 +302,24 @@
     },
     {
       "key": {
+        "uuid": "36f237e7_af0ad92e",
+        "filename": "rh/hooks.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 117,
+      "author": {
+        "id": 1066743
+      },
+      "writtenOn": "2016-09-07T19:41:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "36b157f2_d7c63c91",
+      "revId": "038871de887b5460c2cf9604ad85d8458718fb93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "36b157f2_b7c9c8a2",
         "filename": "rh/hooks.py",
         "patchSetId": 5
@@ -289,6 +331,30 @@
       "writtenOn": "2016-09-07T17:45:28Z",
       "side": 1,
       "message": "why do you need to check if tool_paths is None ?  won\u0027t it always be at least an empty dict ?",
+      "range": {
+        "startLine": 118,
+        "startChar": 7,
+        "endLine": 118,
+        "endChar": 21
+      },
+      "revId": "038871de887b5460c2cf9604ad85d8458718fb93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "36f237e7_8f0f153f",
+        "filename": "rh/hooks.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 118,
+      "author": {
+        "id": 1066743
+      },
+      "writtenOn": "2016-09-07T19:41:05Z",
+      "side": 1,
+      "message": "Yeah, it should. I guess I was just paranoid because the default value is None for the purposes of binding to it using functools.partial. Removed.",
+      "parentUuid": "36b157f2_b7c9c8a2",
       "range": {
         "startLine": 118,
         "startChar": 7,
