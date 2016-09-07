@@ -2,6 +2,69 @@
   "comments": [
     {
       "key": {
+        "uuid": "36b157f2_f73980dd",
+        "filename": "README.md",
+        "patchSetId": 5
+      },
+      "lineNbr": 170,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-09-07T15:49:49Z",
+      "side": 1,
+      "message": "Linux/x86",
+      "range": {
+        "startLine": 170,
+        "startChar": 6,
+        "endLine": 170,
+        "endChar": 11
+      },
+      "revId": "038871de887b5460c2cf9604ad85d8458718fb93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "36b157f2_175434f8",
+        "filename": "README.md",
+        "patchSetId": 5
+      },
+      "lineNbr": 174,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-09-07T15:49:49Z",
+      "side": 1,
+      "message": "periods at the end of comments",
+      "revId": "038871de887b5460c2cf9604ad85d8458718fb93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "36b157f2_3759382f",
+        "filename": "README.md",
+        "patchSetId": 5
+      },
+      "lineNbr": 176,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-09-07T15:49:49Z",
+      "side": 1,
+      "message": "\"top of the git project\"",
+      "range": {
+        "startLine": 176,
+        "startChar": 27,
+        "endLine": 176,
+        "endChar": 34
+      },
+      "revId": "038871de887b5460c2cf9604ad85d8458718fb93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "96ff636b_c60e6292",
         "filename": "rh/config.py",
         "patchSetId": 5
@@ -18,6 +81,150 @@
         "startChar": 31,
         "endLine": 164,
         "endChar": 64
+      },
+      "revId": "038871de887b5460c2cf9604ad85d8458718fb93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "36b157f2_575eac17",
+        "filename": "rh/config.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 164,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-09-07T15:49:49Z",
+      "side": 1,
+      "message": "i think we want to drop that --tool_paths option and replace it with this new system",
+      "parentUuid": "96ff636b_c60e6292",
+      "range": {
+        "startLine": 164,
+        "startChar": 31,
+        "endLine": 164,
+        "endChar": 64
+      },
+      "revId": "038871de887b5460c2cf9604ad85d8458718fb93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "36b157f2_7763b0e0",
+        "filename": "rh/hooks.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 105,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-09-07T15:49:49Z",
+      "side": 1,
+      "message": "trailing triple quotes should be on a line by itself\n\nsince you\u0027re documenting the return, should read:\n\n Returns:\n   A string representing the current build OS platform.\n\nyes, i was a bit lazy in this module in documenting things.  i\u0027ll try to rectify that.",
+      "revId": "038871de887b5460c2cf9604ad85d8458718fb93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "36b157f2_97476447",
+        "filename": "rh/hooks.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 166,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-09-07T15:49:49Z",
+      "side": 1,
+      "message": "you don\u0027t need to append these, so you could write:\n\n cmd \u003d [tool, \u0027--clang-format\u0027, clang_format,",
+      "range": {
+        "startLine": 166,
+        "startChar": 17,
+        "endLine": 166,
+        "endChar": 52
+      },
+      "revId": "038871de887b5460c2cf9604ad85d8458718fb93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "36b157f2_b7446843",
+        "filename": "tools/clang-format.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-09-07T15:49:49Z",
+      "side": 1,
+      "message": "period at the end to match other options",
+      "revId": "038871de887b5460c2cf9604ad85d8458718fb93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "36b157f2_d751dc03",
+        "filename": "tools/clang-format.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-09-07T15:49:49Z",
+      "side": 1,
+      "message": "rh.git has a diff output parser already.  can you re-use that ?  look at raw_diff().",
+      "range": {
+        "startLine": 68,
+        "startChar": 0,
+        "endLine": 70,
+        "endChar": 74
+      },
+      "revId": "038871de887b5460c2cf9604ad85d8458718fb93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "36b157f2_177d1478",
+        "filename": "tools/clang-format.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-09-07T15:49:49Z",
+      "side": 1,
+      "message": "do you need that trailing newline ?  i don\u0027t think you do.",
+      "revId": "038871de887b5460c2cf9604ad85d8458718fb93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "36b157f2_f74ee05e",
+        "filename": "tools/clang-format.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-09-07T15:49:49Z",
+      "side": 1,
+      "message": "use rh.shell.cmd_to_str instead",
+      "range": {
+        "startLine": 77,
+        "startChar": 47,
+        "endLine": 77,
+        "endChar": 60
       },
       "revId": "038871de887b5460c2cf9604ad85d8458718fb93",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
