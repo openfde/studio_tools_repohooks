@@ -202,6 +202,30 @@
     },
     {
       "key": {
+        "uuid": "36b157f2_77d81071",
+        "filename": "rh/config.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 164,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-09-07T17:45:28Z",
+      "side": 1,
+      "message": "i see what you mean now.  seems like we can just plumb the option to all of them now and be done ?\n\nfor pylint, you can just do:\n\n # We don\u0027t use it, so keep pylint happy.\n tool_paths",
+      "parentUuid": "962843c7_0a37d03c",
+      "range": {
+        "startLine": 164,
+        "startChar": 31,
+        "endLine": 164,
+        "endChar": 64
+      },
+      "revId": "038871de887b5460c2cf9604ad85d8458718fb93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "36b157f2_7763b0e0",
         "filename": "rh/hooks.py",
         "patchSetId": 5
@@ -231,6 +255,46 @@
       "side": 1,
       "message": "Done",
       "parentUuid": "36b157f2_7763b0e0",
+      "revId": "038871de887b5460c2cf9604ad85d8458718fb93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "36b157f2_d7c63c91",
+        "filename": "rh/hooks.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 117,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-09-07T17:45:28Z",
+      "side": 1,
+      "message": "we should sanity check |tool_name|.  do at the top of this func:\n\n assert tool_name in TOOL_PATHS",
+      "revId": "038871de887b5460c2cf9604ad85d8458718fb93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "36b157f2_b7c9c8a2",
+        "filename": "rh/hooks.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 118,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-09-07T17:45:28Z",
+      "side": 1,
+      "message": "why do you need to check if tool_paths is None ?  won\u0027t it always be at least an empty dict ?",
+      "range": {
+        "startLine": 118,
+        "startChar": 7,
+        "endLine": 118,
+        "endChar": 21
+      },
       "revId": "038871de887b5460c2cf9604ad85d8458718fb93",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
