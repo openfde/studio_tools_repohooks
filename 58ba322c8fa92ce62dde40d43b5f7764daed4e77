@@ -1,0 +1,209 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b61aa755_a352dada",
+        "filename": "README.md",
+        "patchSetId": 7
+      },
+      "lineNbr": 160,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-09-08T19:36:50Z",
+      "side": 1,
+      "message": "perhaps add a sentence like \"This is helpful to provide consistent behavior for developers across different Linux distros/versions.\"",
+      "revId": "58ba322c8fa92ce62dde40d43b5f7764daed4e77",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b61aa755_c357d6c9",
+        "filename": "README.md",
+        "patchSetId": 7
+      },
+      "lineNbr": 163,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-09-08T19:36:50Z",
+      "side": 1,
+      "message": "change these comma\u0027s to colons\u003c/anal\u003e",
+      "range": {
+        "startLine": 163,
+        "startChar": 16,
+        "endLine": 163,
+        "endChar": 17
+      },
+      "revId": "58ba322c8fa92ce62dde40d43b5f7764daed4e77",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b61aa755_e35cd2ee",
+        "filename": "README.md",
+        "patchSetId": 7
+      },
+      "lineNbr": 166,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-09-08T19:36:50Z",
+      "side": 1,
+      "message": "perhaps better phrased as:\n\nSome variables are available to make it easier to handle OS differences.  These are automatically expanded for you.",
+      "revId": "58ba322c8fa92ce62dde40d43b5f7764daed4e77",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b61aa755_235fcae0",
+        "filename": "README.md",
+        "patchSetId": 7
+      },
+      "lineNbr": 202,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-09-08T19:36:50Z",
+      "side": 1,
+      "message": "two spaces after the period",
+      "range": {
+        "startLine": 202,
+        "startChar": 68,
+        "endLine": 202,
+        "endChar": 69
+      },
+      "revId": "58ba322c8fa92ce62dde40d43b5f7764daed4e77",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b61aa755_6369c28a",
+        "filename": "rh/hooks.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-09-08T19:36:50Z",
+      "side": 1,
+      "message": "you call this args in the signature, and in the code below :)",
+      "revId": "58ba322c8fa92ce62dde40d43b5f7764daed4e77",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b61aa755_8376be6b",
+        "filename": "rh/hooks.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-09-08T19:36:50Z",
+      "side": 1,
+      "message": "prefer a blank line above this to help break the code up",
+      "revId": "58ba322c8fa92ce62dde40d43b5f7764daed4e77",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b61aa755_a37bba52",
+        "filename": "rh/hooks.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-09-08T19:36:50Z",
+      "side": 1,
+      "message": "prefer a blank line above this return",
+      "revId": "58ba322c8fa92ce62dde40d43b5f7764daed4e77",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b61aa755_038bae53",
+        "filename": "rh/hooks.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 90,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-09-08T19:36:50Z",
+      "side": 1,
+      "message": "prefer a blank line above this",
+      "revId": "58ba322c8fa92ce62dde40d43b5f7764daed4e77",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b61aa755_2388aa54",
+        "filename": "rh/hooks.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 99,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-09-08T19:36:50Z",
+      "side": 1,
+      "message": "prefer a blank line above this",
+      "revId": "58ba322c8fa92ce62dde40d43b5f7764daed4e77",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b61aa755_c325166e",
+        "filename": "rh/hooks.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 163,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-09-08T19:36:50Z",
+      "side": 1,
+      "message": "might be good to add a TODO comment here about expanding to more values.  i don\u0027t expect you to do it, or for it to happen any time soon, but in case a future person looks at this and feels like they need/want something more, they can feel free to expand it.",
+      "range": {
+        "startLine": 162,
+        "startChar": 0,
+        "endLine": 163,
+        "endChar": 26
+      },
+      "revId": "58ba322c8fa92ce62dde40d43b5f7764daed4e77",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b61aa755_a3201a5f",
+        "filename": "rh/hooks.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 176,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-09-08T19:36:50Z",
+      "side": 1,
+      "message": "i think this has gotten complicated enough now to warrant a docstring, especially since it has essentially to major entry points that have diverged: it\u0027s called directly as a custom hook in which case cmd is not set but options is, or it\u0027s called indirectly from hooks below in which case cmd is set but options is not.\n\nalternatively, let\u0027s split it up so that check_custom is also the external entry point, and it just tails into a new internal \"_check_cmd\" function that just takes a |cmd| option.  and all other internal callpoints of check_custom would switch over to _check_cmd.",
+      "revId": "58ba322c8fa92ce62dde40d43b5f7764daed4e77",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
