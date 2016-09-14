@@ -1,0 +1,70 @@
+#!/bin/bash
+# Copyright 2016 The Android Open Source Project
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#      http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+
+set -eu
+
+GIT_URL="https://github.com/google/styleguide.git"
+
+usage() {
+  cat <<EOF
+Usage: $0 [temp_dir]
+
+Helper script to quickly update the bundled cpplint.py script and related files.
+
+EOF
+
+  if [[ $# -ne 0 ]]; then
+    echo "ERROR: $*" 2>&1
+    exit 1
+  else
+    exit 0
+  fi
+}
+
+main() {
+  local temp_dir=''
+  local checkout_dir=''
+
+  while [[ $# -gt 0 ]]; do
+    case $1 in
+    -h|--help) usage;;
+    -x) set -x;;
+    -*) usage "Unknown option: $1";;
+    *) temp_dir=${1#v};;
+    esac
+    shift
+  done
+
+  if [[ -z "${temp_dir}" ]]; then
+     checkout_dir=$(mktemp -d)
+  else
+     checkout_dir=${temp_dir}
+  fi
+
+  # Download the whole styleguide git repo into the checkout directory.
+  pushd "${checkout_dir}" > /dev/null
+  git clone "${GIT_URL}"
+  popd > /dev/null
+
+  # Extract the cpplint portion into the local directory.
+  rsync -a --delete "${checkout_dir}/styleguide/cpplint" .
+
+  # Remove the temp dir we created it.
+  if [[ -z "${temp_dir}" ]]; then
+    rm -rf "${checkout_dir}"
+  fi
+}
+
+main "$@"
