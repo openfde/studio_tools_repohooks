@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "0b77ca47_5f4bf47a",
+        "filename": "README.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 203,
+      "author": {
+        "id": 1076863
+      },
+      "writtenOn": "2016-09-14T22:24:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "eb9fd6ca_10ce6a24",
+      "revId": "9c81acb109958bdff22de1e1b01d463927555f70",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "eb9fd6ca_30d1e6c2",
         "filename": "rh/hooks.py",
         "patchSetId": 2
@@ -30,6 +48,24 @@
       "writtenOn": "2016-09-14T21:39:40Z",
       "side": 1,
       "message": "i don\u0027t think we want this change.  why do you need it ?",
+      "revId": "9c81acb109958bdff22de1e1b01d463927555f70",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0b77ca47_1f948ceb",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1076863
+      },
+      "writtenOn": "2016-09-14T22:24:03Z",
+      "side": 1,
+      "message": "I want the tool name to be translated into its default path. Right now cpplint goes into cpplint.py. But I don\u0027t see a reason why the default path can\u0027t include ${REPO_ROOT} for example.",
+      "parentUuid": "eb9fd6ca_30d1e6c2",
       "revId": "9c81acb109958bdff22de1e1b01d463927555f70",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -53,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "0b77ca47_1f456c6a",
+        "filename": "tools/cpplint-update",
+        "patchSetId": 2
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1076863
+      },
+      "writtenOn": "2016-09-14T22:24:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "eb9fd6ca_5035922d",
+      "revId": "9c81acb109958bdff22de1e1b01d463927555f70",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "eb9fd6ca_f0c63e0d",
         "filename": "tools/cpplint-update",
         "patchSetId": 2
@@ -64,6 +118,24 @@
       "writtenOn": "2016-09-14T21:39:40Z",
       "side": 1,
       "message": "this assumes tools/ is the cwd (checkpatch.pl-update has the same bug).  should add to the top of the file:\n\n SCRIPT_DIR\u003d\"$(dirname \"$(readlink -f -- \"$0\")\")\"\n\nand then in main do:\n\n cd \"${SCRIPT_DIR}\" || exit 1",
+      "revId": "9c81acb109958bdff22de1e1b01d463927555f70",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0b77ca47_bf39b802",
+        "filename": "tools/cpplint-update",
+        "patchSetId": 2
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1076863
+      },
+      "writtenOn": "2016-09-14T22:24:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "eb9fd6ca_f0c63e0d",
       "revId": "9c81acb109958bdff22de1e1b01d463927555f70",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
