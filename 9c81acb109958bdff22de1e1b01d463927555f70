@@ -1,0 +1,72 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "eb9fd6ca_10ce6a24",
+        "filename": "README.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 203,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-09-14T21:39:40Z",
+      "side": 1,
+      "message": "you\u0027ve implemented the cpplint part now :)",
+      "revId": "9c81acb109958bdff22de1e1b01d463927555f70",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "eb9fd6ca_30d1e6c2",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-09-14T21:39:40Z",
+      "side": 1,
+      "message": "i don\u0027t think we want this change.  why do you need it ?",
+      "revId": "9c81acb109958bdff22de1e1b01d463927555f70",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "eb9fd6ca_5035922d",
+        "filename": "tools/cpplint-update",
+        "patchSetId": 2
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-09-14T21:39:40Z",
+      "side": 1,
+      "message": "you can use --depth 1 here to avoid pulling the whole history",
+      "revId": "9c81acb109958bdff22de1e1b01d463927555f70",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "eb9fd6ca_f0c63e0d",
+        "filename": "tools/cpplint-update",
+        "patchSetId": 2
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-09-14T21:39:40Z",
+      "side": 1,
+      "message": "this assumes tools/ is the cwd (checkpatch.pl-update has the same bug).  should add to the top of the file:\n\n SCRIPT_DIR\u003d\"$(dirname \"$(readlink -f -- \"$0\")\")\"\n\nand then in main do:\n\n cd \"${SCRIPT_DIR}\" || exit 1",
+      "revId": "9c81acb109958bdff22de1e1b01d463927555f70",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
