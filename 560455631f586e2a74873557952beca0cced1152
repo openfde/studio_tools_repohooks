@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "eb9fd6ca_2d886d58",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-09-14T18:15:24Z",
+      "side": 1,
+      "message": "please add a script to update things like we have with checkpatch.pl-update",
+      "revId": "560455631f586e2a74873557952beca0cced1152",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "eb9fd6ca_ed6dc597",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-09-14T18:15:24Z",
+      "side": 1,
+      "message": "guessing you didn\u0027t `repo upload` as this style isn\u0027t what we use here ;)",
+      "revId": "560455631f586e2a74873557952beca0cced1152",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
