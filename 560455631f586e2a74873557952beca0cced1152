@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "0b77ca47_843eef15",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1076863
+      },
+      "writtenOn": "2016-09-14T21:14:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "eb9fd6ca_2d886d58",
+      "revId": "560455631f586e2a74873557952beca0cced1152",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "eb9fd6ca_ed6dc597",
         "filename": "/COMMIT_MSG",
         "patchSetId": 1
@@ -30,6 +48,24 @@
       "writtenOn": "2016-09-14T18:15:24Z",
       "side": 1,
       "message": "guessing you didn\u0027t `repo upload` as this style isn\u0027t what we use here ;)",
+      "revId": "560455631f586e2a74873557952beca0cced1152",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0b77ca47_a43beb25",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1076863
+      },
+      "writtenOn": "2016-09-14T21:14:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "eb9fd6ca_ed6dc597",
       "revId": "560455631f586e2a74873557952beca0cced1152",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
