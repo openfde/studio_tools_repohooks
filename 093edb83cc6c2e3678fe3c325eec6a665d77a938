@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "eb9fd6ca_4d68598a",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-09-14T18:10:09Z",
+      "side": 1,
+      "message": "i\u0027m guessing you didn\u0027t use `repo upload` because it would have rejected your commit message ;)",
+      "revId": "093edb83cc6c2e3678fe3c325eec6a665d77a938",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
