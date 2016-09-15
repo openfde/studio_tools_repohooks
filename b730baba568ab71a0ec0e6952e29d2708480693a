@@ -1,0 +1,9 @@
+Verified+1: Mike Frysinger <vapier@google.com>
+Autosubmit+1: Mike Frysinger <vapier@google.com>
+Code-Review+2: Alex Vakulenko <avakulenko@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-by: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-at: Thu, 15 Sep 2016 21:59:09 +0000
+Reviewed-on: https://android-review.googlesource.com/274494
+Project: platform/tools/repohooks
+Branch: refs/heads/master
