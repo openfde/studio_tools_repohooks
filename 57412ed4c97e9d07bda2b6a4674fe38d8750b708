@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "cb44d23c_4fdb11e2",
+        "filename": "rh/hooks.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 411,
+      "author": {
+        "id": 1076863
+      },
+      "writtenOn": "2016-09-15T17:49:22Z",
+      "side": 1,
+      "message": "Should this be \u0027tools/cpplint.py\u0027 instead?",
+      "range": {
+        "startLine": 411,
+        "startChar": 16,
+        "endLine": 411,
+        "endChar": 26
+      },
+      "revId": "57412ed4c97e9d07bda2b6a4674fe38d8750b708",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
