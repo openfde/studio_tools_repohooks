@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "2b564eee_124bea56",
+        "filename": "tools/cpplint-update",
+        "patchSetId": 4
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1076863
+      },
+      "writtenOn": "2016-09-15T16:13:24Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "eb9fd6ca_706b6e88",
+      "revId": "a48309dc44035a580a022afb7de1b5f959d18ce8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "eb9fd6ca_5068f289",
         "filename": "tools/cpplint-update",
         "patchSetId": 4
@@ -36,6 +54,24 @@
     },
     {
       "key": {
+        "uuid": "2b564eee_3248ee57",
+        "filename": "tools/cpplint-update",
+        "patchSetId": 4
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1076863
+      },
+      "writtenOn": "2016-09-15T16:13:24Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "eb9fd6ca_5068f289",
+      "revId": "a48309dc44035a580a022afb7de1b5f959d18ce8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "eb9fd6ca_b073167a",
         "filename": "tools/cpplint/cpplint_unittest.py",
         "patchSetId": 4
@@ -47,6 +83,24 @@
       "writtenOn": "2016-09-15T06:25:17Z",
       "side": 1,
       "message": "do we need this ?  seems like the test is only useful if you are modifying cpplint.py which we wouldn\u0027t want to do -- we\u0027d push people to get fixes upstream.",
+      "revId": "a48309dc44035a580a022afb7de1b5f959d18ce8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cb44d23c_ac79e323",
+        "filename": "tools/cpplint/cpplint_unittest.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1076863
+      },
+      "writtenOn": "2016-09-15T16:13:24Z",
+      "side": 1,
+      "message": "I just copied the whole cpplint/ directory, in case in the future the script gets split into pieces, we won\u0027t have to hunt them down. But I can remove this for now...",
+      "parentUuid": "eb9fd6ca_b073167a",
       "revId": "a48309dc44035a580a022afb7de1b5f959d18ce8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
