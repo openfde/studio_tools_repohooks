@@ -72,6 +72,24 @@
     },
     {
       "key": {
+        "uuid": "eb9fd6ca_105e6ae2",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-09-15T06:25:17Z",
+      "side": 1,
+      "message": "while that\u0027s true, it\u0027s not something i\u0027d permit at this time :).  repohooks is manifest agnostic, so assuming any path wouldn\u0027t work.  if we wanted them to be relative to the repohooks dir, we already have that in TOOLS_DIR.\n\nif you want to keep it, i won\u0027t say no.",
+      "parentUuid": "0b77ca47_1f948ceb",
+      "revId": "9c81acb109958bdff22de1e1b01d463927555f70",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "eb9fd6ca_5035922d",
         "filename": "tools/cpplint-update",
         "patchSetId": 2
