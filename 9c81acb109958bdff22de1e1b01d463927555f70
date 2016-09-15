@@ -90,6 +90,24 @@
     },
     {
       "key": {
+        "uuid": "cb44d23c_ec83eb03",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1076863
+      },
+      "writtenOn": "2016-09-15T16:13:24Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "eb9fd6ca_105e6ae2",
+      "revId": "9c81acb109958bdff22de1e1b01d463927555f70",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "eb9fd6ca_5035922d",
         "filename": "tools/cpplint-update",
         "patchSetId": 2
