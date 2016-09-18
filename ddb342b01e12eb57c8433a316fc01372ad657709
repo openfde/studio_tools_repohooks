@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b09b8f32_9e69f98f",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 281,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-09-18T02:42:03Z",
+      "side": 1,
+      "message": "should drop mention of Android",
+      "range": {
+        "startLine": 281,
+        "startChar": 40,
+        "endLine": 281,
+        "endChar": 47
+      },
+      "revId": "ddb342b01e12eb57c8433a316fc01372ad657709",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
