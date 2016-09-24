@@ -24,6 +24,7 @@ from __future__ import print_function
 
 import argparse
 import collections
+import cStringIO
 import os
 import sys
 
@@ -53,44 +54,32 @@ REPOHOOKS_URL = 'https://android.googlesource.com/platform/tools/repohooks/'
 Project = collections.namedtuple('Project', ['name', 'dir', 'remote'])
 
 
-def _process_hook_results(project, commit, commit_desc, results):
+def _process_hook_results(results):
     """Prints the hook error to stderr with project and commit context
 
     Args:
-      project: The project name.
-      commit: The commit hash the errors belong to.
-      commit_desc: A string containing the commit message.
-      results: A list of HookResult objects.
+      results: A list of HookResult objects, or None.
 
     Returns:
-      False if any errors were found, else True.
+      error output if an error occurred, otherwise None
     """
-    color = rh.terminal.Color()
-    def _print_banner():
-        print('%s: %s: hooks failed' %
-              (color.color(color.RED, 'ERROR'), project),
-              file=sys.stderr)
 
-        commit_summary = commit_desc.splitlines()[0]
-        print('COMMIT: %s (%s)' % (commit[0:12], commit_summary),
-              file=sys.stderr)
+    if not results:
+        return None
 
+    buf = cStringIO.StringIO()
     ret = True
     for result in results:
         if result:
-            if ret:
-                _print_banner()
-                ret = False
-
-            print('%s: %s' % (color.color(color.CYAN, 'HOOK'), result.hook),
-                  file=sys.stderr)
             if result.files:
-                print('  FILES: %s' % (result.files,), file=sys.stderr)
+                print('  FILES: %s' % (result.files,), file=buf)
             lines = result.error.splitlines()
-            print('\n'.join('    %s' % (x,) for x in lines), file=sys.stderr)
-            print('', file=sys.stderr)
+            print('\n'.join('    %s' % (x,) for x in lines), file=buf)
+            ret = False
+    if ret:
+        return None
 
-    return ret
+    return buf.getvalue()
 
 
 def _get_project_hooks():
@@ -176,6 +165,9 @@ def _run_project_hooks(project_name, proj_dir=None,
         commit_list = rh.git.get_commits()
 
     ret = True
+
+    # Don't print newline at the start.
+    skip_newline = True
     for commit in commit_list:
         # Mix in some settings for our hooks.
         os.environ['PREUPLOAD_COMMIT'] = commit
@@ -183,14 +175,43 @@ def _run_project_hooks(project_name, proj_dir=None,
         desc = rh.git.get_commit_desc(commit)
         os.environ['PREUPLOAD_COMMIT_MESSAGE'] = desc
 
-        results = []
-        for hook in hooks:
+        if not skip_newline:
+            print()
+        else:
+            skip_newline = False
+
+        commit_summary = desc.splitlines()[0]
+
+        color = rh.terminal.Color()
+        running = color.color(color.YELLOW, "RUNNING")
+        passed = color.color(color.GREEN, "PASSED")
+        failed = color.color(color.RED, "FAILED")
+
+        print('[%s] %s (%s)' % (color.color(color.CYAN, "COMMIT"),
+                                commit_summary, commit[0:12]),
+              file=sys.stderr)
+
+        for name, hook in hooks:
+            status_line = "[%s] %s" % (running, name)
+            rh.terminal.print_status_line(status_line)
+
             hook_results = hook(project, commit, desc, diff)
-            if hook_results:
-                results.extend(hook_results)
-        if results:
-            if not _process_hook_results(project.name, commit, desc, results):
+
+            error = _process_hook_results(hook_results)
+            if error:
+                status_line = "[%s] %s" % (failed, name)
+            else:
+                status_line = "[%s] %s" % (passed, name)
+            rh.terminal.print_status_line(status_line, print_newline=True)
+
+            if error:
                 ret = False
+                print(error, file=sys.stderr, end='')
+
+    if not ret:
+        print('%s: %s: hooks failed' %
+              (color.color(color.RED, 'ERROR'), project_name),
+              file=sys.stderr)
 
     os.chdir(pwd)
     return ret

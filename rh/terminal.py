@@ -103,3 +103,17 @@ class Color(object):
             else:
                 self._enabled = os.isatty(sys.stdin.fileno())
         return self._enabled
+
+def print_status_line(line, print_newline=False):
+    """Clears the current terminal line, and prints line.
+
+    Args:
+      line: String to print.
+      print_newline: Print a newline at the end.
+    """
+    sys.stdout.write("\r")
+    sys.stdout.write(line)
+    sys.stdout.write("\x1B[K")
+    if print_newline:
+        sys.stdout.write("\n")
+    sys.stdout.flush()
