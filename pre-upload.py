@@ -53,44 +53,28 @@ REPOHOOKS_URL = 'https://android.googlesource.com/platform/tools/repohooks/'
 Project = collections.namedtuple('Project', ['name', 'dir', 'remote'])
 
 
-def _process_hook_results(project, commit, commit_desc, results):
-    """Prints the hook error to stderr with project and commit context
+def _process_hook_results(results):
+    """Returns an error string if an error occurred.
 
     Args:
-      project: The project name.
-      commit: The commit hash the errors belong to.
-      commit_desc: A string containing the commit message.
-      results: A list of HookResult objects.
+      results: A list of HookResult objects, or None.
 
     Returns:
-      False if any errors were found, else True.
+      error output if an error occurred, otherwise None
     """
-    color = rh.terminal.Color()
-    def _print_banner():
-        print('%s: %s: hooks failed' %
-              (color.color(color.RED, 'ERROR'), project),
-              file=sys.stderr)
 
-        commit_summary = commit_desc.splitlines()[0]
-        print('COMMIT: %s (%s)' % (commit[0:12], commit_summary),
-              file=sys.stderr)
+    if not results:
+        return None
 
-    ret = True
+    ret = ""
     for result in results:
         if result:
-            if ret:
-                _print_banner()
-                ret = False
-
-            print('%s: %s' % (color.color(color.CYAN, 'HOOK'), result.hook),
-                  file=sys.stderr)
             if result.files:
-                print('  FILES: %s' % (result.files,), file=sys.stderr)
+                ret += '  FILES: %s' % (result.files,)
             lines = result.error.splitlines()
-            print('\n'.join('    %s' % (x,) for x in lines), file=sys.stderr)
-            print('', file=sys.stderr)
+            ret += '\n'.join('    %s' % (x,) for x in lines)
 
-    return ret
+    return ret or None
 
 
 def _get_project_hooks():
@@ -176,6 +160,7 @@ def _run_project_hooks(project_name, proj_dir=None,
         commit_list = rh.git.get_commits()
 
     ret = True
+
     for commit in commit_list:
         # Mix in some settings for our hooks.
         os.environ['PREUPLOAD_COMMIT'] = commit
@@ -183,14 +168,36 @@ def _run_project_hooks(project_name, proj_dir=None,
         desc = rh.git.get_commit_desc(commit)
         os.environ['PREUPLOAD_COMMIT_MESSAGE'] = desc
 
-        results = []
-        for hook in hooks:
+        commit_summary = desc.splitlines()[0]
+
+        color = rh.terminal.Color()
+        running = color.color(color.YELLOW, 'RUNNING')
+        passed = color.color(color.GREEN, 'PASSED')
+        failed = color.color(color.RED, 'FAILED')
+
+        status_line = '[%s] %s (%s)' % (color.color(color.CYAN, 'COMMIT'),
+                                        commit_summary, commit[0:12])
+        rh.terminal.print_status_line(status_line, print_newline=True)
+
+        for i, (name, hook) in enumerate(hooks):
+            status_line = '[%s %d/%d] %s' % (running, i + 1, len(hooks), name)
+            rh.terminal.print_status_line(status_line)
+
             hook_results = hook(project, commit, desc, diff)
-            if hook_results:
-                results.extend(hook_results)
-        if results:
-            if not _process_hook_results(project.name, commit, desc, results):
+
+            error = _process_hook_results(hook_results)
+            if error:
                 ret = False
+                status_line = '[%s] %s' % (failed, name)
+                rh.terminal.print_status_line(status_line, print_newline=True)
+                print(error, file=sys.stderr)
+
+    if ret:
+        status_line = '[%s] repohooks for %s passed' % (passed, project_name)
+    else:
+        status_line = '[%s] repohooks for %s failed' % (failed, project_name)
+
+    rh.terminal.print_status_line(status_line, print_newline=True)
 
     os.chdir(pwd)
     return ret

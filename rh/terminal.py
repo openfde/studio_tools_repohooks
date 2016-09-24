@@ -101,5 +101,42 @@ class Color(object):
                 self._enabled = not rh.shell.boolean_shell_value(
                     os.environ['NOCOLOR'], False)
             else:
-                self._enabled = os.isatty(sys.stdin.fileno())
+                self._enabled = is_tty(sys.stderr)
         return self._enabled
+
+
+def is_tty(out):
+    """Returns whether the specified file object is a TTY.
+
+    Args:
+        out: Output file
+
+    Returns:
+        True if out is a TTY
+    """
+
+    try:
+        return os.isatty(out.fileno())
+    except IOError:
+        return False
+
+
+def print_status_line(line, print_newline=False):
+    """Clears the current terminal line, and prints line.
+
+    Args:
+      line: String to print.
+      print_newline: Print a newline at the end.
+    """
+
+    if is_tty(sys.stderr):
+        sys.stderr.write('\r')
+        sys.stderr.write(line)
+        sys.stderr.write('\x1B[K')
+        if print_newline:
+            sys.stderr.write('\n')
+    else:
+        sys.stderr.write(line)
+        sys.stderr.write('\n')
+
+    sys.stderr.flush()
