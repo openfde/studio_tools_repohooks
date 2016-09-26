@@ -34,6 +34,7 @@ del _path
 # pylint: disable=wrong-import-position
 import rh.shell
 import rh.signals
+from rh.six import (execf, string_types)
 
 
 class CommandResult(object):
@@ -143,12 +144,12 @@ def sudo_run_command(cmd, user='root', **kwargs):
     extra_env = kwargs.pop('extra_env', None)
     extra_env = {} if extra_env is None else extra_env.copy()
 
-    sudo_cmd.extend('%s=%s' % (k, v) for k, v in extra_env.iteritems())
+    sudo_cmd.extend('%s=%s' % (k, v) for k, v in extra_env.items())
 
     # Finally, block people from passing options to sudo.
     sudo_cmd.append('--')
 
-    if isinstance(cmd, basestring):
+    if isinstance(cmd, string_types):
         # We need to handle shell ourselves so the order is correct:
         #  $ sudo [sudo args] -- bash -c '[shell command]'
         # If we let RunCommand take care of it, we'd end up with:
@@ -325,8 +326,13 @@ def run_command(cmd, error_message=None, redirect_stdout=False,
     kill_timeout = float(kill_timeout)
 
     def _get_tempfile():
+        kwargs = {}
+        if sys.version_info.major < 3:
+            kwargs['bufsize'] = 0
+        else:
+            kwargs['buffering'] = 0
         try:
-            return tempfile.TemporaryFile(bufsize=0)
+            return tempfile.TemporaryFile(**kwargs)
         except EnvironmentError as e:
             if e.errno != errno.ENOENT:
                 raise
@@ -335,7 +341,7 @@ def run_command(cmd, error_message=None, redirect_stdout=False,
             # issue in this particular case since our usage gurantees deletion,
             # and since this is primarily triggered during hard cgroups
             # shutdown.
-            return tempfile.TemporaryFile(bufsize=0, dir='/tmp')
+            return tempfile.TemporaryFile(dir='/tmp', **kwargs)
 
     # Modify defaults based on parameters.
     # Note that tempfiles must be unbuffered else attempts to read
@@ -364,13 +370,13 @@ def run_command(cmd, error_message=None, redirect_stdout=False,
 
     # If input is a string, we'll create a pipe and send it through that.
     # Otherwise we assume it's a file object that can be read from directly.
-    if isinstance(input, basestring):
+    if isinstance(input, string_types):
         stdin = subprocess.PIPE
     elif input is not None:
         stdin = input
         input = None
 
-    if isinstance(cmd, basestring):
+    if isinstance(cmd, string_types):
         if not shell:
             raise Exception('Cannot run a string command without a shell')
         cmd = ['/bin/bash', '-c', cmd]
@@ -476,7 +482,7 @@ def collection(classname, **kwargs):
     def sn_init(self, **kwargs):
         """The new class's __init__ function."""
         # First verify the kwargs don't have excess settings.
-        valid_keys = set(self.__slots__[1:])
+        valid_keys = set(self.__slots__)
         these_keys = set(kwargs.keys())
         invalid_keys = these_keys - valid_keys
         if invalid_keys:
@@ -490,14 +496,13 @@ def collection(classname, **kwargs):
     def sn_repr(self):
         """The new class's __repr__ function."""
         return '%s(%s)' % (classname, ', '.join(
-            '%s=%r' % (k, getattr(self, k)) for k in self.__slots__[1:]))
+            '%s=%r' % (k, getattr(self, k)) for k in self.__slots__))
 
     # Give the new class a unique name and then generate the code for it.
     classname = 'Collection_%s' % classname
     expr = '\n'.join((
         'class %(classname)s(object):',
-        '  __slots__ = ["__defaults__", "%(slots)s"]',
-        '  __defaults__ = {}',
+        '  __slots__ = ["%(slots)s"]',
     )) % {
         'classname': classname,
         'slots': '", "'.join(sorted(str(k) for k in kwargs)),
@@ -505,7 +510,7 @@ def collection(classname, **kwargs):
 
     # Create the class in a local namespace as exec requires.
     namespace = {}
-    exec expr in namespace  # pylint: disable=exec-used
+    execf(expr, namespace)
     new_class = namespace[classname]
 
     # Bind the helpers.
