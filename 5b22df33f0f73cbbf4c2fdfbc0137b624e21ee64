@@ -72,6 +72,24 @@
     },
     {
       "key": {
+        "uuid": "c50e837c_0364ee13",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 169,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-09-26T22:16:31Z",
+      "side": 1,
+      "message": "it would help if you could clearly define what it is you\u0027re trying to fix.  the commit message is a bit ... thin.",
+      "parentUuid": "05197bc0_8883d704",
+      "revId": "5b22df33f0f73cbbf4c2fdfbc0137b624e21ee64",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "302f9f72_6dfe11fd",
         "filename": "pre-upload.py",
         "patchSetId": 1
