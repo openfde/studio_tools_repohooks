@@ -1,0 +1,72 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "853acb53_0193cab4",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-09-27T04:38:01Z",
+      "side": 1,
+      "message": "the only reason StringIO is used is so that we can use print below, but at that point, you might as well just concat the strings and avoid StringIO altogether",
+      "revId": "119c43c02f2f17d492c0252cc5fbecf6abbb5557",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "853acb53_21c5ae9f",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 192,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-09-27T04:38:01Z",
+      "side": 1,
+      "message": "this writes to stderr, but print_status_line writes to stdout.  only stdout gets flushed later on.",
+      "revId": "119c43c02f2f17d492c0252cc5fbecf6abbb5557",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "853acb53_c1b5e239",
+        "filename": "rh/terminal.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 106,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-09-27T04:38:01Z",
+      "side": 1,
+      "message": "two blank lines",
+      "revId": "119c43c02f2f17d492c0252cc5fbecf6abbb5557",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "853acb53_81b83a31",
+        "filename": "rh/terminal.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 114,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-09-27T04:38:01Z",
+      "side": 1,
+      "message": "should be single quotes",
+      "revId": "119c43c02f2f17d492c0252cc5fbecf6abbb5557",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
