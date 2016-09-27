@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c5af63ab_2a511f2d",
+        "filename": "rh/terminal.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 104,
+      "author": {
+        "id": 1079148
+      },
+      "writtenOn": "2016-09-27T07:28:44Z",
+      "side": 1,
+      "message": "Checking sys.stdin seemed wrong to me, but it might be essentially equivalent? Presumably we don\u0027t care that much about people doing something along the lines of `yes | repo upload ...`",
+      "revId": "f8ed37ad172a59251b128a236880c3edd6391537",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
