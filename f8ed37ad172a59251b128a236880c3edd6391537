@@ -2,6 +2,97 @@
   "comments": [
     {
       "key": {
+        "uuid": "226e750e_760c7048",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-09-30T21:44:43Z",
+      "side": 1,
+      "message": "drop this blank line",
+      "revId": "f8ed37ad172a59251b128a236880c3edd6391537",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "226e750e_3615d859",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-09-30T21:44:43Z",
+      "side": 1,
+      "message": "single quotes please",
+      "revId": "f8ed37ad172a59251b128a236880c3edd6391537",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "226e750e_56117460",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 171,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-09-30T21:44:43Z",
+      "side": 1,
+      "message": "seems like it\u0027d be better to limit:\n\n desc.split(\u0027\\n\u0027, 1)[0]",
+      "revId": "f8ed37ad172a59251b128a236880c3edd6391537",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "226e750e_b615684f",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 179,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-09-30T21:44:43Z",
+      "side": 1,
+      "message": "should the order be swapped to keep alignment more consistent ?\n\n [COMMIT] c692d47f3fad vunshare: add more todo\n [COMMIT] 910d108a504d ssh_config: update depot key\n\nvs\n\n [COMMIT] vunshare: add more todo (c692d47f3fad)\n [COMMIT] ssh_config: update depot key (910d108a504d)",
+      "revId": "f8ed37ad172a59251b128a236880c3edd6391537",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "226e750e_d61c6477",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 198,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-09-30T21:44:43Z",
+      "side": 1,
+      "message": "how about:\n\n status_line \u003d \u0027[%s] repohooks for %s %s\u0027 % (\n     passed if ret else failed,\n     project_name,\n     \u0027passed\u0027 if ret else \u0027failed\u0027)",
+      "range": {
+        "startLine": 195,
+        "startChar": 0,
+        "endLine": 198,
+        "endChar": 77
+      },
+      "revId": "f8ed37ad172a59251b128a236880c3edd6391537",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c5af63ab_2a511f2d",
         "filename": "rh/terminal.py",
         "patchSetId": 3
@@ -13,6 +104,154 @@
       "writtenOn": "2016-09-27T07:28:44Z",
       "side": 1,
       "message": "Checking sys.stdin seemed wrong to me, but it might be essentially equivalent? Presumably we don\u0027t care that much about people doing something along the lines of `yes | repo upload ...`",
+      "revId": "f8ed37ad172a59251b128a236880c3edd6391537",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "226e750e_161a5c87",
+        "filename": "rh/terminal.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-09-30T21:44:43Z",
+      "side": 1,
+      "message": "\"fh\" might be better here since we don\u0027t care if it\u0027s input or output, just that it\u0027s a file object (handle)",
+      "range": {
+        "startLine": 108,
+        "startChar": 11,
+        "endLine": 108,
+        "endChar": 14
+      },
+      "revId": "f8ed37ad172a59251b128a236880c3edd6391537",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "226e750e_760f5045",
+        "filename": "rh/terminal.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 112,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-09-30T21:44:43Z",
+      "side": 1,
+      "message": "two space indent\n\nmaybe describe it as \"File object to check\"",
+      "revId": "f8ed37ad172a59251b128a236880c3edd6391537",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "226e750e_5614d459",
+        "filename": "rh/terminal.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 115,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-09-30T21:44:43Z",
+      "side": 1,
+      "message": "two space indent",
+      "revId": "f8ed37ad172a59251b128a236880c3edd6391537",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "226e750e_b608c83a",
+        "filename": "rh/terminal.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 117,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-09-30T21:44:43Z",
+      "side": 1,
+      "message": "drop this blank line",
+      "revId": "f8ed37ad172a59251b128a236880c3edd6391537",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "226e750e_f6024018",
+        "filename": "rh/terminal.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 125,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-09-30T21:44:43Z",
+      "side": 1,
+      "message": "we use |line| when referring directly to an input arg",
+      "revId": "f8ed37ad172a59251b128a236880c3edd6391537",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "226e750e_d6ff44f4",
+        "filename": "rh/terminal.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 131,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-09-30T21:44:43Z",
+      "side": 1,
+      "message": "drop this blank line",
+      "revId": "f8ed37ad172a59251b128a236880c3edd6391537",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "226e750e_3602f817",
+        "filename": "rh/terminal.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-09-30T21:44:43Z",
+      "side": 1,
+      "message": "seems like one call would be better ?  this is a direct write, so the overhead of string concat will be lower i suspect.  and simpler to write.\n\n sys.stderr.write(\u0027\\r\u0027 + line + \u0027\\x1B[K\u0027)",
+      "range": {
+        "startLine": 133,
+        "startChar": 0,
+        "endLine": 135,
+        "endChar": 34
+      },
+      "revId": "f8ed37ad172a59251b128a236880c3edd6391537",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "226e750e_1607fc27",
+        "filename": "rh/terminal.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 136,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-09-30T21:44:43Z",
+      "side": 1,
+      "message": "shouldn\u0027t this be common code ?  i can see it either way.  but if it stays here, the docstring spec should be clarified.",
       "revId": "f8ed37ad172a59251b128a236880c3edd6391537",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
