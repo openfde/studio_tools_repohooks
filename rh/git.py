@@ -156,7 +156,8 @@ def get_affected_files(commit):
 
 def get_commits():
     """Returns a list of commits for this review."""
-    cmd = ['git', 'log', '%s..' % get_upstream_branch(), '--format=%H']
+    cmd = ['git', 'log', '%s..' % get_upstream_branch(), '--format=%H',
+           '--first-parent']
     return rh.utils.run_command(cmd, capture_output=True).output.split()
 
 
