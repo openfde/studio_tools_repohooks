@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "9cbb0bd1_792007c3",
+        "filename": "tools/clang-format.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1066743
+      },
+      "writtenOn": "2016-10-18T23:51:58Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fc632725_00b843a8",
+      "revId": "eda5a8084854c2d5fbbc21f402d9a9f6b57e89a9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "fc632725_40e99ba0",
         "filename": "tools/clang-format.py",
         "patchSetId": 1
@@ -53,6 +71,24 @@
     },
     {
       "key": {
+        "uuid": "9cbb0bd1_b901bf22",
+        "filename": "tools/clang-format.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1066743
+      },
+      "writtenOn": "2016-10-18T23:51:58Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fc632725_60e497ca",
+      "revId": "eda5a8084854c2d5fbbc21f402d9a9f6b57e89a9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "fc632725_c0d48bd5",
         "filename": "tools/clang-format.py",
         "patchSetId": 1
@@ -70,6 +106,24 @@
     },
     {
       "key": {
+        "uuid": "9cbb0bd1_d90e7351",
+        "filename": "tools/clang-format.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1066743
+      },
+      "writtenOn": "2016-10-18T23:51:58Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fc632725_c0d48bd5",
+      "revId": "eda5a8084854c2d5fbbc21f402d9a9f6b57e89a9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "fc632725_00fde349",
         "filename": "tools/clang-format.py",
         "patchSetId": 1
@@ -81,6 +135,24 @@
       "writtenOn": "2016-10-18T23:37:42Z",
       "side": 1,
       "message": "personal preference: move the ( to the next line, and then indent that line to the print( rather than just 4 spaces",
+      "revId": "eda5a8084854c2d5fbbc21f402d9a9f6b57e89a9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9cbb0bd1_f90b373e",
+        "filename": "tools/clang-format.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 96,
+      "author": {
+        "id": 1066743
+      },
+      "writtenOn": "2016-10-18T23:51:58Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fc632725_00fde349",
       "revId": "eda5a8084854c2d5fbbc21f402d9a9f6b57e89a9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
