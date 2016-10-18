@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "fc632725_a01b4f96",
+        "filename": "tools/clang-format.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-10-18T23:55:46Z",
+      "side": 1,
+      "message": "the help strings should be consistent in style -- capitalize the first word and put a period at the end\n\ncomes up with all the new args you\u0027ve added here",
+      "revId": "b47303daa1ceb932ec8c165ab96a292464955775",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fc632725_60113777",
+        "filename": "tools/clang-format.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-10-18T23:55:46Z",
+      "side": 1,
+      "message": "this should change to:\n\n opts \u003d parser.parse_args(argv)\n\nand then the use of \"files\" below should be changed to opts.files",
+      "revId": "b47303daa1ceb932ec8c165ab96a292464955775",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
