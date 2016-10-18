@@ -16,6 +16,24 @@
       "revId": "f4f94abf21761cc4b0e425379f8ec911fecd52ec",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9cbb0bd1_f953377f",
+        "filename": "rh/config.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 250,
+      "author": {
+        "id": 1066743
+      },
+      "writtenOn": "2016-10-18T04:52:24Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fc632725_03bfb8b4",
+      "revId": "f4f94abf21761cc4b0e425379f8ec911fecd52ec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
