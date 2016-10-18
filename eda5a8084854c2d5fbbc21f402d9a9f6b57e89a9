@@ -1,0 +1,89 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "fc632725_00b843a8",
+        "filename": "tools/clang-format.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-10-18T23:37:42Z",
+      "side": 1,
+      "message": "drop the + and the inner parens.  neither are needed.",
+      "revId": "eda5a8084854c2d5fbbc21f402d9a9f6b57e89a9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fc632725_40e99ba0",
+        "filename": "tools/clang-format.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-10-18T23:37:42Z",
+      "side": 1,
+      "message": "this is redundant -\u003e delete",
+      "revId": "eda5a8084854c2d5fbbc21f402d9a9f6b57e89a9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fc632725_60e497ca",
+        "filename": "tools/clang-format.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-10-18T23:37:42Z",
+      "side": 1,
+      "message": "drop the + and the inner parens.  neither are needed.",
+      "revId": "eda5a8084854c2d5fbbc21f402d9a9f6b57e89a9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fc632725_c0d48bd5",
+        "filename": "tools/clang-format.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-10-18T23:37:42Z",
+      "side": 1,
+      "message": "should move files into the parser itself using nargs\u003d\u0027*\u0027, then use standard parse_args() here",
+      "revId": "eda5a8084854c2d5fbbc21f402d9a9f6b57e89a9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fc632725_00fde349",
+        "filename": "tools/clang-format.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 96,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-10-18T23:37:42Z",
+      "side": 1,
+      "message": "personal preference: move the ( to the next line, and then indent that line to the print( rather than just 4 spaces",
+      "revId": "eda5a8084854c2d5fbbc21f402d9a9f6b57e89a9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
