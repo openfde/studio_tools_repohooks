@@ -54,6 +54,24 @@
     },
     {
       "key": {
+        "uuid": "9cbb0bd1_9904fb33",
+        "filename": "tools/clang-format.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1066743
+      },
+      "writtenOn": "2016-10-19T05:33:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fc632725_40e99ba0",
+      "revId": "eda5a8084854c2d5fbbc21f402d9a9f6b57e89a9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "fc632725_60e497ca",
         "filename": "tools/clang-format.py",
         "patchSetId": 1
