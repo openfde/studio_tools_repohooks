@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "9cbb0bd1_39fdaf00",
+        "filename": "tools/clang-format.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1066743
+      },
+      "writtenOn": "2016-10-19T00:02:25Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fc632725_a01b4f96",
+      "revId": "b47303daa1ceb932ec8c165ab96a292464955775",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "fc632725_60113777",
         "filename": "tools/clang-format.py",
         "patchSetId": 2
@@ -30,6 +48,24 @@
       "writtenOn": "2016-10-18T23:55:46Z",
       "side": 1,
       "message": "this should change to:\n\n opts \u003d parser.parse_args(argv)\n\nand then the use of \"files\" below should be changed to opts.files",
+      "revId": "b47303daa1ceb932ec8c165ab96a292464955775",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9cbb0bd1_59f2632f",
+        "filename": "tools/clang-format.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 1066743
+      },
+      "writtenOn": "2016-10-19T00:02:25Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fc632725_60113777",
       "revId": "b47303daa1ceb932ec8c165ab96a292464955775",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
