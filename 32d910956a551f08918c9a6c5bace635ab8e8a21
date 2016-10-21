@@ -116,6 +116,24 @@
       "revId": "32d910956a551f08918c9a6c5bace635ab8e8a21",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3cccdff8_3ae2698b",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-10-21T06:38:49Z",
+      "side": 1,
+      "message": "i think i misread your comment.  yes, it was returning a string before, and i incorrectly changed it to a list here.  it\u0027s been fixed in the latest version.\n\nthe new unittest caught it ;).",
+      "parentUuid": "3cccdff8_4c7053f9",
+      "revId": "32d910956a551f08918c9a6c5bace635ab8e8a21",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
