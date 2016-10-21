@@ -19,6 +19,29 @@
     },
     {
       "key": {
+        "uuid": "bc836f54_7285d853",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 1066743
+      },
+      "writtenOn": "2016-10-21T01:14:30Z",
+      "side": 1,
+      "message": "these will fail with the current setting since the same string has ${REPO_ROOT} and ${BUILD_OS}. They need to operate on and replace |arg| sequentially before appending it to |ret|.\n\nIt\u0027s also a bit surprising that only these two operate on substrings. That makes \"${PREUPLOAD_COMMIT}^\" not work, and that might be unexpected.",
+      "range": {
+        "startLine": 70,
+        "startChar": 12,
+        "endLine": 70,
+        "endChar": 16
+      },
+      "revId": "32d910956a551f08918c9a6c5bace635ab8e8a21",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3cccdff8_2cbb577b",
         "filename": "rh/hooks.py",
         "patchSetId": 2
