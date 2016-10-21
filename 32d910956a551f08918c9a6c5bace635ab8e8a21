@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "3cccdff8_ac9bc700",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-10-21T01:17:52Z",
+      "side": 1,
+      "message": "i\u0027ll try and bite the bullet and write some unittests for hooks already",
+      "parentUuid": "3cccdff8_2ce2378b",
+      "revId": "32d910956a551f08918c9a6c5bace635ab8e8a21",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "bc836f54_7285d853",
         "filename": "rh/hooks.py",
         "patchSetId": 2
@@ -42,6 +60,30 @@
     },
     {
       "key": {
+        "uuid": "3cccdff8_0c665b45",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-10-21T01:17:52Z",
+      "side": 1,
+      "message": "good idea ... i\u0027ll split the loops",
+      "parentUuid": "bc836f54_7285d853",
+      "range": {
+        "startLine": 70,
+        "startChar": 12,
+        "endLine": 70,
+        "endChar": 16
+      },
+      "revId": "32d910956a551f08918c9a6c5bace635ab8e8a21",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3cccdff8_2cbb577b",
         "filename": "rh/hooks.py",
         "patchSetId": 2
@@ -53,6 +95,24 @@
       "writtenOn": "2016-10-21T01:14:04Z",
       "side": 1,
       "message": "Unless I\u0027m missing something this doesn\u0027t work, since we\u0027re not splitting / joining the tool path like we were doing before.",
+      "revId": "32d910956a551f08918c9a6c5bace635ab8e8a21",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3cccdff8_4c7053f9",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-10-21T01:17:52Z",
+      "side": 1,
+      "message": "correct, but that\u0027s irrelevant to our practical usage",
+      "parentUuid": "3cccdff8_2cbb577b",
       "revId": "32d910956a551f08918c9a6c5bace635ab8e8a21",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
