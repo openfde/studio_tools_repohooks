@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3cccdff8_2ce2378b",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2016-10-21T01:14:04Z",
+      "side": 1,
+      "message": "Probably should test that Tool paths still work too",
+      "revId": "32d910956a551f08918c9a6c5bace635ab8e8a21",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3cccdff8_2cbb577b",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2016-10-21T01:14:04Z",
+      "side": 1,
+      "message": "Unless I\u0027m missing something this doesn\u0027t work, since we\u0027re not splitting / joining the tool path like we were doing before.",
+      "revId": "32d910956a551f08918c9a6c5bace635ab8e8a21",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
