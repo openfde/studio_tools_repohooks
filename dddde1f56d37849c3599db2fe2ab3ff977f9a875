@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "bc836f54_b2eee006",
+        "filename": "rh/hooks.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1066743
+      },
+      "writtenOn": "2016-10-21T06:55:22Z",
+      "side": 1,
+      "message": "nit: do you mind documenting this?",
+      "range": {
+        "startLine": 48,
+        "startChar": 23,
+        "endLine": 48,
+        "endChar": 27
+      },
+      "revId": "dddde1f56d37849c3599db2fe2ab3ff977f9a875",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
