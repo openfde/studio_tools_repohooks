@@ -48,6 +48,33 @@ class HookOptions(object):
         self._args = args
         self._tool_paths = tool_paths
 
+    @staticmethod
+    def expand_vars(args, diff=()):
+        """Perform place holder expansion on all of |args|.
+
+        Args:
+          args: The args to perform expansion on.
+          diff: The list of files that changed in the current commit.
+
+        Returns:
+          The updated |args| list.
+        """
+        ret = []
+        for arg in args:
+            if arg == '${PREUPLOAD_FILES}':
+                ret.extend(x.file for x in diff if x.status != 'D')
+            elif arg == '${PREUPLOAD_COMMIT_MESSAGE}':
+                ret.append(os.environ['PREUPLOAD_COMMIT_MESSAGE'])
+            elif arg == '${PREUPLOAD_COMMIT}':
+                ret.append(os.environ['PREUPLOAD_COMMIT'])
+            elif '${REPO_ROOT}' in arg:
+                ret.append(arg.replace('${REPO_ROOT}', rh.git.find_repo_root()))
+            elif '${BUILD_OS}' in arg:
+                ret.append(arg.replace('${BUILD_OS}', _get_build_os_name()))
+            else:
+                ret.append(arg)
+        return ret
+
     def args(self, default_args=(), diff=()):
         """Gets the hook arguments, after performing place holder expansion.
 
@@ -62,18 +89,7 @@ class HookOptions(object):
         if not args:
             args = default_args
 
-        ret = []
-        for arg in args:
-            if arg == '${PREUPLOAD_FILES}':
-                ret.extend(x.file for x in diff if x.status != 'D')
-            elif arg == '${PREUPLOAD_COMMIT_MESSAGE}':
-                ret.append(os.environ['PREUPLOAD_COMMIT_MESSAGE'])
-            elif arg == '${PREUPLOAD_COMMIT}':
-                ret.append(os.environ['PREUPLOAD_COMMIT'])
-            else:
-                ret.append(arg)
-
-        return ret
+        return self.expand_vars(args, diff=diff)
 
     def tool_path(self, tool_name):
         """Gets the path in which the |tool_name| executable can be found.
@@ -92,17 +108,7 @@ class HookOptions(object):
         if tool_name not in self._tool_paths:
             return TOOL_PATHS[tool_name]
 
-        components = []
-        tool_path = os.path.normpath(self._tool_paths[tool_name])
-        for component in tool_path.split(os.sep):
-            if component == '${REPO_ROOT}':
-                components.append(rh.git.find_repo_root())
-            elif component == '${BUILD_OS}':
-                components.append(_get_build_os_name())
-            else:
-                components.append(component)
-
-        return os.sep.join(components)
+        return self.expand_vars(os.path.normpath(self._tool_paths[tool_name]))
 
 
 def _run_command(cmd, **kwargs):
