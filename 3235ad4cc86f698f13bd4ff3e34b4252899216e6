@@ -116,6 +116,24 @@
       "revId": "3235ad4cc86f698f13bd4ff3e34b4252899216e6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6105d0c2_5a71118d",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 546,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-10-26T05:20:59Z",
+      "side": 1,
+      "message": "i don\u0027t think that assessment makes sense.  nothing in there is specific to bpfmt -- you could make the same exact argument for any of the other tools below.  bpfmt should follow the existing standard behavior.  if AOSP wants to set up a global default to guarantee that everyone uses the same one (i.e. via GLOBAL-PREUPLOAD.cfg), that\u0027s orthogonal to disabling it here.",
+      "parentUuid": "6105d0c2_3ae53d23",
+      "revId": "3235ad4cc86f698f13bd4ff3e34b4252899216e6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
