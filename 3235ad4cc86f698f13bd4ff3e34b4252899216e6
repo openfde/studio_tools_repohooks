@@ -1,0 +1,61 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a16b489a_1956ab45",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 138,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-10-26T04:38:16Z",
+      "side": 1,
+      "message": "you\u0027re running all blueprint files, not just ones named \"Android.bp\", so this probably should say:\n\n ...: Run blueprint files through `bpfmt`.",
+      "range": {
+        "startLine": 138,
+        "startChar": 15,
+        "endLine": 138,
+        "endChar": 25
+      },
+      "revId": "3235ad4cc86f698f13bd4ff3e34b4252899216e6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a16b489a_59602319",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 280,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-10-26T04:38:16Z",
+      "side": 1,
+      "message": "as a general thing, we use implicit bool checks like:\n\n if not bpfmt:\n\nthen again, i don\u0027t think this check should exist -- see below",
+      "revId": "3235ad4cc86f698f13bd4ff3e34b4252899216e6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a16b489a_39536f56",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 546,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-10-26T04:38:16Z",
+      "side": 1,
+      "message": "why not default to `bpfmt` ?  this means some people won\u0027t get the check, but others will, so people making bad code (and not getting checked) will penalize people other people who do have bpfmt available.",
+      "revId": "3235ad4cc86f698f13bd4ff3e34b4252899216e6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
