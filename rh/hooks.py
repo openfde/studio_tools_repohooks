@@ -294,15 +294,28 @@ def check_bpfmt(project, commit, _desc, diff, options=None):
 
     bpfmt = options.tool_path('bpfmt')
     cmd = [bpfmt, '-l'] + options.args((), filtered)
-    ret = []
+    files = []
     for d in filtered:
         data = rh.git.get_file_content(commit, d.file)
         result = _run_command(cmd, input=data)
         if result.output:
-            ret.append(rh.results.HookResult(
-                'bpfmt', project, commit, error=result.output,
-                files=(d.file,)))
-    return ret
+            files.append(d.file)
+
+    if not files:
+        return None
+
+    root = rh.git.find_repo_root()
+    files_from_root = [os.path.relpath(os.path.join(project.dir, x), root)
+                       for x in files]
+    error = ('The following files have formatting errors:\n'
+             '  %s\n'
+             'To fix this you can run:\n'
+             '  cd %s\n'
+             '  %s -w %s') % ('\n  '.join(files), root, bpfmt,
+                              ' '.join(files_from_root))
+    fixup_func = _fixup_func_caller([bpfmt, '-w'] + files)
+    return [rh.results.HookResult('bpfmt', project, commit, error=error,
+                                  fixup_func=fixup_func)]
 
 
 def check_checkpatch(project, commit, _desc, diff, options=None):
@@ -524,15 +537,28 @@ def check_gofmt(project, commit, _desc, diff, options=None):
 
     gofmt = options.tool_path('gofmt')
     cmd = [gofmt, '-l'] + options.args((), filtered)
-    ret = []
+    files = []
     for d in filtered:
         data = rh.git.get_file_content(commit, d.file)
         result = _run_command(cmd, input=data)
         if result.output:
-            ret.append(rh.results.HookResult(
-                'gofmt', project, commit, error=result.output,
-                files=(d.file,)))
-    return ret
+            files.append(d.file)
+
+    if not files:
+        return None
+
+    root = rh.git.find_repo_root()
+    files_from_root = [os.path.relpath(os.path.join(project.dir, x), root)
+                       for x in files]
+    error = ('The following files have formatting errors:\n'
+             '  %s\n'
+             'To fix this you can run:\n'
+             '  cd %s\n'
+             '  %s -w %s') % ('\n  '.join(files), root, gofmt,
+                              ' '.join(files_from_root))
+    fixup_func = _fixup_func_caller([gofmt, '-w'] + files)
+    return [rh.results.HookResult('gofmt', project, commit, error=error,
+                                  fixup_func=fixup_func)]
 
 
 def check_json(project, commit, _desc, diff, options=None):
