@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "6105d0c2_9af569da",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 138,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2016-10-26T04:59:53Z",
+      "side": 1,
+      "message": "I\u0027ll fix -- it\u0027s not actually all blueprint files, since it\u0027s not actually applied to the \u0027Blueprints\u0027 files, but there really only should be a single one of those in the tree, and that\u0027s managed upstream. But I\u0027ll update it.",
+      "parentUuid": "a16b489a_1956ab45",
+      "range": {
+        "startLine": 138,
+        "startChar": 15,
+        "endLine": 138,
+        "endChar": 25
+      },
+      "revId": "3235ad4cc86f698f13bd4ff3e34b4252899216e6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a16b489a_59602319",
         "filename": "rh/hooks.py",
         "patchSetId": 1
@@ -42,6 +66,24 @@
     },
     {
       "key": {
+        "uuid": "6105d0c2_1ae2f91a",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 280,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2016-10-26T04:59:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a16b489a_59602319",
+      "revId": "3235ad4cc86f698f13bd4ff3e34b4252899216e6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a16b489a_39536f56",
         "filename": "rh/hooks.py",
         "patchSetId": 1
@@ -53,6 +95,24 @@
       "writtenOn": "2016-10-26T04:38:16Z",
       "side": 1,
       "message": "why not default to `bpfmt` ?  this means some people won\u0027t get the check, but others will, so people making bad code (and not getting checked) will penalize people other people who do have bpfmt available.",
+      "revId": "3235ad4cc86f698f13bd4ff3e34b4252899216e6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6105d0c2_3ae53d23",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 546,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2016-10-26T04:59:53Z",
+      "side": 1,
+      "message": "That\u0027s what this fixes -- providing a default for any of these tools is dangerous, since people may or may not have them installed, or may have different versions. All of them should be using tools checked into the tree.\n\nBecause it\u0027s even less likely that bpfmt will be installed on a machine than any of the tools below, since it\u0027s basically android specific.\n\nThe goal here is to disable the bpfmt check if a tool path isn\u0027t specified in the configuration so that it\u0027s either available or not for everyone. And then we\u0027ll specify a tool path in the GLOBAL-PREUPLOAD.cfg, since I\u0027ve uploaded a prebuilt to prebuilts/build-tools/${BUILD_OS}/bin/bpfmt",
+      "parentUuid": "a16b489a_39536f56",
       "revId": "3235ad4cc86f698f13bd4ff3e34b4252899216e6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
