@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a16b489a_b9469f94",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 296,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-10-26T04:34:48Z",
+      "side": 1,
+      "message": "there\u0027s no need to line wrap this",
+      "range": {
+        "startLine": 295,
+        "startChar": 0,
+        "endLine": 296,
+        "endChar": 51
+      },
+      "revId": "8244bb98aba088b6e5f2abf5ad034db0c74414f3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a16b489a_d94b539b",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 453,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-10-26T04:34:48Z",
+      "side": 1,
+      "message": "no need to line wrap this",
+      "range": {
+        "startLine": 452,
+        "startChar": 0,
+        "endLine": 453,
+        "endChar": 51
+      },
+      "revId": "8244bb98aba088b6e5f2abf5ad034db0c74414f3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
