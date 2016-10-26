@@ -298,15 +298,20 @@ def check_bpfmt(project, commit, _desc, diff, options=None):
         return
 
     cmd = [bpfmt, '-l'] + options.args((), filtered)
-    ret = []
+    files = []
     for d in filtered:
         data = rh.git.get_file_content(commit, d.file)
         result = _run_command(cmd, input=data)
         if result.output:
-            ret.append(rh.results.HookResult(
-                'bpfmt', project, commit, error=result.output,
-                files=(d.file,)))
-    return ret
+            files.append(d.file)
+
+    if files:
+        bpfmt_rel = os.path.relpath(bpfmt)
+        error = ('format check failed, use `%s -w %s` to fix formatting:\n'
+                 '  %s') % (bpfmt_rel, ' '.join(files), '\n  '.join(files))
+        fixup_func = _fixup_func_caller([bpfmt, '-w'] + files)
+        return [rh.results.HookResult('bpfmt', project, commit, error=error,
+                                      fixup_func=fixup_func)]
 
 
 def check_checkpatch(project, commit, _desc, diff, options=None):
@@ -528,15 +533,20 @@ def check_gofmt(project, commit, _desc, diff, options=None):
 
     gofmt = options.tool_path('gofmt')
     cmd = [gofmt, '-l'] + options.args((), filtered)
-    ret = []
+    files = []
     for d in filtered:
         data = rh.git.get_file_content(commit, d.file)
         result = _run_command(cmd, input=data)
         if result.output:
-            ret.append(rh.results.HookResult(
-                'gofmt', project, commit, error=result.output,
-                files=(d.file,)))
-    return ret
+            files.append(d.file)
+
+    if files:
+        gofmt_rel = os.path.relpath(gofmt)
+        error = ('format check failed, use `%s -w` to fix formatting:\n'
+                 '  %s') % (gofmt_rel, '\n  '.join(files))
+        fixup_func = _fixup_func_caller([gofmt, '-w'])
+        return [rh.results.HookResult('gofmt', project, commit, error=error,
+                                      fixup_func=fixup_func)]
 
 
 def check_json(project, commit, _desc, diff, options=None):
