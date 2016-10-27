@@ -188,6 +188,24 @@
       "revId": "3235ad4cc86f698f13bd4ff3e34b4252899216e6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6105d0c2_16c92d0c",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 546,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-10-27T04:13:22Z",
+      "side": 1,
+      "message": "it is used by non-Android projects.  but even if that weren\u0027t the case, it wouldn\u0027t change my position.  the default is to \"just work\", and if you want to lock down tools, do it in GLOBAL-PREUPLOAD.cfg.  it\u0027s how we\u0027ve done every other tool, and logically it makes sense.",
+      "parentUuid": "6105d0c2_43b4891f",
+      "revId": "3235ad4cc86f698f13bd4ff3e34b4252899216e6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
