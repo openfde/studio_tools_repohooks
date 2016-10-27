@@ -170,6 +170,24 @@
       "revId": "3235ad4cc86f698f13bd4ff3e34b4252899216e6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6105d0c2_43b4891f",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 546,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2016-10-27T01:16:20Z",
+      "side": 1,
+      "message": "This branch of the project is part of AOSP, and doesn\u0027t have an upstream (since it\u0027s not in external) -- is it also used as an upstream for other projects?",
+      "parentUuid": "6105d0c2_daa7e1a2",
+      "revId": "3235ad4cc86f698f13bd4ff3e34b4252899216e6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
