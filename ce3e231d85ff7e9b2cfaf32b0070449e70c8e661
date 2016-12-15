@@ -1,0 +1,72 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5a051bc2_1a0039e2",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 151,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-12-15T22:12:22Z",
+      "side": 1,
+      "message": "could you link to the upstream project here for more details for people ?\n\nwe should prob do the same for the other linters, but i won\u0027t ask you to do that :).",
+      "revId": "ce3e231d85ff7e9b2cfaf32b0070449e70c8e661",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5a051bc2_fa18e55e",
+        "filename": "tools/google-java-format.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-12-15T22:12:22Z",
+      "side": 1,
+      "message": "should be a blank line after this",
+      "revId": "ce3e231d85ff7e9b2cfaf32b0070449e70c8e661",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5a051bc2_3a037df2",
+        "filename": "tools/google-java-format.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-12-15T22:12:22Z",
+      "side": 1,
+      "message": "i dislike $PATH manipulation in general because in this case you end up stuffing unrelated content into the search (what if `git` is in there too?).  in our usage today it probably doesn\u0027t matter, but this should be sorted out imo with upstream google-java-format guys.  you should be able to pass the tool name to them directly so we don\u0027t have to mess around with it at all.\n\nso file a FR upstream and link it here so we know when we can drop it.",
+      "revId": "ce3e231d85ff7e9b2cfaf32b0070449e70c8e661",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5a051bc2_da1d214d",
+        "filename": "tools/google-java-format.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-12-15T22:12:22Z",
+      "side": 1,
+      "message": "please link to the upstream FR in GH so we know when we can delete this code",
+      "revId": "ce3e231d85ff7e9b2cfaf32b0070449e70c8e661",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
