@@ -136,3 +136,36 @@ def print_status_line(line, print_newline=False):
 
     sys.stderr.write(output)
     sys.stderr.flush()
+
+
+def read_input(prompt):
+    """Python 2/3 glue."""
+    try:
+        return raw_input(prompt)
+    except NameError:
+        # Python 3 renamed raw_input() to input(), which is safe to call since
+        # it does not evaluate the input.
+        # pylint: disable=bad-builtin
+        return input(prompt)
+
+
+def confirm(prompt):
+    """Asks the user a yes/no question if sys.stdin is a TTY.
+
+    Args:
+      prompt: The question to present to the user.
+    """
+    if not is_tty(sys.stdin):
+        return False
+
+    prompt = '\n%s (yes/No)? ' % prompt
+
+    try:
+        response = read_input(prompt).lower()
+    except EOFError:
+        # If the user hits CTRL+D, use the default.
+        response = None
+
+    if not response:
+        return False
+    return 'yes'.startswith(response)
