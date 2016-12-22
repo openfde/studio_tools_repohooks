@@ -326,6 +326,24 @@
       "revId": "de73b3cbdf0a1f64e2f5840405cf755b4e9f7759",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f7498a7c_de37853d",
+        "filename": "rh/terminal.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 152,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-12-22T20:04:42Z",
+      "side": 1,
+      "message": "yeah, sorry about that.  many of the utility funcs in repohooks come from chromite.",
+      "parentUuid": "975f6e58_2dcbc564",
+      "revId": "de73b3cbdf0a1f64e2f5840405cf755b4e9f7759",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
