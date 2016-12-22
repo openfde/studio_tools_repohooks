@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "975f6e58_6d03fdc2",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 166,
+      "author": {
+        "id": 1066743
+      },
+      "writtenOn": "2016-12-22T17:32:28Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f7498a7c_53982ec4",
+      "revId": "de73b3cbdf0a1f64e2f5840405cf755b4e9f7759",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f7498a7c_53c14e92",
         "filename": "pre-upload.py",
         "patchSetId": 1
@@ -30,6 +48,30 @@
       "writtenOn": "2016-12-22T06:52:13Z",
       "side": 1,
       "message": "line wrap this whole arg list so you only need one\n\n print(\u0027......\u0027 %\n       (arg, arg, ........),\n       file\u003dsys.stderr)",
+      "range": {
+        "startLine": 187,
+        "startChar": 65,
+        "endLine": 189,
+        "endChar": 74
+      },
+      "revId": "de73b3cbdf0a1f64e2f5840405cf755b4e9f7759",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "975f6e58_8dfe518b",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 189,
+      "author": {
+        "id": 1066743
+      },
+      "writtenOn": "2016-12-22T17:32:28Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f7498a7c_53c14e92",
       "range": {
         "startLine": 187,
         "startChar": 65,
@@ -59,6 +101,24 @@
     },
     {
       "key": {
+        "uuid": "975f6e58_888bdf01",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 253,
+      "author": {
+        "id": 1066743
+      },
+      "writtenOn": "2016-12-22T17:32:28Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f7498a7c_937d8685",
+      "revId": "de73b3cbdf0a1f64e2f5840405cf755b4e9f7759",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f7498a7c_73bc4a0e",
         "filename": "rh/hooks.py",
         "patchSetId": 1
@@ -70,6 +130,24 @@
       "writtenOn": "2016-12-22T06:52:13Z",
       "side": 1,
       "message": "_run_command sets combine_stdout_stderr\u003dTrue, so this logic isn\u0027t terribly useful.  just return result.output all the time.",
+      "revId": "de73b3cbdf0a1f64e2f5840405cf755b4e9f7759",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "975f6e58_cd07a9cc",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 258,
+      "author": {
+        "id": 1066743
+      },
+      "writtenOn": "2016-12-22T17:32:28Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f7498a7c_73bc4a0e",
       "revId": "de73b3cbdf0a1f64e2f5840405cf755b4e9f7759",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -93,6 +171,24 @@
     },
     {
       "key": {
+        "uuid": "975f6e58_6ddc9d2f",
+        "filename": "rh/results.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1066743
+      },
+      "writtenOn": "2016-12-22T17:32:28Z",
+      "side": 1,
+      "message": "That sounds better, done.",
+      "parentUuid": "f7498a7c_d383fe56",
+      "revId": "de73b3cbdf0a1f64e2f5840405cf755b4e9f7759",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f7498a7c_b380824b",
         "filename": "rh/results.py",
         "patchSetId": 1
@@ -104,6 +200,24 @@
       "writtenOn": "2016-12-22T06:52:13Z",
       "side": 1,
       "message": "we use two spaces after periods.  same for below.",
+      "revId": "de73b3cbdf0a1f64e2f5840405cf755b4e9f7759",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "975f6e58_cdf049b1",
+        "filename": "rh/results.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1066743
+      },
+      "writtenOn": "2016-12-22T17:32:28Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f7498a7c_b380824b",
       "revId": "de73b3cbdf0a1f64e2f5840405cf755b4e9f7759",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -127,6 +241,24 @@
     },
     {
       "key": {
+        "uuid": "975f6e58_ede70df5",
+        "filename": "rh/terminal.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 141,
+      "author": {
+        "id": 1066743
+      },
+      "writtenOn": "2016-12-22T17:32:28Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f7498a7c_1392b6a4",
+      "revId": "de73b3cbdf0a1f64e2f5840405cf755b4e9f7759",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f7498a7c_f386fa68",
         "filename": "rh/terminal.py",
         "patchSetId": 1
@@ -144,6 +276,24 @@
     },
     {
       "key": {
+        "uuid": "975f6e58_4dc6f95e",
+        "filename": "rh/terminal.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 142,
+      "author": {
+        "id": 1066743
+      },
+      "writtenOn": "2016-12-22T17:32:28Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f7498a7c_f386fa68",
+      "revId": "de73b3cbdf0a1f64e2f5840405cf755b4e9f7759",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f7498a7c_338db286",
         "filename": "rh/terminal.py",
         "patchSetId": 1
@@ -155,6 +305,24 @@
       "writtenOn": "2016-12-22T06:52:13Z",
       "side": 1,
       "message": "let\u0027s import chromite.lib.cros_build_lib.BooleanPrompt instead",
+      "revId": "de73b3cbdf0a1f64e2f5840405cf755b4e9f7759",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "975f6e58_2dcbc564",
+        "filename": "rh/terminal.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 152,
+      "author": {
+        "id": 1066743
+      },
+      "writtenOn": "2016-12-22T17:32:28Z",
+      "side": 1,
+      "message": "By \"import\" did you mean copy? Done.",
+      "parentUuid": "f7498a7c_338db286",
       "revId": "de73b3cbdf0a1f64e2f5840405cf755b4e9f7759",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
