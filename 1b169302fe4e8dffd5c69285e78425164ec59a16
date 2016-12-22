@@ -1,0 +1,9 @@
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Code-Review+1: Luis Hector Chavez <lhchavez@google.com>
+Code-Review+2: Jeff Davidson <jpd@google.com>
+Verified+1: Jeff Davidson <jpd@google.com>
+Submitted-by: Jeff Davidson <jpd@google.com>
+Submitted-at: Thu, 22 Dec 2016 18:23:13 +0000
+Reviewed-on: https://android-review.googlesource.com/314996
+Project: platform/tools/repohooks
+Branch: refs/heads/master
