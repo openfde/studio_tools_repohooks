@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f7498a7c_9e10ed70",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 258,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-12-22T20:04:42Z",
+      "side": 1,
+      "message": "\"\"\" should be uncuddled here",
+      "revId": "1b536b42c71abbd45ad3e9d9fe2fb4df73f670c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
