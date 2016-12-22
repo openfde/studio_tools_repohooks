@@ -1,0 +1,163 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f7498a7c_53982ec4",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 166,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-12-22T06:52:13Z",
+      "side": 1,
+      "message": "drop this blank line",
+      "revId": "de73b3cbdf0a1f64e2f5840405cf755b4e9f7759",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f7498a7c_53c14e92",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 189,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-12-22T06:52:13Z",
+      "side": 1,
+      "message": "line wrap this whole arg list so you only need one\n\n print(\u0027......\u0027 %\n       (arg, arg, ........),\n       file\u003dsys.stderr)",
+      "range": {
+        "startLine": 187,
+        "startChar": 65,
+        "endLine": 189,
+        "endChar": 74
+      },
+      "revId": "de73b3cbdf0a1f64e2f5840405cf755b4e9f7759",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f7498a7c_937d8685",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 253,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-12-22T06:52:13Z",
+      "side": 1,
+      "message": "\"fix\" is too vague, as is the docstring below",
+      "revId": "de73b3cbdf0a1f64e2f5840405cf755b4e9f7759",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f7498a7c_73bc4a0e",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 258,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-12-22T06:52:13Z",
+      "side": 1,
+      "message": "_run_command sets combine_stdout_stderr\u003dTrue, so this logic isn\u0027t terribly useful.  just return result.output all the time.",
+      "revId": "de73b3cbdf0a1f64e2f5840405cf755b4e9f7759",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f7498a7c_d383fe56",
+        "filename": "rh/results.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-12-22T06:52:13Z",
+      "side": 1,
+      "message": "\"fix\" is too short/generic.  how about \"fixup_func\" ?",
+      "revId": "de73b3cbdf0a1f64e2f5840405cf755b4e9f7759",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f7498a7c_b380824b",
+        "filename": "rh/results.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-12-22T06:52:13Z",
+      "side": 1,
+      "message": "we use two spaces after periods.  same for below.",
+      "revId": "de73b3cbdf0a1f64e2f5840405cf755b4e9f7759",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f7498a7c_1392b6a4",
+        "filename": "rh/terminal.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 141,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-12-22T06:52:13Z",
+      "side": 1,
+      "message": "call it get_input to match chromite.lib.cros_build_lib.GetInput",
+      "revId": "de73b3cbdf0a1f64e2f5840405cf755b4e9f7759",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f7498a7c_f386fa68",
+        "filename": "rh/terminal.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 142,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-12-22T06:52:13Z",
+      "side": 1,
+      "message": "add \"for raw_input/input differences\"",
+      "revId": "de73b3cbdf0a1f64e2f5840405cf755b4e9f7759",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f7498a7c_338db286",
+        "filename": "rh/terminal.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 152,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2016-12-22T06:52:13Z",
+      "side": 1,
+      "message": "let\u0027s import chromite.lib.cros_build_lib.BooleanPrompt instead",
+      "revId": "de73b3cbdf0a1f64e2f5840405cf755b4e9f7759",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
