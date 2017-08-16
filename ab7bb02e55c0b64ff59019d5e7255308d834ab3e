@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c5427c44_84fe86fc",
+        "filename": "tools/pylint.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2017-08-16T19:00:41Z",
+      "side": 1,
+      "message": "this would be useful to have a comment like\n\n # We assume pylint is running in the top directory of the project,\n # so load the pylintrc file from there if it\u0027s available.",
+      "revId": "ab7bb02e55c0b64ff59019d5e7255308d834ab3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
