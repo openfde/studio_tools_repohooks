@@ -16,6 +16,24 @@
       "revId": "eca238c40033bc1d7f901172378cb3e2f121859d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "505ab06d_bdf2f986",
+        "filename": "tools/pylint.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1079733
+      },
+      "writtenOn": "2017-08-16T18:17:09Z",
+      "side": 1,
+      "message": "Thanks, that worked, didn\u0027t know the current directory is already the repo path.",
+      "parentUuid": "7a590c90_74de63d2",
+      "revId": "eca238c40033bc1d7f901172378cb3e2f121859d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
