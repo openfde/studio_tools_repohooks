@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7a590c90_74de63d2",
+        "filename": "tools/pylint.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2017-08-16T04:33:28Z",
+      "side": 1,
+      "message": "this is an android-specific variable which we don\u0027t allow in the code base\n\nthe use of .get() here implies you expect the variable might not be set in which case this will return None and throw an error anyways\n\nall that said, i\u0027m not sure why you need a full path in the first place.  the cwd is the top directory of the repo.  so you should be able to get the full path with:\n\n os.path.abspath(\u0027pylintrc\u0027)",
+      "revId": "eca238c40033bc1d7f901172378cb3e2f121859d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
