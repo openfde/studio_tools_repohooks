@@ -347,6 +347,39 @@ def check_commit_msg_bug_field(project, commit, desc, _diff, options=None):
     return [rh.results.HookResult('commit msg: "%s:" check' % (field,),
                                   project, commit, error=error)]
 
+CDD_MSG = """Commit message is missing a "CDD:" line.  It must match:
+%s
+
+The CDD: line should identify which MUST requirements are tested by listing the
+Compatibility Definition Document version, section number, and requirement id.
+
+For example:
+
+CDD: Android CDD 8.0 Section 7.2.3 C-1-1
+"""
+
+def check_commit_msg_cdd_field(project, commit, desc, _diff, options=None):
+    """Check the commit message for a 'CDD:' line."""
+    field = 'CDD'
+    regex = r'^%s: .*$' % (field,)
+    check_re = re.compile(regex)
+
+    if options.args():
+        raise ValueError('commit msg %s check takes no options' % (field,))
+
+    found = []
+    for line in desc.splitlines():
+        if check_re.match(line):
+            found.append(line)
+
+    if not found:
+        error = CDD_MSG % (regex)
+    else:
+        return
+
+    return [rh.results.HookResult('commit msg: "%s:" check' % (field,),
+                                  project, commit, error=error)]
+
 
 def check_commit_msg_changeid_field(project, commit, desc, _diff, options=None):
     """Check the commit message for a 'Change-Id:' line."""
@@ -542,6 +575,7 @@ BUILTIN_HOOKS = {
     'checkpatch': check_checkpatch,
     'clang_format': check_clang_format,
     'commit_msg_bug_field': check_commit_msg_bug_field,
+    'commit_msg_cdd_field': check_commit_msg_cdd_field,
     'commit_msg_changeid_field': check_commit_msg_changeid_field,
     'commit_msg_test_field': check_commit_msg_test_field,
     'cpplint': check_cpplint,

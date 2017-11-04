@@ -316,6 +316,23 @@ class BuiltinHooksTests(unittest.TestCase):
                 'subj\n\nBUG: 1234\n',
             ))
 
+    def test_commit_msg_cdd_field(self, _mock_check, _mock_run):
+        """Verify the commit_msg_cdd_field builtin hook."""
+        # Check some good messages.
+        self._test_commit_messages(
+            rh.hooks.check_commit_msg_cdd_field, True, (
+                'subj\n\nCDD: Android 8.0 Section 7.2.3 C-1-1\nChange-Id: blah',
+            ))
+
+        # Check some bad messages.
+        self._test_commit_messages(
+            rh.hooks.check_commit_msg_cdd_field, False, (
+                'subj\n\nChange-Id: blah',
+                'subj\n\ncdd: Android 8.0 Section 7.2.3 C-1-1\nChange-Id: blah',
+                'subj\n\nCdd: Android 8.0 Section 7.2.3 C-1-1\nChange-Id: blah',
+                'subj\n\nCDD=Android 8.0 Section 7.2.3 C-1-1\nChange-Id: blah',
+            ))
+
     def test_commit_msg_changeid_field(self, _mock_check, _mock_run):
         """Verify the commit_msg_changeid_field builtin hook."""
         # Check some good messages.
