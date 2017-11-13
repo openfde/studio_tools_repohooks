@@ -69,6 +69,24 @@
       "revId": "30b0d0f87d65fc1891a9e07dee1f165898c01fc3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3ff27dd8_d8fe4e9a",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 149,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2017-11-13T15:20:22Z",
+      "side": 1,
+      "message": "sorry, yes, it merges to error state rather than warning state\n\nthe reason for keeping warnings \u0026 errors sep is more for devs reading the output.  if one of the hooks displays a lot of warnings but only a single line error, but all of them gets displayed as an error, they\u0027ll end up chasing down a lot of non-fatal stuff (including things that were supposed to be optional) only to find out they really only needed to fix one thing.\n\ni don\u0027t think supporting both is that much more code.  add error_ret/warning_ret vars outside the for loop, then inside the for loop keep using the name \"ret\", just choose which xxx_ret var to append to based on is_warning status.",
+      "parentUuid": "47ea7ae7_31e88dea",
+      "revId": "30b0d0f87d65fc1891a9e07dee1f165898c01fc3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
