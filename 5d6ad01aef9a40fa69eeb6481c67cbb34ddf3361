@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "1984728e_929d8aa6",
+        "filename": "README.md",
+        "patchSetId": 3
+      },
+      "lineNbr": 225,
+      "author": {
+        "id": 1042886
+      },
+      "writtenOn": "2017-11-13T16:26:11Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "87f0f9a8_e3fd7c45",
+      "revId": "5d6ad01aef9a40fa69eeb6481c67cbb34ddf3361",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "3caa18bb_0b2fb91a",
         "filename": "pre-upload.py",
         "patchSetId": 3
@@ -36,6 +54,24 @@
     },
     {
       "key": {
+        "uuid": "026ae927_dbcf806e",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 153,
+      "author": {
+        "id": 1042886
+      },
+      "writtenOn": "2017-11-13T16:26:11Z",
+      "side": 1,
+      "message": "Ah, ok, like this?",
+      "parentUuid": "3caa18bb_0b2fb91a",
+      "revId": "5d6ad01aef9a40fa69eeb6481c67cbb34ddf3361",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "ba42a7d6_f44c3dbc",
         "filename": "pre-upload.py",
         "patchSetId": 3
@@ -47,6 +83,24 @@
       "writtenOn": "2017-11-13T16:20:31Z",
       "side": 1,
       "message": "this wouldn\u0027t allow fixup funcs to run on warnings.  i think you want:\n\n if error or warning:\n   if warning:\n     ...output...\n   if error:\n     ...output+ret...\n   ...fixup...",
+      "revId": "5d6ad01aef9a40fa69eeb6481c67cbb34ddf3361",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "66a1c437_a15c4b9a",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 300,
+      "author": {
+        "id": 1042886
+      },
+      "writtenOn": "2017-11-13T16:26:11Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ba42a7d6_f44c3dbc",
       "revId": "5d6ad01aef9a40fa69eeb6481c67cbb34ddf3361",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
