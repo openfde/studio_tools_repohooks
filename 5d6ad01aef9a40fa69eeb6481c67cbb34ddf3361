@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "87f0f9a8_e3fd7c45",
+        "filename": "README.md",
+        "patchSetId": 3
+      },
+      "lineNbr": 225,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2017-11-13T16:20:31Z",
+      "side": 1,
+      "message": "we\u0027ve been using two spaces after periods in this file",
+      "revId": "5d6ad01aef9a40fa69eeb6481c67cbb34ddf3361",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3caa18bb_0b2fb91a",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 153,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2017-11-13T16:20:31Z",
+      "side": 1,
+      "message": "what i meant was:\n\n ret \u003d \u0027\u0027\n ...existing ret logic...\n\n if result.is_warning():\n   warning_ret +\u003d ret\n else:\n   error_ret +\u003d ret",
+      "revId": "5d6ad01aef9a40fa69eeb6481c67cbb34ddf3361",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ba42a7d6_f44c3dbc",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 300,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2017-11-13T16:20:31Z",
+      "side": 1,
+      "message": "this wouldn\u0027t allow fixup funcs to run on warnings.  i think you want:\n\n if error or warning:\n   if warning:\n     ...output...\n   if error:\n     ...output+ret...\n   ...fixup...",
+      "revId": "5d6ad01aef9a40fa69eeb6481c67cbb34ddf3361",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
