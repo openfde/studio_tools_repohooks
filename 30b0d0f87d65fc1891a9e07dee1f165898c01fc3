@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "01d01aee_aeb346a4",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 139,
+      "author": {
+        "id": 1042886
+      },
+      "writtenOn": "2017-11-13T15:13:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cc0c85cb_7231d478",
+      "revId": "30b0d0f87d65fc1891a9e07dee1f165898c01fc3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "c55897d9_2a92e95b",
         "filename": "pre-upload.py",
         "patchSetId": 1
@@ -30,6 +48,24 @@
       "writtenOn": "2017-11-13T15:03:58Z",
       "side": 1,
       "message": "if there are multiple results where one is a warning and one is an error, this logic will mark everything as a warning\n\ni think you should return two strings ... one the set of errors and one the set of warnings",
+      "revId": "30b0d0f87d65fc1891a9e07dee1f165898c01fc3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "47ea7ae7_31e88dea",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 149,
+      "author": {
+        "id": 1042886
+      },
+      "writtenOn": "2017-11-13T15:13:22Z",
+      "side": 1,
+      "message": "This is correct, if any one of them is an error, it will not return that this is a warning.\n\nDo you think there is a lot of value out of separating warning strings/error strings if they both need to be printed and the only difference between them is whether upload is blocked?",
+      "parentUuid": "c55897d9_2a92e95b",
       "revId": "30b0d0f87d65fc1891a9e07dee1f165898c01fc3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
