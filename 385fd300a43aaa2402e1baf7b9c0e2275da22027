@@ -16,6 +16,24 @@
       "revId": "385fd300a43aaa2402e1baf7b9c0e2275da22027",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "096a40d3_1b38efdf",
+        "filename": "tools/google-java-format.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 1051468
+      },
+      "writtenOn": "2017-11-27T21:49:49Z",
+      "side": 1,
+      "message": "I used the same syntax defined in clang-format.py.\nhttps://android.googlesource.com/platform/tools/repohooks/+/refs/changes/51/548251/1/tools/clang-format.py",
+      "parentUuid": "5452d9a2_6256d5e3",
+      "revId": "385fd300a43aaa2402e1baf7b9c0e2275da22027",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
