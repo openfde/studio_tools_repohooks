@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5452d9a2_6256d5e3",
+        "filename": "tools/google-java-format.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2017-11-27T21:45:09Z",
+      "side": 1,
+      "message": "i think the type\u003d is incorrect here since you\u0027re using nargs ?  or does argparse apply the type to each individual element ?",
+      "revId": "385fd300a43aaa2402e1baf7b9c0e2275da22027",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
