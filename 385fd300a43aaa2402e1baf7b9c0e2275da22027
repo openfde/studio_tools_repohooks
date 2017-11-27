@@ -52,6 +52,24 @@
       "revId": "385fd300a43aaa2402e1baf7b9c0e2275da22027",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "72a38dae_c46c74b5",
+        "filename": "tools/google-java-format.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 1051468
+      },
+      "writtenOn": "2017-11-27T22:00:38Z",
+      "side": 1,
+      "message": "pylint.py follows a similar format, but doesn\u0027t specify type\u003d. After removing type\u003d, the tests still pass.",
+      "parentUuid": "096a40d3_1b38efdf",
+      "revId": "385fd300a43aaa2402e1baf7b9c0e2275da22027",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
