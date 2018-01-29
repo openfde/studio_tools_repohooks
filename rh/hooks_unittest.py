@@ -895,6 +895,43 @@ class BuiltinHooksTests(unittest.TestCase):
             self.project, 'commit', 'desc', diff, options=self.options)
         self.assertIsNotNone(ret)
 
+    def _test_whitespace(self, file_contents, expected_error_msg):
+        diff = [rh.git.RawDiffEntry(file='foo.java')]
+        with mock.patch.object(rh.git, 'get_file_content',
+                               return_value=file_contents):
+            expected_results = []
+            if expected_error_msg:
+                expected_results.append(rh.results.HookResult(
+                    'whitespace', self.project,
+                    'commit', expected_error_msg, ['foo.java']))
+            ret = rh.hooks.check_whitespace(
+                self.project, 'commit', 'desc', diff, options=self.options)
+            self.assertEqual(len(ret), len(expected_results))
+            for actual, expected in zip(ret, expected_results):
+                self.assertEqual(actual.error, expected.error)
+                self.assertEqual(actual.files, expected.files)
+
+    def test_whitespace(self, _mock_check, _mock_run):
+        """Verify proper white spacing passes the whitespace hook"""
+        self._test_whitespace('abc\ndef\n\ghi\n', None)
+
+    def test_whitespace_ignores_binaries(self, _mock_check, _mock_run):
+        """Verify "binary" files are skipped in the whitespace hook"""
+        self._test_whitespace('abc\0def \n\ghi\n', None)
+
+    def test_whitespace_eol_error(self, _mock_check, __mock_run):
+        """Verify whitespace at the end of a line is caught by whitespace hook"""
+        self._test_whitespace('abc\ndef \nghi\n', 'Line 2 delete trailing whitespace: def ')
+
+    def test_whitespace_no_newline_at_eof_error(self, _mock_check, __mock_run):
+        """Verify no newline at end of file is caught by whitespace hook"""
+        self._test_whitespace('abc\n\def\nghi', 'Missing newline at the end of the file')
+
+    def test_whitespace_too_many_newlines_at_eof_error(self, _mock_check,
+                                                       _mock_run):
+        """Verify multiple newlines at end of file is caught by whitespace hook"""
+        self._test_whitespace('abc\n\def\nghi\n\n', 'Delete trailing blank lines at the end of the file')
+
 
 if __name__ == '__main__':
     unittest.main()

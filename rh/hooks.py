@@ -1052,6 +1052,51 @@ def check_aidl_format(project, commit, _desc, diff, options=None):
     return ret
 
 
+def _check_whitespace(project, commit, diff):
+    """Checks for the following whitespace lints:
+    * Line ends in whitespace.
+    * File does not contain a newline at the end of the file
+    * File ends with multiple newlines
+    """
+    WHITESPACE_ENDING_RE = re.compile(r'\s$')
+    for d in diff:
+        if d.status == 'D':
+            continue # Skip deleted files
+
+        content = rh.git.get_file_content(commit, d.file)
+        if b'\0' in content.encode('utf-8', 'ignore'):
+            continue # Skip binary files
+
+        lines = content.splitlines()
+        if not lines:
+            continue # Skip empty files (or files with only newlines, unfortunately)
+
+        # Check for lines that end in whitespace
+        for lineno, line in enumerate(lines, start=1):
+            if WHITESPACE_ENDING_RE.search(line):
+                yield rh.results.HookResult(
+                    'whitespace', project,
+                    commit, 'Line %d delete trailing whitespace: %s' % (lineno, line), [d.file])
+
+        # Check for newline at end of the file
+        if not content.endswith('\n'):
+            yield rh.results.HookResult(
+                'whitespace', project, commit,
+                'Missing newline at the end of the file', [d.file])
+        # Check for multiple newlines at end of the file
+        elif content.endswith("\n\n"):
+            yield rh.results.HookResult(
+                'whitespace', project, commit,
+                'Delete trailing blank lines at the end of the file', [d.file])
+
+
+def check_whitespace(project, commit, _desc, diff, options=None):
+  """Checks that no line is added ending in whitespace."""
+  if options.args():
+    raise ValueError('whitespace check takes no options')
+  return list(_check_whitespace(project, commit, diff))
+
+
 # Hooks that projects can opt into.
 # Note: Make sure to keep the top level README.md up to date when adding more!
 BUILTIN_HOOKS = {
@@ -1076,6 +1121,7 @@ BUILTIN_HOOKS = {
     'pylint2': check_pylint2,
     'pylint3': check_pylint3,
     'rustfmt': check_rustfmt,
+    'whitespace': check_whitespace,
     'xmllint': check_xmllint,
 }
 
