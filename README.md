@@ -153,6 +153,7 @@ canned hooks already included geared towards AOSP style guidelines.
 * `jsonlint`: Verify JSON code is sane.
 * `pylint`: Run Python code through `pylint`.
 * `xmllint`: Run XML code through `xmllint`.
+* `whitespace`: Check that no lines ending in whitespace are added.
 
 Note: Builtin hooks tend to match specific filenames (e.g. `.json`).  If no
 files match in a specific commit, then the hook will be skipped for that commit.
@@ -242,7 +243,7 @@ without a bypass being required.
 * Add more checkers.
   * `clang-check`: Runs static analyzers against code.
   * License checking (like require AOSP header).
-  * Whitespace checking (trailing/tab mixing/etc...).
+  * More whitespace checking (tab mixing/ends of files/etc...).
   * Long line checking.
   * Commit message checks (correct format/BUG/TEST/SOB tags/etc...).
   * Markdown (gitiles) validator.

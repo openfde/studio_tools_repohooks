@@ -391,6 +391,54 @@ class BuiltinHooksTests(unittest.TestCase):
         self._test_file_filter(mock_check, rh.hooks.check_xmllint,
                                ('foo.xml',))
 
+    def test_whitespace(self, _mock_check, __mock_run):
+      diff = [rh.git.RawDiffEntry(file='foo.java')]
+      with mock.patch.object(rh.git, 'get_file_content',
+                             return_value='abc\ndef\nghi\n'):
+        ret = rh.hooks.check_whitespace(
+            self.project, 'commit', 'desc', diff, options=self.options)
+      self.assertEqual(len(ret), 0)
+
+    def test_whitespace_eol_error(self, _mock_check, __mock_run):
+      diff = [rh.git.RawDiffEntry(file='foo.java')]
+      with mock.patch.object(rh.git, 'get_file_content',
+                             return_value='abc\ndef \nghi\n'):
+        ret = rh.hooks.check_whitespace(
+            self.project, 'commit', 'desc', diff, options=self.options)
+      expected = rh.results.HookResult(
+          'check_whitespace', self.project,
+          'commit', 'Line 2 ends in whitespace: def ', ['foo.java'])
+      self.assertEqual(len(ret), 1)
+      self.assertEqual(ret[0].error, expected.error)
+      self.assertEqual(ret[0].files, expected.files)
+
+    def test_whitespace_no_newline_at_eof_error(self, _mock_check, __mock_run):
+      diff = [rh.git.RawDiffEntry(file='foo.java')]
+      with mock.patch.object(rh.git, 'get_file_content',
+                             return_value='abc\ndef\nghi'):
+        ret = rh.hooks.check_whitespace(
+            self.project, 'commit', 'desc', diff, options=self.options)
+      expected = rh.results.HookResult(
+          'check_whitespace', self.project,
+          'commit', 'No newline at the end of the file', ['foo.java'])
+      self.assertEqual(len(ret), 1)
+      self.assertEqual(ret[0].error, expected.error)
+      self.assertEqual(ret[0].files, expected.files)
+
+    def test_whitespace_too_many_newlines_at_eof_error(self, _mock_check,
+                                                       _mock_run):
+      diff = [rh.git.RawDiffEntry(file='foo.java')]
+      with mock.patch.object(rh.git, 'get_file_content',
+                             return_value='abc\ndef\nghi\n\n'):
+        ret = rh.hooks.check_whitespace(
+            self.project, 'commit', 'desc', diff, options=self.options)
+      expected = rh.results.HookResult(
+          'check_whitespace', self.project,
+          'commit', 'Too many newlines at the end of the file', ['foo.java'])
+      self.assertEqual(len(ret), 1)
+      self.assertEqual(ret[0].error, expected.error)
+      self.assertEqual(ret[0].files, expected.files)
+
 
 if __name__ == '__main__':
     unittest.main()
