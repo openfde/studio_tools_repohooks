@@ -1052,6 +1052,65 @@ def check_aidl_format(project, commit, _desc, diff, options=None):
     return ret
 
 
+def check_whitespace(project, commit, _desc, diff, options=None):
+    """Checks all text based files for whitespace lints.
+
+    The following checks are currently implemented:
+    * Line ends in whitespace.
+    * File does not contain a newline at the end of the file.
+    * File ends with multiple newlines.
+    * File starts with newline.
+    """
+    if options.args():
+        raise ValueError('whitespace check takes no options')
+
+    WHITESPACE_ENDING_RE = re.compile(r'\s$')
+
+    filtered = _filter_diff(diff, [r'.*'], [])
+    if not filtered:
+        return None
+
+    ret = []
+    for d in filtered:
+        content = rh.git.get_file_content(commit, d.file)
+        if b'\0' in content.encode('utf-8', 'ignore'):
+            # Skip binary files.
+            continue
+
+        lines = content.splitlines()
+        if not lines:
+            # Skip empty files.
+            continue
+
+        # Check for lines that end in whitespace.
+        for lineno, line in enumerate(lines, start=1):
+            if WHITESPACE_ENDING_RE.search(line):
+                ret.append(rh.results.HookResult(
+                    'whitespace', project,
+                    commit, f'Line {lineno} delete trailing whitespace: {line}', [d.file]))
+
+        # Check for newline at end of the file.
+        if not content.endswith('\n'):
+            ret.append(rh.results.HookResult(
+                'whitespace', project, commit,
+                'Missing newline at the end of the file', [d.file]))
+
+        # Check for a newline at beginning of the file.
+        if not lines[0]:
+            ret.append(rh.results.HookResult(
+                'whitespace', project, commit,
+                'Delete blank line at the start of the file', [d.file]))
+
+        # Check for multiple newlines at end of the file.
+        if len(lines) > 1 and not lines[-1]:
+            ret.append(rh.results.HookResult(
+                'whitespace', project, commit,
+                'Delete trailing blank lines at the end of the file', [d.file]))
+
+    return ret
+
+
+
 # Hooks that projects can opt into.
 # Note: Make sure to keep the top level README.md up to date when adding more!
 BUILTIN_HOOKS = {
@@ -1076,6 +1135,7 @@ BUILTIN_HOOKS = {
     'pylint2': check_pylint2,
     'pylint3': check_pylint3,
     'rustfmt': check_rustfmt,
+    'whitespace': check_whitespace,
     'xmllint': check_xmllint,
 }
 
