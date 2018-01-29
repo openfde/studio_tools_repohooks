@@ -537,6 +537,21 @@ def check_xmllint(project, commit, _desc, diff, options=None):
     return _check_cmd('xmllint', project, commit, cmd)
 
 
+def _check_whitespace(project, commit, diff):
+  """Checks that no line is added ending in whitespace."""
+  WHITESPACE_ENDING_RE = re.compile(r'\s$')
+  for d in diff:
+    if d.status != 'D':
+      for l in rh.git.get_file_content(commit, d.file).splitlines():
+        if WHITESPACE_ENDING_RE.search(l):
+          # TODO(chrismgray): This error message may not be helpful.
+          yield rh.results.HookResult(
+              'check_whitespace', project,
+              commit, 'Line ends in whitespace: %s' % (l), [d.file])
+
+def check_whitespace(project, commit, _desc, diff, options=None):
+  return list(_check_whitespace(project, commit, diff))
+
 # Hooks that projects can opt into.
 # Note: Make sure to keep the top level README.md up to date when adding more!
 BUILTIN_HOOKS = {
@@ -551,6 +566,7 @@ BUILTIN_HOOKS = {
     'jsonlint': check_json,
     'pylint': check_pylint,
     'xmllint': check_xmllint,
+    'whitespace': check_whitespace,
 }
 
 # Additional tools that the hooks can call with their default values.

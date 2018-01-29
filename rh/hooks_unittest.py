@@ -391,6 +391,23 @@ class BuiltinHooksTests(unittest.TestCase):
         self._test_file_filter(mock_check, rh.hooks.check_xmllint,
                                ('foo.xml',))
 
+    def test_whitespace(self, mock_check, _mock_run):
+      diff = [rh.git.RawDiffEntry(file='foo.java')]
+      with mock.patch.object(rh.git, 'get_file_content', return_value='abc\ndef \nghi'):
+        ret = rh.hooks.check_whitespace(
+            self.project, 'commit', 'desc', diff, options=self.options)
+      expected = rh.results.HookResult(
+          'check_whitespace', self.project,
+          'commit', 'Line ends in whitespace: def ', ['foo.java'])
+      self.assertEqual(len(ret), 1)
+      self.assertEqual(ret[0].error, expected.error)
+      self.assertEqual(ret[0].files, expected.files)
+
+      diff = [rh.git.RawDiffEntry(file='foo.java')]
+      with mock.patch.object(rh.git, 'get_file_content', return_value='abc\ndef\nghi'):
+        ret = rh.hooks.check_whitespace(
+            self.project, 'commit', 'desc', diff, options=self.options)
+      self.assertEqual(len(ret), 0)
 
 if __name__ == '__main__':
     unittest.main()

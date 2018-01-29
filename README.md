@@ -153,6 +153,7 @@ canned hooks already included geared towards AOSP style guidelines.
 * `jsonlint`: Verify JSON code is sane.
 * `pylint`: Run Python code through `pylint`.
 * `xmllint`: Run XML code through `xmllint`.
+* `whitespace`: Check that no lines ending in whitespace are added.
 
 Note: Builtin hooks tend to match specific filenames (e.g. `.json`).  If no
 files match in a specific commit, then the hook will be skipped for that commit.
