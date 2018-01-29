@@ -205,6 +205,7 @@ canned hooks already included geared towards AOSP style guidelines.
 * `pylint3`: Run Python code through `pylint` using Python 3.
 * `rustfmt`: Run Rust code through `rustfmt`.
 * `xmllint`: Run XML code through `xmllint`.
+* `whitespace`: Various whitespace related checks.
 
 Note: Builtin hooks tend to match specific filenames (e.g. `.json`).  If no
 files match in a specific commit, then the hook will be skipped for that commit.
@@ -328,7 +329,7 @@ without a bypass being required.
 * Add more checkers.
   * `clang-check`: Runs static analyzers against code.
   * License checking (like require AOSP header).
-  * Whitespace checking (trailing/tab mixing/etc...).
+  * More whitespace checking (tab mixing/tab usage/customizing permitted spacing/etc...).
   * Long line checking.
   * Commit message checks (correct format/BUG/TEST/SOB tags/etc...).
   * Markdown (gitiles) validator.
