@@ -1,0 +1,242 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "94501ace_3f6975cc",
+        "filename": "README.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 156,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-01-30T21:57:38Z",
+      "side": 1,
+      "message": "how about \"Various whitespace related checks.\" so we don\u0027t have to keep changing this wording in the future ;)",
+      "revId": "258ebb46149c5fbff142d2eb0f70f40f1f0dc55b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e6bc979e_039b0bd7",
+        "filename": "README.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 246,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-01-30T21:57:38Z",
+      "side": 1,
+      "message": "you implemented \"ends of files\" part i think\n\nhow about:\n\n * More whitespace checking (tab mixing/tab usage/customizing permitted spacing/etc...).",
+      "revId": "258ebb46149c5fbff142d2eb0f70f40f1f0dc55b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "72484f20_40286550",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 547,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-01-30T21:57:38Z",
+      "side": 1,
+      "message": "just do:\n\n if not lines:",
+      "revId": "258ebb46149c5fbff142d2eb0f70f40f1f0dc55b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a8689f6d_9bf4468a",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 549,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-01-30T21:57:38Z",
+      "side": 1,
+      "message": "blank line above this for loop\n\nuse \"line\" instead of \"l\".  in many fonts, the \"l\" is hard to read/distinguish from things like 1 or i.",
+      "revId": "258ebb46149c5fbff142d2eb0f70f40f1f0dc55b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "681b36a2_c095e228",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 554,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-01-30T21:57:38Z",
+      "side": 1,
+      "message": "how about:\n\n \u0027Line %d: delete trailing whitespace: %s\u0027\n\nthis way it\u0027s a clear command to the user what they have to do to rectify the situation",
+      "revId": "258ebb46149c5fbff142d2eb0f70f40f1f0dc55b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3e78015a_8d2cc28a",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 555,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-01-30T21:57:38Z",
+      "side": 1,
+      "message": "blank line above this",
+      "revId": "258ebb46149c5fbff142d2eb0f70f40f1f0dc55b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "168e1cee_334c6e82",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 558,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-01-30T21:57:38Z",
+      "side": 1,
+      "message": "how about:\n\n \u0027Missing newline at the end of the file\u0027",
+      "revId": "258ebb46149c5fbff142d2eb0f70f40f1f0dc55b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2972747e_b4786631",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 559,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-01-30T21:57:38Z",
+      "side": 1,
+      "message": "wouldn\u0027t this be equiv to:\n\n elif not lines[-1]:",
+      "revId": "258ebb46149c5fbff142d2eb0f70f40f1f0dc55b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0fccefd0_4c2d8572",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 562,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-01-30T21:57:38Z",
+      "side": 1,
+      "message": "how about:\n\n \u0027Delete trailing blank lines at the end of the file\u0027\n\nthis way it won\u0027t be confused with \u0027Delete newline at the end of the file\u0027 which is what we don\u0027t want :)",
+      "revId": "258ebb46149c5fbff142d2eb0f70f40f1f0dc55b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c026ca66_57dfe883",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 563,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-01-30T21:57:38Z",
+      "side": 1,
+      "message": "should we also add a check here:\n\n if not line[0]:\n   ... \u0027Delete leading blank lines at the start of the file\u0027 ...",
+      "revId": "258ebb46149c5fbff142d2eb0f70f40f1f0dc55b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8559a20f_ed3ec459",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 565,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-01-30T21:57:38Z",
+      "side": 1,
+      "message": "only two blank lines, not three",
+      "revId": "258ebb46149c5fbff142d2eb0f70f40f1f0dc55b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "53ed48e6_fba25170",
+        "filename": "rh/hooks_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 394,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-01-30T21:57:38Z",
+      "side": 1,
+      "message": "should only be one underscore before _mock_run",
+      "revId": "258ebb46149c5fbff142d2eb0f70f40f1f0dc55b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c5b01d81_af641393",
+        "filename": "rh/hooks_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 395,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-01-30T21:57:38Z",
+      "side": 1,
+      "message": "these tests share a lot of the same code.  how about adding a _test_whitespace helper func where you pass the inputs and expected outputs and it does the rest.",
+      "revId": "258ebb46149c5fbff142d2eb0f70f40f1f0dc55b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "000ab4ae_d11d2005",
+        "filename": "rh/hooks_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 402,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-01-30T21:57:38Z",
+      "side": 1,
+      "message": "each func should have a short docstring explaining what it\u0027s checking for.  i know the func name semi-encodes that info, but having a human readable string to scan is easier than unpacking camelcase or underscores.",
+      "revId": "258ebb46149c5fbff142d2eb0f70f40f1f0dc55b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
