@@ -1,0 +1,157 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c3fca337_3cbb215f",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 246,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-01-30T00:25:43Z",
+      "side": 1,
+      "message": "there\u0027s this TODO ;)",
+      "revId": "9e2c421d2b89627ea35dc8c9b88a95a0e7f7f65e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d826e420_3fcfdc09",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 540,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-01-30T00:25:43Z",
+      "side": 1,
+      "message": "seems like we should be able to check for trailing blank lines too, and a missing final newline",
+      "revId": "9e2c421d2b89627ea35dc8c9b88a95a0e7f7f65e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "06037ce7_3ac75c82",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 550,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-01-30T00:25:43Z",
+      "side": 1,
+      "message": "you should be able to keep track of the line number if you used enumerate() in this for loop",
+      "revId": "9e2c421d2b89627ea35dc8c9b88a95a0e7f7f65e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "08e31b2d_1f3c4b0b",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 551,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-01-30T00:25:43Z",
+      "side": 1,
+      "message": "two blank lines",
+      "revId": "9e2c421d2b89627ea35dc8c9b88a95a0e7f7f65e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "aec0dfee_724fc600",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 552,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-01-30T00:25:43Z",
+      "side": 1,
+      "message": "should have a docstring",
+      "revId": "9e2c421d2b89627ea35dc8c9b88a95a0e7f7f65e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "53981143_bd3e6dc0",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 553,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-01-30T00:25:43Z",
+      "side": 1,
+      "message": "this func should reject non-empty options.  look at check_commit_msg_bug_field as an example.",
+      "revId": "9e2c421d2b89627ea35dc8c9b88a95a0e7f7f65e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4b992c5b_f4a633f7",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 554,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-01-30T00:25:43Z",
+      "side": 1,
+      "message": "two blank lines",
+      "revId": "9e2c421d2b89627ea35dc8c9b88a95a0e7f7f65e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "71faf312_1f2cd0c5",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 569,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-01-30T00:25:43Z",
+      "side": 1,
+      "message": "should keep sorted",
+      "revId": "9e2c421d2b89627ea35dc8c9b88a95a0e7f7f65e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0587b86c_3d2b5043",
+        "filename": "rh/hooks_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 411,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-01-30T00:25:43Z",
+      "side": 1,
+      "message": "two blank lines",
+      "revId": "9e2c421d2b89627ea35dc8c9b88a95a0e7f7f65e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
