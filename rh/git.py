@@ -29,7 +29,6 @@ del _path
 # pylint: disable=wrong-import-position
 import rh.utils
 
-
 def get_upstream_remote():
     """Returns the current upstream remote name."""
     # First get the current branch name.
@@ -197,3 +196,9 @@ def find_repo_root(path=None):
             raise ValueError('Could not locate .repo in %s' % orig_path)
 
     return path
+
+def is_git_dir(path):
+    """Returns if the path is a valid git repository."""
+    cmd = ['git', 'rev-parse', '--resolve-git-dir', os.path.join(opts.dir, '.git')]
+    result = rh.utils.run_command(cmd, quiet=True, error_code_ok=True)
+    return result.returncode == 0
