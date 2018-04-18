@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "584e6617_d9b8b319",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-04-18T13:33:19Z",
+      "side": 1,
+      "message": "use \"git\" prefix\n\nthe commit body could use an explanation of what \"gitfiles\" has to do with this change.  it\u0027s not obvious how it\u0027s related to the actual commit.",
+      "revId": "0c6f5a21d735ade1e72dc3a0db2e44ebba0cdb24",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "494aa962_aa833ebb",
+        "filename": "rh/git.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 200,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-04-18T13:33:19Z",
+      "side": 1,
+      "message": "two blank lines",
+      "revId": "0c6f5a21d735ade1e72dc3a0db2e44ebba0cdb24",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "aa788fa7_8346f45f",
+        "filename": "rh/git.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 202,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-04-18T13:33:19Z",
+      "side": 1,
+      "message": "\"Returns True if ...\"",
+      "revId": "0c6f5a21d735ade1e72dc3a0db2e44ebba0cdb24",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
