@@ -1,0 +1,9 @@
+Code-Review+2: Mike Frysinger <vapier@google.com>
+Verified+1: Junichi Uekawa <uekawa@google.com>
+Autosubmit+1: Junichi Uekawa <uekawa@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-by: android-build-prod (mdb) <android-build-team-robot@google.com>
+Submitted-at: Fri, 27 Apr 2018 08:33:38 +0000
+Reviewed-on: https://android-review.googlesource.com/673851
+Project: platform/tools/repohooks
+Branch: refs/heads/master
