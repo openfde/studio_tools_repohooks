@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b969ca19_23e203e5",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-04-27T05:38:09Z",
+      "side": 1,
+      "message": "probably want to swap the order of these two words",
+      "range": {
+        "startLine": 9,
+        "startChar": 53,
+        "endLine": 10,
+        "endChar": 9
+      },
+      "revId": "bc787b7ca51efdaf90ca883abd81860a9c47a9d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8b2f92a9_43f68a18",
+        "filename": "tools/pylint.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-04-27T05:38:09Z",
+      "side": 1,
+      "message": "cmd[0] can be an absolute path to a tool like /some/custom/path/foo.  should we run this through basename then ?",
+      "revId": "bc787b7ca51efdaf90ca883abd81860a9c47a9d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
