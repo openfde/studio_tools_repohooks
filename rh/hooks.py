@@ -376,8 +376,10 @@ def check_commit_msg_changeid_field(project, commit, desc, _diff, options=None):
                                   project, commit, error=error)]
 
 
-TEST_MSG = """Commit message is missing a "Test:" line.  It must match:
-%s
+TEST_MSG = """Commit message is missing a "Test:" line.  It must match the
+following case-sensitive regex:
+
+    %s
 
 The Test: stanza is free-form and should describe how you tested your change.
 As a CL author, you'll have a consistent place to describe the testing strategy
