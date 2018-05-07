@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "afb35ada_6f8f76b0",
+        "filename": "rh/hooks.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 344,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-05-07T15:36:56Z",
+      "side": 1,
+      "message": "seems like you could keep the next two lines here and pack the string ?  not sure it\u0027s long enough (yet?) to make it unreadable ?\n\ni can go either way here",
+      "revId": "df4ee80ef997d49167ecfbcb9d53d8b2b5bca31a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
