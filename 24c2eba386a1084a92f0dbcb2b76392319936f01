@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "ac579ff7_9936d344",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 404,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-08-03T22:43:31Z",
+      "side": 1,
+      "message": "thanks ... haven\u0027t found an open source Python formatter yet that we can integrate, and pyformat is entirely internal.  been focusing on linting for the most part.",
+      "parentUuid": "48773288_1aad07a8",
+      "range": {
+        "startLine": 399,
+        "startChar": 0,
+        "endLine": 404,
+        "endChar": 46
+      },
+      "revId": "24c2eba386a1084a92f0dbcb2b76392319936f01",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ef5a7dcb_0c9e70bf",
         "filename": "rh/hooks.py",
         "patchSetId": 2
