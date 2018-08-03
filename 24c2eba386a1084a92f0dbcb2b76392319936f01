@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "48773288_1aad07a8",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 404,
+      "author": {
+        "id": 1076778
+      },
+      "writtenOn": "2018-08-03T22:09:20Z",
+      "side": 1,
+      "message": "Done.  FYI Eclipse\u0027s PEP8 autoformatter prefers that if not all arguments fit on one line, then each argument gets its own line.",
+      "parentUuid": "ce911292_76102ce7",
+      "range": {
+        "startLine": 399,
+        "startChar": 0,
+        "endLine": 404,
+        "endChar": 46
+      },
+      "revId": "24c2eba386a1084a92f0dbcb2b76392319936f01",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ef5a7dcb_0c9e70bf",
         "filename": "rh/hooks.py",
         "patchSetId": 2
@@ -39,6 +63,24 @@
       "revId": "24c2eba386a1084a92f0dbcb2b76392319936f01",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2dbd8cf4_617e7a1d",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 415,
+      "author": {
+        "id": 1076778
+      },
+      "writtenOn": "2018-08-03T22:09:20Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ef5a7dcb_0c9e70bf",
+      "revId": "24c2eba386a1084a92f0dbcb2b76392319936f01",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -74,6 +116,24 @@
       "revId": "24c2eba386a1084a92f0dbcb2b76392319936f01",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e053f1a4_4b656d02",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 421,
+      "author": {
+        "id": 1076778
+      },
+      "writtenOn": "2018-08-03T22:09:20Z",
+      "side": 1,
+      "message": "Done.  Thanks, thats much better.",
+      "parentUuid": "61287575_3e7107cd",
+      "revId": "24c2eba386a1084a92f0dbcb2b76392319936f01",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
