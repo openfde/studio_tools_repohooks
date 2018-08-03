@@ -1,0 +1,208 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ef657a70_3aa4e825",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 385,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-08-03T06:42:44Z",
+      "side": 1,
+      "message": "move this to the previous line",
+      "revId": "9558499a2bd160cb1d20fdff003290fc76487569",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8dd82803_38d566ab",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 386,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-08-03T06:42:44Z",
+      "side": 1,
+      "message": "quote it \u0026 drop the semi colon",
+      "revId": "9558499a2bd160cb1d20fdff003290fc76487569",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0144d00c_fec4972a",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 387,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-08-03T06:42:44Z",
+      "side": 1,
+      "message": "quote the \"${apk}\"",
+      "revId": "9558499a2bd160cb1d20fdff003290fc76487569",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "298074d6_82aa0a89",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 389,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-08-03T06:42:44Z",
+      "side": 1,
+      "message": "indent and drop the semi-colon",
+      "revId": "9558499a2bd160cb1d20fdff003290fc76487569",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ffb54c25_d8b6687d",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 390,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-08-03T06:42:44Z",
+      "side": 1,
+      "message": "drop the semi-colon",
+      "revId": "9558499a2bd160cb1d20fdff003290fc76487569",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "00eda325_954e61c9",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 397,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-08-03T06:42:44Z",
+      "side": 1,
+      "message": "this go/ link says it is deprecated ...",
+      "revId": "9558499a2bd160cb1d20fdff003290fc76487569",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "aa36a510_92bdb15b",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 424,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-08-03T06:42:44Z",
+      "side": 1,
+      "message": "there\u0027s no need to compile when you only use it once.  just use re.search below",
+      "revId": "9558499a2bd160cb1d20fdff003290fc76487569",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7542be86_8c2b8133",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 428,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-08-03T06:42:44Z",
+      "side": 1,
+      "message": "no need to use len()",
+      "revId": "9558499a2bd160cb1d20fdff003290fc76487569",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "72665923_fb3090b0",
+        "filename": "rh/hooks_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 353,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-08-03T06:42:44Z",
+      "side": 1,
+      "message": "add trailing commas",
+      "revId": "9558499a2bd160cb1d20fdff003290fc76487569",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e13bfd17_c172579f",
+        "filename": "rh/hooks_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 378,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-08-03T06:42:44Z",
+      "side": 1,
+      "message": "add trailing commas",
+      "revId": "9558499a2bd160cb1d20fdff003290fc76487569",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "86385208_22d796b7",
+        "filename": "rh/hooks_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 430,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-08-03T06:42:44Z",
+      "side": 1,
+      "message": "add trailing commas",
+      "revId": "9558499a2bd160cb1d20fdff003290fc76487569",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3f2f53af_630d3ffd",
+        "filename": "rh/hooks_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 433,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-08-03T06:42:44Z",
+      "side": 1,
+      "message": "only one blanke line",
+      "revId": "9558499a2bd160cb1d20fdff003290fc76487569",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
