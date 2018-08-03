@@ -2,6 +2,46 @@
   "comments": [
     {
       "key": {
+        "uuid": "ce911292_76102ce7",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 404,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-08-03T21:14:44Z",
+      "side": 1,
+      "message": "these should fit all on one line",
+      "range": {
+        "startLine": 399,
+        "startChar": 0,
+        "endLine": 404,
+        "endChar": 46
+      },
+      "revId": "24c2eba386a1084a92f0dbcb2b76392319936f01",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ef5a7dcb_0c9e70bf",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 415,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-08-03T21:14:44Z",
+      "side": 1,
+      "message": "if you unroll this, it\u0027ll give you a few more cols below\n\n regexes \u003d [\n     r\u0027.......\n     ......\n ]",
+      "revId": "24c2eba386a1084a92f0dbcb2b76392319936f01",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "5dadb6b6_b6d63da1",
         "filename": "rh/hooks.py",
         "patchSetId": 2
@@ -13,6 +53,24 @@
       "writtenOn": "2018-08-03T08:42:49Z",
       "side": 1,
       "message": "FYI I modified this part as well to account for the strings used with preview releases.  The regex is pretty messy now... let me know if you\u0027d prefer I break this out of the regex for loop and explicitly just check for one of the 4 different phrases used in a separate loop.",
+      "revId": "24c2eba386a1084a92f0dbcb2b76392319936f01",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "61287575_3e7107cd",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 421,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-08-03T21:14:44Z",
+      "side": 1,
+      "message": "i think if you split it so the groups are on dedicated lines, it\u0027ll read better\n\n r\u0027^This build IS( NOT)? suitable for \u0027\n r\u0027(preview|(preview or )?public) release\u0027\n r\u0027( but IS NOT suitable for public release)?\\.$\u0027",
+      "parentUuid": "5dadb6b6_b6d63da1",
       "revId": "24c2eba386a1084a92f0dbcb2b76392319936f01",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
