@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "b3cb6833_15c8ccbc",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 385,
+      "author": {
+        "id": 1076778
+      },
+      "writtenOn": "2018-08-03T08:38:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ef657a70_3aa4e825",
+      "revId": "9558499a2bd160cb1d20fdff003290fc76487569",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8dd82803_38d566ab",
         "filename": "rh/hooks.py",
         "patchSetId": 1
@@ -33,6 +51,24 @@
       "revId": "9558499a2bd160cb1d20fdff003290fc76487569",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "93ed6cd4_0276923d",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 386,
+      "author": {
+        "id": 1076778
+      },
+      "writtenOn": "2018-08-03T08:38:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8dd82803_38d566ab",
+      "revId": "9558499a2bd160cb1d20fdff003290fc76487569",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -53,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "820ac8d6_1c087a79",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 387,
+      "author": {
+        "id": 1076778
+      },
+      "writtenOn": "2018-08-03T08:38:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0144d00c_fec4972a",
+      "revId": "9558499a2bd160cb1d20fdff003290fc76487569",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "298074d6_82aa0a89",
         "filename": "rh/hooks.py",
         "patchSetId": 1
@@ -67,6 +121,24 @@
       "revId": "9558499a2bd160cb1d20fdff003290fc76487569",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ae6ada84_c88407fd",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 389,
+      "author": {
+        "id": 1076778
+      },
+      "writtenOn": "2018-08-03T08:38:53Z",
+      "side": 1,
+      "message": "Dropped the semi-colon.  It shouldn\u0027t need another indentation, though, since the previous grep line is also an indented continuation, right?",
+      "parentUuid": "298074d6_82aa0a89",
+      "revId": "9558499a2bd160cb1d20fdff003290fc76487569",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -87,6 +159,24 @@
     },
     {
       "key": {
+        "uuid": "a2a6a135_5b2062cf",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 390,
+      "author": {
+        "id": 1076778
+      },
+      "writtenOn": "2018-08-03T08:38:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ffb54c25_d8b6687d",
+      "revId": "9558499a2bd160cb1d20fdff003290fc76487569",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "00eda325_954e61c9",
         "filename": "rh/hooks.py",
         "patchSetId": 1
@@ -98,6 +188,24 @@
       "writtenOn": "2018-08-03T06:42:44Z",
       "side": 1,
       "message": "this go/ link says it is deprecated ...",
+      "revId": "9558499a2bd160cb1d20fdff003290fc76487569",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9e205e8d_2f720ce7",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 397,
+      "author": {
+        "id": 1076778
+      },
+      "writtenOn": "2018-08-03T08:38:53Z",
+      "side": 1,
+      "message": "Yea, that sites page in general was deprecated.  The new one (go/android-prebuilt) has the newer instructions.  However the new instructions aren\u0027t really suitable for AOSP, since it basically just says to run an internal script that handles generating the commit in the proper format.  I\u0027ve added a link to the newer instructions as well.",
+      "parentUuid": "00eda325_954e61c9",
       "revId": "9558499a2bd160cb1d20fdff003290fc76487569",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
@@ -121,6 +229,24 @@
     },
     {
       "key": {
+        "uuid": "dad15b98_d3c92d9f",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 424,
+      "author": {
+        "id": 1076778
+      },
+      "writtenOn": "2018-08-03T08:38:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "aa36a510_92bdb15b",
+      "revId": "9558499a2bd160cb1d20fdff003290fc76487569",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7542be86_8c2b8133",
         "filename": "rh/hooks.py",
         "patchSetId": 1
@@ -135,6 +261,24 @@
       "revId": "9558499a2bd160cb1d20fdff003290fc76487569",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "22d91181_a0f049fa",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 428,
+      "author": {
+        "id": 1076778
+      },
+      "writtenOn": "2018-08-03T08:38:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7542be86_8c2b8133",
+      "revId": "9558499a2bd160cb1d20fdff003290fc76487569",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -155,6 +299,24 @@
     },
     {
       "key": {
+        "uuid": "b047ba67_bfc01303",
+        "filename": "rh/hooks_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 353,
+      "author": {
+        "id": 1076778
+      },
+      "writtenOn": "2018-08-03T08:38:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "72665923_fb3090b0",
+      "revId": "9558499a2bd160cb1d20fdff003290fc76487569",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e13bfd17_c172579f",
         "filename": "rh/hooks_unittest.py",
         "patchSetId": 1
@@ -169,6 +331,24 @@
       "revId": "9558499a2bd160cb1d20fdff003290fc76487569",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bc767875_21eccef2",
+        "filename": "rh/hooks_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 378,
+      "author": {
+        "id": 1076778
+      },
+      "writtenOn": "2018-08-03T08:38:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e13bfd17_c172579f",
+      "revId": "9558499a2bd160cb1d20fdff003290fc76487569",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -189,6 +369,24 @@
     },
     {
       "key": {
+        "uuid": "ff4fd2b7_eeed8fc5",
+        "filename": "rh/hooks_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 430,
+      "author": {
+        "id": 1076778
+      },
+      "writtenOn": "2018-08-03T08:38:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "86385208_22d796b7",
+      "revId": "9558499a2bd160cb1d20fdff003290fc76487569",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3f2f53af_630d3ffd",
         "filename": "rh/hooks_unittest.py",
         "patchSetId": 1
@@ -203,6 +401,24 @@
       "revId": "9558499a2bd160cb1d20fdff003290fc76487569",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a2a2f1be_e2efbc96",
+        "filename": "rh/hooks_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 433,
+      "author": {
+        "id": 1076778
+      },
+      "writtenOn": "2018-08-03T08:38:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3f2f53af_630d3ffd",
+      "revId": "9558499a2bd160cb1d20fdff003290fc76487569",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
