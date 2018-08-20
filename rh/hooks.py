@@ -84,8 +84,7 @@ class Placeholders(object):
                     val = self.get(m.group(1))
                     if isinstance(val, str):
                         return val
-                    else:
-                        return ' '.join(val)
+                    return ' '.join(val)
                 ret.append(re.sub(r'\$\{(%s)\}' % ('|'.join(all_vars),),
                                   replace, arg))
 
@@ -246,9 +245,8 @@ def _get_build_os_name():
     system = platform.system()
     if 'Darwin' in system or 'Macintosh' in system:
         return 'darwin-x86'
-    else:
-        # TODO: Add more values if needed.
-        return 'linux-x86'
+    # TODO: Add more values if needed.
+    return 'linux-x86'
 
 
 def _fixup_func_caller(cmd, **kwargs):
@@ -312,7 +310,6 @@ def check_clang_format(project, commit, _desc, diff, options=None):
 
 def check_google_java_format(project, commit, _desc, _diff, options=None):
     """Run google-java-format on the commit."""
-
     tool = get_helper_path('google-java-format.py')
     google_java_format = options.tool_path('google-java-format')
     google_java_format_diff = options.tool_path('google-java-format-diff')
@@ -363,7 +360,7 @@ def check_commit_msg_changeid_field(project, commit, desc, _diff, options=None):
         if check_re.match(line):
             found.append(line)
 
-    if len(found) == 0:
+    if not found:
         error = ('Commit message is missing a "%s:" line.  It must match the\n'
                  'following case-sensitive regex:\n\n    %s') % (field, regex)
     elif len(found) > 1:
@@ -596,6 +593,20 @@ def check_xmllint(project, commit, _desc, diff, options=None):
     return _check_cmd('xmllint', project, commit, cmd)
 
 
+def check_test_mapping(project, commit, _desc, diff, options=None):
+    """Verify TEST_MAPPING files are valid."""
+    if options.args():
+        raise ValueError('TEST_MAPPING check takes no options')
+    filtered = _filter_diff(diff, [r'(^|.*/)TEST_MAPPING$'])
+    if not filtered:
+        return
+
+    testmapping_format = options.tool_path('test-mapping-format')
+    cmd = [testmapping_format] + options.args(
+        (project.dir, '${PREUPLOAD_FILES}',), filtered)
+    return _check_cmd('test-mapping-format', project, commit, cmd)
+
+
 # Hooks that projects can opt into.
 # Note: Make sure to keep the top level README.md up to date when adding more!
 BUILTIN_HOOKS = {
@@ -610,6 +621,7 @@ BUILTIN_HOOKS = {
     'google_java_format': check_google_java_format,
     'jsonlint': check_json,
     'pylint': check_pylint,
+    'test_mapping_format': check_test_mapping,
     'xmllint': check_xmllint,
 }
 
@@ -623,4 +635,5 @@ TOOL_PATHS = {
     'google-java-format': 'google-java-format',
     'google-java-format-diff': 'google-java-format-diff.py',
     'pylint': 'pylint',
+    'test-mapping-format': os.path.join(TOOLS_DIR, 'test_mapping_format.py'),
 }
