@@ -22,6 +22,30 @@
       "revId": "6a4993bca93fe46729691677e5edf0a09e183aa9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7d17e786_90395fd4",
+        "filename": "tools/test_mapping_format.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1088076
+      },
+      "writtenOn": "2018-08-21T22:45:36Z",
+      "side": 1,
+      "message": "other hooks have the same copyright header.\nMike, what do you think?",
+      "parentUuid": "0e9d8836_117b8af8",
+      "range": {
+        "startLine": 3,
+        "startChar": 15,
+        "endLine": 3,
+        "endChar": 32
+      },
+      "revId": "6a4993bca93fe46729691677e5edf0a09e183aa9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
