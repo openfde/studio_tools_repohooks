@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0e9d8836_117b8af8",
+        "filename": "tools/test_mapping_format.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1083173
+      },
+      "writtenOn": "2018-08-21T22:31:37Z",
+      "side": 1,
+      "message": "AOSP Project?",
+      "range": {
+        "startLine": 3,
+        "startChar": 15,
+        "endLine": 3,
+        "endChar": 32
+      },
+      "revId": "6a4993bca93fe46729691677e5edf0a09e183aa9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
