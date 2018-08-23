@@ -2,6 +2,57 @@
   "comments": [
     {
       "key": {
+        "uuid": "e17474cb_a15794a8",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 158,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-08-23T19:02:42Z",
+      "side": 1,
+      "message": "for people who don\u0027t know anything about Android, TEST_MAPPING is meaningless.  please link to some documentation and mention that this is Android specific.",
+      "revId": "6a4993bca93fe46729691677e5edf0a09e183aa9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "63bc8bb7_c76ac2b4",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-08-23T19:02:42Z",
+      "side": 1,
+      "message": "please leave unrelated style changes alone, or if you do want to land them, split them out into a sep CL",
+      "revId": "6a4993bca93fe46729691677e5edf0a09e183aa9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8fcc3ff7_41642a84",
+        "filename": "rh/hooks_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 517,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-08-23T19:02:42Z",
+      "side": 1,
+      "message": "you want IsNotNone instead of NotEqual",
+      "revId": "6a4993bca93fe46729691677e5edf0a09e183aa9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "0e9d8836_117b8af8",
         "filename": "tools/test_mapping_format.py",
         "patchSetId": 1
@@ -43,6 +94,155 @@
         "endLine": 3,
         "endChar": 32
       },
+      "revId": "6a4993bca93fe46729691677e5edf0a09e183aa9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "55c2ba56_50fffce5",
+        "filename": "tools/test_mapping_format.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-08-23T19:02:42Z",
+      "side": 1,
+      "message": "some of the tools don\u0027t come from AOSP.  this one is written by/for AOSP, so use the standard AOSP header instead.",
+      "parentUuid": "7d17e786_90395fd4",
+      "range": {
+        "startLine": 3,
+        "startChar": 15,
+        "endLine": 3,
+        "endChar": 32
+      },
+      "revId": "6a4993bca93fe46729691677e5edf0a09e183aa9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f5b310e2_351ac19d",
+        "filename": "tools/test_mapping_format.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-08-23T19:02:42Z",
+      "side": 1,
+      "message": "pystyle says to use Error suffixes.  and we should create a base one to start with.\n\nalso, instead of \"MalFormatted\", use \"Invalid\"\n\n class Error(Exception):\n   \"\"\"Base exception for all custom exceptions in this module.\"\"\"\n\n class InvalidTestMappingError(Error):\n   \"\"\"...\"\"\"",
+      "range": {
+        "startLine": 50,
+        "startChar": 6,
+        "endLine": 50,
+        "endChar": 29
+      },
+      "revId": "6a4993bca93fe46729691677e5edf0a09e183aa9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fb6e057d_a4347a21",
+        "filename": "tools/test_mapping_format.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-08-23T19:02:42Z",
+      "side": 1,
+      "message": "this should be split up into a series of funcs to make testing easier as well as simplify the code here and better scope the exception blocks\n\n def process_file(path):\n   with open(path) as fp:\n     return process_string(open.read())\n\n def process_string(data):\n   mapping \u003d json.loads(data)\n   return process_mapping(mapping)\n\n def proces_mapping(mapping):\n   ...now you\u0027ve got a real object...",
+      "revId": "6a4993bca93fe46729691677e5edf0a09e183aa9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f3f79094_19e2bf6a",
+        "filename": "tools/test_mapping_format.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 123,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-08-23T19:02:42Z",
+      "side": 1,
+      "message": "this should read:\n\n def main(argv):",
+      "revId": "6a4993bca93fe46729691677e5edf0a09e183aa9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ad15d11e_e77d0e73",
+        "filename": "tools/test_mapping_format.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-08-23T19:02:42Z",
+      "side": 1,
+      "message": "please set up a proper argparse interface now.  look at tools/pylint.py as an example.",
+      "revId": "6a4993bca93fe46729691677e5edf0a09e183aa9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "caf4121e_2b1968c1",
+        "filename": "tools/test_mapping_format.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 131,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-08-23T19:02:42Z",
+      "side": 1,
+      "message": "this should read:\n\n sys.exit(main(sys.argv[1:]))",
+      "revId": "6a4993bca93fe46729691677e5edf0a09e183aa9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a66bc172_09e47e41",
+        "filename": "tools/test_mapping_format_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-08-23T19:02:42Z",
+      "side": 1,
+      "message": "same comment as above",
+      "revId": "6a4993bca93fe46729691677e5edf0a09e183aa9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0d244ec8_e5271650",
+        "filename": "tools/test_mapping_format_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-08-23T19:02:42Z",
+      "side": 1,
+      "message": "blank line above this",
       "revId": "6a4993bca93fe46729691677e5edf0a09e183aa9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
