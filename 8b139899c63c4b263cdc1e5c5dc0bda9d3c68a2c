@@ -1,0 +1,146 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a73f617c_439273a3",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-08-26T16:00:00Z",
+      "side": 1,
+      "message": "can you add a bit more detail/explanation here ?",
+      "revId": "8b139899c63c4b263cdc1e5c5dc0bda9d3c68a2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e70dd60d_1731cd51",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 599,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-08-26T16:00:00Z",
+      "side": 1,
+      "message": "add \"android\" here too ?",
+      "revId": "8b139899c63c4b263cdc1e5c5dc0bda9d3c68a2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "44b38904_5248d4be",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 627,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-08-26T16:00:00Z",
+      "side": 1,
+      "message": "keep it sorted",
+      "revId": "8b139899c63c4b263cdc1e5c5dc0bda9d3c68a2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e9e7b56f_cec7236e",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 641,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-08-26T16:00:00Z",
+      "side": 1,
+      "message": "sorted",
+      "revId": "8b139899c63c4b263cdc1e5c5dc0bda9d3c68a2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2b14aced_cbc17ec8",
+        "filename": "tools/android_test_mapping_format.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-08-26T16:00:00Z",
+      "side": 1,
+      "message": "you can move this up to the previous line and stay in 80 cols",
+      "revId": "8b139899c63c4b263cdc1e5c5dc0bda9d3c68a2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9b3bd417_1b0c218f",
+        "filename": "tools/android_test_mapping_format.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-08-26T16:00:00Z",
+      "side": 1,
+      "message": "you can merge this:\n\n for option in test.get(OPTIONS, []):",
+      "range": {
+        "startLine": 83,
+        "startChar": 0,
+        "endLine": 84,
+        "endChar": 36
+      },
+      "revId": "8b139899c63c4b263cdc1e5c5dc0bda9d3c68a2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bfc8b904_7eda477b",
+        "filename": "tools/android_test_mapping_format.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 106,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-08-26T16:00:00Z",
+      "side": 1,
+      "message": "period at the end",
+      "revId": "8b139899c63c4b263cdc1e5c5dc0bda9d3c68a2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ffdd78ae_5ba259e2",
+        "filename": "tools/android_test_mapping_format.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-08-26T16:00:00Z",
+      "side": 1,
+      "message": "period at the end",
+      "revId": "8b139899c63c4b263cdc1e5c5dc0bda9d3c68a2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
