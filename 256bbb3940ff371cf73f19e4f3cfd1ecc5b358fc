@@ -22,6 +22,30 @@
       "revId": "256bbb3940ff371cf73f19e4f3cfd1ecc5b358fc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9258fc72_a1f242ad",
+        "filename": "PREUPLOAD.cfg",
+        "patchSetId": 2
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-10-08T19:50:56Z",
+      "side": 1,
+      "message": "i\u0027m not about to go down that rabbit hole, same as how repohooks uses the mock python library which isn\u0027t installed by default\n\ni\u0027m fine adding a README section or a script to `apt-get` things people need to do repohooks development",
+      "parentUuid": "84841664_2a54bf2e",
+      "range": {
+        "startLine": 4,
+        "startChar": 22,
+        "endLine": 4,
+        "endChar": 29
+      },
+      "revId": "256bbb3940ff371cf73f19e4f3cfd1ecc5b358fc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
