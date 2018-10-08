@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "84841664_2a54bf2e",
+        "filename": "PREUPLOAD.cfg",
+        "patchSetId": 2
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2018-10-08T19:48:12Z",
+      "side": 1,
+      "message": "python3 does not commonly exist on all of our development machines. compiling this as part of the build is the only way to use python3 given our host requirements.",
+      "range": {
+        "startLine": 4,
+        "startChar": 22,
+        "endLine": 4,
+        "endChar": 29
+      },
+      "revId": "256bbb3940ff371cf73f19e4f3cfd1ecc5b358fc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
