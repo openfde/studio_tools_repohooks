@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "8ee91f29_7d7a9f6e",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1088076
+      },
+      "writtenOn": "2018-11-28T03:24:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "dd91e526_d3433cdf",
+      "revId": "2075a6f4f1a2696404053b2aec3917e0232dae28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d451ca46_36952308",
         "filename": "tools/android_test_mapping_format.py",
         "patchSetId": 2
@@ -42,6 +60,30 @@
     },
     {
       "key": {
+        "uuid": "3a2c2489_1e98f9a6",
+        "filename": "tools/android_test_mapping_format.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1088076
+      },
+      "writtenOn": "2018-11-28T03:24:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d451ca46_36952308",
+      "range": {
+        "startLine": 83,
+        "startChar": 0,
+        "endLine": 84,
+        "endChar": 31
+      },
+      "revId": "2075a6f4f1a2696404053b2aec3917e0232dae28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ee0439cf_c9909a61",
         "filename": "tools/android_test_mapping_format_unittest.py",
         "patchSetId": 2
@@ -56,6 +98,24 @@
       "revId": "2075a6f4f1a2696404053b2aec3917e0232dae28",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "777d9bb6_38920973",
+        "filename": "tools/android_test_mapping_format_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1088076
+      },
+      "writtenOn": "2018-11-28T03:24:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ee0439cf_c9909a61",
+      "revId": "2075a6f4f1a2696404053b2aec3917e0232dae28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
