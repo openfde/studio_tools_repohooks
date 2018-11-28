@@ -32,6 +32,7 @@ IMPORTS = 'imports'
 NAME = 'name'
 OPTIONS = 'options'
 PATH = 'path'
+HOST = 'host'
 
 
 class Error(Exception):
@@ -79,12 +80,19 @@ def _validate_test(test, test_mapping_file):
             'Invalid test config in test mapping file %s. test config must '
             'a `name` setting. Failed test config: %s' %
             (test_mapping_file, test))
+    host = test.get(HOST)
+    if host and host != 'true':
+        raise InvalidTestMappingError(
+            'Invalid test config in test mapping file %s. `host` setting in '
+            'test config can only have value of `true`. Failed test config: %s'
+            % (test_mapping_file, test))
     for option in test.get(OPTIONS, []):
         if len(option) != 1:
             raise InvalidTestMappingError(
                 'Invalid option setting in test mapping file %s. each option '
                 'setting can only have one key-val setting. Failed entry: %s' %
                 (test_mapping_file, option))
+    host = test.get(HOST)
 
 
 def _load_file(test_mapping_file):
