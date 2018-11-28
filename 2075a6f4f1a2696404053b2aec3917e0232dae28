@@ -1,0 +1,61 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "dd91e526_d3433cdf",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-11-28T01:50:48Z",
+      "side": 1,
+      "message": "can you add the tool prefix to the commit message ?",
+      "revId": "2075a6f4f1a2696404053b2aec3917e0232dae28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d451ca46_36952308",
+        "filename": "tools/android_test_mapping_format.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-11-28T01:50:48Z",
+      "side": 1,
+      "message": "you can merge this into one line:\n\n if test.get(HOST, \u0027true\u0027) !\u003d \u0027true\u0027:",
+      "range": {
+        "startLine": 83,
+        "startChar": 0,
+        "endLine": 84,
+        "endChar": 31
+      },
+      "revId": "2075a6f4f1a2696404053b2aec3917e0232dae28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ee0439cf_c9909a61",
+        "filename": "tools/android_test_mapping_format_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-11-28T01:50:48Z",
+      "side": 1,
+      "message": "seems like you should put \"host\" into the name since that\u0027s really what you\u0027re testing",
+      "revId": "2075a6f4f1a2696404053b2aec3917e0232dae28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
