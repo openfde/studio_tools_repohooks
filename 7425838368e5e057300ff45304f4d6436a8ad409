@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c83578b5_f73fdee6",
+        "filename": "tools/android_test_mapping_format.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 112,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-12-10T23:26:12Z",
+      "side": 1,
+      "message": "i don\u0027t think we\u0027ve leveraged the logging module before in this project.  i wouldn\u0027t mind defining a standard policy for repohooks, but until then, best to stick to print(\u0027...\u0027, file\u003dsys.stderr) i think.",
+      "revId": "7425838368e5e057300ff45304f4d6436a8ad409",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a10f516f_af52ca8d",
+        "filename": "tools/android_test_mapping_format_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 186,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2018-12-10T23:26:12Z",
+      "side": 1,
+      "message": "we don\u0027t wrap the first line.  we shrink the content until it fits, and if we need to say more, write a follow up paragraph.\n\nmaybe something like:\n\n \"\"\"Verify invalid preferred_targets are rejected.\"\"\"",
+      "revId": "7425838368e5e057300ff45304f4d6436a8ad409",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
