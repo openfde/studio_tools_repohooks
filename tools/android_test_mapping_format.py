@@ -25,6 +25,7 @@ The goal of this script is to validate the format of TEST_MAPPING files:
 
 import argparse
 import json
+import logging
 import os
 import sys
 
@@ -33,6 +34,7 @@ NAME = 'name'
 OPTIONS = 'options'
 PATH = 'path'
 HOST = 'host'
+PREFERRED_TARGETS = 'preferred_targets'
 
 
 class Error(Exception):
@@ -85,6 +87,13 @@ def _validate_test(test, test_mapping_file):
             'Invalid test config in test mapping file %s. `host` setting in '
             'test config can only have boolean value of `true` or `false`. '
             'Failed test config: %s' % (test_mapping_file, test))
+    preferred_targets = test.get(PREFERRED_TARGETS, [])
+    if (not isinstance(preferred_targets, list) or
+            any(not isinstance(t, basestring) for t in preferred_targets)):
+        raise InvalidTestMappingError(
+            'Invalid test config in test mapping file %s. `preferred_targets` '
+            'setting in test config can only be a list of strings. Failed test '
+            'config: %s' % (test_mapping_file, test))
     for option in test.get(OPTIONS, []):
         if len(option) != 1:
             raise InvalidTestMappingError(
@@ -100,8 +109,9 @@ def _load_file(test_mapping_file):
             return json.load(file_obj)
     except ValueError as e:
         # The file is not a valid JSON file.
-        raise InvalidTestMappingError(
-            'Failed to parse JSON file %s, error: %s' % (test_mapping_file, e))
+        logging.error(
+            'Failed to parse JSON file %s, error: %s', test_mapping_file, e)
+        raise
 
 
 def process_file(test_mapping_file):
