@@ -1,0 +1,128 @@
+{
+  "definitions": {
+    "name": {
+      "$id": "#/properties/items/properties/name",
+      "type": "string",
+      "title": "Test Name",
+      "default": "",
+      "examples": [
+        "CtsAppTestCases"
+      ],
+      "pattern": "^(.*)$"
+    },
+    "host": {
+      "$id": "#/properties/items/properties/name",
+      "type": "boolean",
+      "title": "Whether this should run on a host"
+    },
+    "options": {
+      "$id": "#/properties/items/properties/options",
+      "type": "array",
+      "title": "Custom options to pass to Tradefed",
+      "items": {
+        "$id": "#/properties/items/properties/options/items",
+        "type": "object",
+        "title": "The Items Schema",
+        "properties": {
+          "include-filter": {
+            "$id": "#/properties/presubmit/items/properties/options/items/properties/include-filter",
+            "type": "string",
+            "title": "The Include-filter for the tests",
+            "default": "",
+            "examples": [
+              "android.app.cts.TaskDescriptionTest"
+            ],
+            "pattern": "^(.*)$"
+          },
+          "include-annotation": {
+            "$id": "#/properties/presubmit/items/properties/options/items/properties/include-annotation",
+            "type": "string",
+            "title": "The include-annotation Schema",
+            "default": "",
+            "examples": [
+              "android.platform.test.annotations.Presubmit"
+            ],
+            "pattern": "^(.*)$"
+          },
+          "exclude-annotation": {
+            "$id": "#/properties/presubmit/items/properties/options/items/properties/exclude-annotation",
+            "type": "string",
+            "title": "The include-annotation Schema",
+            "default": "",
+            "examples": [
+              "androidx.test.filters.FlakyTest"
+            ],
+            "pattern": "^(.*)$"
+          }
+        }
+      }
+    }
+  },
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "http://example.com/root.json",
+  "type": "object",
+  "title": "The Root Schema",
+  "minItems": 1,
+
+  "properties": {
+    "presubmit": {
+      "$id": "#/properties/presubmit",
+      "type": "array",
+      "title": "Presubmit test configuration",
+      "minItems": 1,
+      "items": {
+        "$id": "#/properties/presubmit/items",
+        "type": "object",
+        "title": "The Items Schema",
+        "required": [
+          "name"
+        ],
+        "properties": {
+          "name": { "$ref": "#/definitions/name" },
+          "options": { "$ref": "#/definitions/options" },
+          "host": { "$ref": "#/definitions/host" }
+        }
+      }
+    },
+    "postsubmit": {
+      "$id": "#/properties/postsubmit",
+      "type": "array",
+      "title": "Postsubmit test configuration",
+      "minItems": 1,
+      "items": {
+        "$id": "#/properties/postsubmit/items",
+        "type": "object",
+        "title": "The Items Schema",
+        "required": [
+          "name"
+        ],
+        "properties": {
+          "name": { "$ref": "#/definitions/name" },
+          "options": { "$ref": "#/definitions/options" },
+          "host": { "$ref": "#/definitions/host" }
+        }
+      }
+    },
+    "import": {
+      "$id": "#/properties/import",
+      "type": "array",
+      "title": "Allows you to include tests in other TEST_MAPPING files without copying the content",
+      "items": {
+        "$id": "#/properties/import/items",
+        "type": "object",
+        "properties": {
+          "path": {
+            "$id": "#/properties/items/properties/path",
+            "type": "string",
+            "title": "Absolute path to TEST_MAPPING directory",
+            "default": "",
+            "examples": [
+              "frameworks/base/services/core/java/com/android/server/am"
+            ],
+            "pattern": "^(.*)$"
+          }
+        }
+      }
+    }
+  }
+}
