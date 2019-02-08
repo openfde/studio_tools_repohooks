@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "206f56f8_7e886364",
+        "filename": "tools/TEST_MAPPING.config.json",
+        "patchSetId": 2
+      },
+      "lineNbr": 112,
+      "author": {
+        "id": 1088076
+      },
+      "writtenOn": "2019-02-08T02:48:50Z",
+      "side": 1,
+      "message": "We do support relative path.",
+      "range": {
+        "startLine": 112,
+        "startChar": 22,
+        "endLine": 112,
+        "endChar": 30
+      },
+      "revId": "4c74c284fcff06cb45454f7a9365b9b126549c5a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "65ad80c3_0ce33f4c",
+        "filename": "tools/TEST_MAPPING.config.json",
+        "patchSetId": 2
+      },
+      "lineNbr": 112,
+      "author": {
+        "id": 1088076
+      },
+      "writtenOn": "2019-02-08T02:48:50Z",
+      "side": 1,
+      "message": "FYI, the directory doesn\u0027t necessarily need to have a TEST_MAPPING file.\nimport will try to include all TEST_MAPPING files in that directory and its parent directories.\n\nThat is, import works like, as if some file in that directory is modified to trigger all related tests in TEST_MAPPING files.",
+      "range": {
+        "startLine": 112,
+        "startChar": 39,
+        "endLine": 112,
+        "endChar": 51
+      },
+      "revId": "4c74c284fcff06cb45454f7a9365b9b126549c5a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
