@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "02e1827b_5467270f",
+        "filename": "rh/hooks.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 308,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2019-05-29T17:52:26Z",
+      "side": 1,
+      "message": "the pythonic form is simply:\n\n if files:",
+      "revId": "0b4c8262e3ad6bd04e306bdd5a33e2f7f7277523",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6a38e219_ac7b96db",
+        "filename": "rh/hooks.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 543,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2019-05-29T17:52:26Z",
+      "side": 1,
+      "message": "same here",
+      "revId": "0b4c8262e3ad6bd04e306bdd5a33e2f7f7277523",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
