@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d9f1e491_73029e39",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2019-06-06T03:29:39Z",
+      "side": 1,
+      "message": "if we\u0027re providing a command for the user to copy \u0026 paste, imo it\u0027s easier if it\u0027s separated entirely from other text as they can double/triple click the whole line.  when it\u0027s embedded like this, they have to manually select the range between the backquotes.  so how about writing:\n\n Use this command to autofix errors:\n cd \u003ctop level of source repo\u003e\n ../../prebuilts/build-tools/linux-x86/bin/bpfmt -w Android.bp\n\nbtw, what if you have a stack of commits ?  this format is only going to run on HEAD right ?  should we make note of that in the error message (i.e. that they might have to manually rebase \u0026 run the command) ?",
+      "revId": "091e1fa07be2c0b3815f0e6528002c400963dc42",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f0fc5262_980dd535",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2019-06-06T03:29:39Z",
+      "side": 1,
+      "message": "the bpfmt example above includes the filenames in the command to run but this doesn\u0027t.  an oversight ?",
+      "revId": "091e1fa07be2c0b3815f0e6528002c400963dc42",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
