@@ -1,0 +1,89 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d4db1e25_0a2b97d8",
+        "filename": "README.md",
+        "patchSetId": 3
+      },
+      "lineNbr": 143,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2019-06-06T03:24:21Z",
+      "side": 1,
+      "message": "you can see below that we refer to the language/format name rather than the file suffix.  so rather than \"*.bp\", write \"Blueprint files\" (or similar).",
+      "revId": "316cae27c7c3f52f62f7f291a195b671b3fa9c4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "dd32552b_4dae9cfc",
+        "filename": "rh/hooks.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 294,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2019-06-06T03:24:21Z",
+      "side": 1,
+      "message": "use `return None` here.  i know other checks aren\u0027t doing that, but i have a CL to fix those, and be nice to just have this fixed from the start.",
+      "revId": "316cae27c7c3f52f62f7f291a195b671b3fa9c4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a98fd9b5_121a5e5e",
+        "filename": "rh/hooks.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 297,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2019-06-06T03:24:21Z",
+      "side": 1,
+      "message": "since we default it to \u0027bpfmt\u0027 now, there\u0027s no longer to check to see if it\u0027s falsy",
+      "revId": "316cae27c7c3f52f62f7f291a195b671b3fa9c4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "03d31861_51aec474",
+        "filename": "rh/hooks_unittest.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 298,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2019-06-06T03:24:21Z",
+      "side": 1,
+      "message": "self.assertIsNone",
+      "revId": "316cae27c7c3f52f62f7f291a195b671b3fa9c4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f14e8ed2_04c584aa",
+        "filename": "rh/hooks_unittest.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 305,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2019-06-06T03:24:21Z",
+      "side": 1,
+      "message": "self.assertIsNotNone",
+      "revId": "316cae27c7c3f52f62f7f291a195b671b3fa9c4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
