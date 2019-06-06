@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "bf48e00f_ac22902f",
+        "filename": "README.md",
+        "patchSetId": 3
+      },
+      "lineNbr": 143,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2019-06-06T05:25:14Z",
+      "side": 1,
+      "message": "We downplay the Blueprint name due to a naming conflict with go/blueprint.  We try to use \"Android.bp files\" instead in user-facing documentation, but there may be *.bp files that are not Android.bp files, so using that here seems misleading.  I can use \"Blueprint files\" if you feel strongly.",
+      "parentUuid": "d4db1e25_0a2b97d8",
+      "revId": "316cae27c7c3f52f62f7f291a195b671b3fa9c4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "dd32552b_4dae9cfc",
         "filename": "rh/hooks.py",
         "patchSetId": 3
