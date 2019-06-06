@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "31538786_2eed37a8",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2019-06-06T05:39:01Z",
+      "side": 1,
+      "message": "Is it worth printing a command at all if it repo can run the fixup command?\n\nIsn\u0027t the stack issue the same for all fixups?  git-clang-format --commit will restrict clang-format to lines that were modified in a commit, but it is still making reading HEAD and making changes to the working tree.",
+      "parentUuid": "d9f1e491_73029e39",
+      "revId": "091e1fa07be2c0b3815f0e6528002c400963dc42",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "f0fc5262_980dd535",
         "filename": "/COMMIT_MSG",
         "patchSetId": 4
@@ -30,6 +48,24 @@
       "writtenOn": "2019-06-06T03:29:39Z",
       "side": 1,
       "message": "the bpfmt example above includes the filenames in the command to run but this doesn\u0027t.  an oversight ?",
+      "revId": "091e1fa07be2c0b3815f0e6528002c400963dc42",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "61119c52_d0c9c32a",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2019-06-06T05:39:01Z",
+      "side": 1,
+      "message": "This should probably be `gofmt -w .`  bpfmt needs the list of files because there is an unfortunate mismatch between blueprint, which expects all files to be called Blueprints, and Soong, which uses Android.bp (because of the naming conflict with go/blueprint).  bpfmt will by default look recursively for files called Blueprints, so we pass an explicit list of *.bp files instead.  Maybe we should just extend bpfmt to look for Blueprints or *.bp.",
+      "parentUuid": "f0fc5262_980dd535",
       "revId": "091e1fa07be2c0b3815f0e6528002c400963dc42",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
