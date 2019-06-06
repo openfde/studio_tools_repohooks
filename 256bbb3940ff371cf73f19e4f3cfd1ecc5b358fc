@@ -46,6 +46,30 @@
       "revId": "256bbb3940ff371cf73f19e4f3cfd1ecc5b358fc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8295ce77_82964bdf",
+        "filename": "PREUPLOAD.cfg",
+        "patchSetId": 2
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2019-06-06T03:42:44Z",
+      "side": 1,
+      "message": "considering python2 is EOL this year, sounds like lack of python3 should no longer be a concern",
+      "parentUuid": "9258fc72_a1f242ad",
+      "range": {
+        "startLine": 4,
+        "startChar": 22,
+        "endLine": 4,
+        "endChar": 29
+      },
+      "revId": "256bbb3940ff371cf73f19e4f3cfd1ecc5b358fc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
