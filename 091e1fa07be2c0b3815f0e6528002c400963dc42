@@ -56,6 +56,24 @@
     },
     {
       "key": {
+        "uuid": "c32aaac3_4ed619a4",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2019-06-10T13:59:35Z",
+      "side": 1,
+      "message": "repo can\u0027t always run the fixup command.  we need to be ready to display it to the user in a way they can easily act upon.\n\nfor the git stack, clang-format output includes a commit id so it\u0027s clear what it was operating on.\n\ni agree that the issue is the same for all fixups, so we should hoist it out of the specific tool and centralize the format so each tool doesn\u0027t have to care.",
+      "parentUuid": "31538786_2eed37a8",
+      "revId": "091e1fa07be2c0b3815f0e6528002c400963dc42",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "f0fc5262_980dd535",
         "filename": "/COMMIT_MSG",
         "patchSetId": 4
