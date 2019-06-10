@@ -74,6 +74,24 @@
     },
     {
       "key": {
+        "uuid": "2f9b061e_ab1362ad",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2019-06-10T17:29:39Z",
+      "side": 1,
+      "message": "AFAICT, clang-format doesn\u0027t use the commit for anything except finding which files were modified, and these tools are now both explicitly providing the list relevant modified files on the command line, so they should have the same (albeit non-ideal) behavior as clang-format.\n\nIn any case, that seems unrelated to these new tools.",
+      "parentUuid": "c32aaac3_4ed619a4",
+      "revId": "091e1fa07be2c0b3815f0e6528002c400963dc42",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "f0fc5262_980dd535",
         "filename": "/COMMIT_MSG",
         "patchSetId": 4
