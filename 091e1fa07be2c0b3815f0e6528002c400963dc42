@@ -92,6 +92,24 @@
     },
     {
       "key": {
+        "uuid": "8f793403_e2e37753",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2019-06-12T21:08:29Z",
+      "side": 1,
+      "message": "\u003e AFAICT, clang-format doesn\u0027t use the commit for anything except finding which files were modified\n\nfairly certain that is incorrect, and a quick test here shows that it works intelligently\n\n \n $ .../clang-format.py --commit HEAD $PWD\n \u003cok\u003e\n $ .../clang-format.py --commit HEAD^ $PWD\nThe following files have formatting errors:\n        init/usermode-helper.cc\n\nyes, HEAD \u0026 HEAD^ modify usermode-helper.cc, but diff parts of the file (where HEAD is OK but HEAD^ has errors).\n\nour clang-format.py is just a wrapper to invoke git-clang-format with all the right args, and afaik that should DTRT here.\n\n\u003e In any case, that seems unrelated to these new tools.\n\nthe reason i\u0027m talking about clang-format is that i want the interfaces/behavior to be consistent for users.  i don\u0027t want the output/resolution to be arbitrarily different depending on the format.\n\natm, repohooks is duplicating the logic between tools/clang-format.py \u0026 tools/google-java-format.py, and this CL is further duplicating it between bpfmt \u0026 gofmt.  so before the situation gets any worse, i\u0027d rather figure out the UI in a common place so we don\u0027t have to have each fixup hook deal with it.",
+      "parentUuid": "2f9b061e_ab1362ad",
+      "revId": "091e1fa07be2c0b3815f0e6528002c400963dc42",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "f0fc5262_980dd535",
         "filename": "/COMMIT_MSG",
         "patchSetId": 4
