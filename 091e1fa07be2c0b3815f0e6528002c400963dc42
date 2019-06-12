@@ -128,6 +128,24 @@
     },
     {
       "key": {
+        "uuid": "dbedbb5d_9b39c55f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2019-06-12T22:55:37Z",
+      "side": 1,
+      "message": "\u003e clang-format.py is slightly smarter than gofmt/bpfmt in that it only fixes changed lines, but it still fixes the working tree, and it\u0027s up to the user to squash those changes into the appropriate place in the patch stack.\n\nabsolutely!  that\u0027s why the fixup logic in repohooks restricts itself as to when it\u0027ll try to autofix.  pre-upload.py:_attempt_fixes specifically restricts itself to only autofixing HEAD.  formatting failures in any other commit only trigger error messages.\n\n\u003e Trying to describe to an average git user how to get those changes into the right place seems really hard.\n\ni agree!  but i think there\u0027s a balance here we can maintain, and the fact that you\u0027re posting this CL to improve things means you agree :).\n\n\u003e The fixer could run git filter-branch to apply the fix directly to the git history, but that\u0027s generally considered a pretty dangerous command.\n\ni agree that repohooks def should not attempt to rewrite any history automatically.  i also agree that trying to do anything deep in the branch history is too far balance-wise.  this is the behavior we currently implement and i think we should retain.",
+      "parentUuid": "40802e61_5eaa0034",
+      "revId": "091e1fa07be2c0b3815f0e6528002c400963dc42",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "f0fc5262_980dd535",
         "filename": "/COMMIT_MSG",
         "patchSetId": 4
