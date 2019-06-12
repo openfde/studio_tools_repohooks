@@ -110,6 +110,24 @@
     },
     {
       "key": {
+        "uuid": "40802e61_5eaa0034",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2019-06-12T22:09:23Z",
+      "side": 1,
+      "message": "clang-format.py is slightly smarter than gofmt/bpfmt in that it only fixes changed lines, but it still fixes the working tree, and it\u0027s up to the user to squash those changes into the appropriate place in the patch stack.  Trying to describe to an average git user how to get those changes into the right place seems really hard.  The fixer could run git filter-branch to apply the fix directly to the git history, but that\u0027s generally considered a pretty dangerous command.",
+      "parentUuid": "8f793403_e2e37753",
+      "revId": "091e1fa07be2c0b3815f0e6528002c400963dc42",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "f0fc5262_980dd535",
         "filename": "/COMMIT_MSG",
         "patchSetId": 4
