@@ -1,0 +1,11 @@
+Autosubmit+1: Colin Cross <ccross@android.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Code-Review+1: kokoro <noreply+kokoro@google.com>
+Code-Review+2: Paul Duffin <paulduffin@google.com>
+Code-Review+2: Mike Frysinger <vapier@google.com>
+Verified+1: Paul Duffin <paulduffin@google.com>
+Submitted-by: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-at: Tue, 18 Jun 2019 16:27:38 +0000
+Reviewed-on: https://android-review.googlesource.com/c/platform/tools/repohooks/+/295130
+Project: platform/tools/repohooks
+Branch: refs/heads/master
