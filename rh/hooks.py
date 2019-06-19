@@ -299,9 +299,10 @@ def check_bpfmt(project, commit, _desc, diff, options=None):
         data = rh.git.get_file_content(commit, d.file)
         result = _run_command(cmd, input=data)
         if result.output:
+            fixup_func = _fixup_func_caller([bpfmt, '-w', d.file])
             ret.append(rh.results.HookResult(
                 'bpfmt', project, commit, error=result.output,
-                files=(d.file,)))
+                files=(d.file,), fixup_func=fixup_func))
     return ret
 
 
