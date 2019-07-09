@@ -28,6 +28,7 @@ from __future__ import print_function
 import argparse
 import json
 import os
+import re
 import sys
 
 IMPORTS = 'imports'
@@ -40,6 +41,11 @@ FILE_PATTERNS = 'file_patterns'
 TEST_MAPPING_URL = (
     'https://source.android.com/compatibility/tests/development/'
     'test-mapping')
+
+# Pattern used to identify double-quoted strings and '//'-format comments in
+# TEST_MAPPING file, but only double-quoted strings are included within the
+# matching group.
+_COMMENTS_RE = re.compile(r'(\"(?:[^\"\\]|\\.)*\"|(?=//))(?://.*)?')
 
 
 if sys.version_info.major < 3:
@@ -56,6 +62,19 @@ class Error(Exception):
 class InvalidTestMappingError(Error):
     """Exception to raise when detecting an invalid TEST_MAPPING file."""
 
+
+def filter_comments(test_mapping_file):
+    """Remove comments in TEST_MAPPING file to valid format. Only '//' is
+    regarded as comments.
+
+    Args:
+        test_mapping_file: Path to a TEST_MAPPING file.
+
+    Returns:
+        Valid json string without comments.
+    """
+    with open(test_mapping_file) as json_file:
+        return re.sub(_COMMENTS_RE, r"\1", json_file.read())
 
 def _validate_import(entry, test_mapping_file):
     """Validate an import setting.
@@ -124,8 +143,7 @@ def _validate_test(test, test_mapping_file):
 def _load_file(test_mapping_file):
     """Load a TEST_MAPPING file as a json file."""
     try:
-        with open(test_mapping_file) as file_obj:
-            return json.load(file_obj)
+        return json.loads(filter_comments(test_mapping_file))
     except ValueError as e:
         # The file is not a valid JSON file.
         print(
