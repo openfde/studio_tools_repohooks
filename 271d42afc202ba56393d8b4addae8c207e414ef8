@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e4862a28_3b702d50",
+        "filename": "tools/android_test_mapping_format.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2019-07-09T06:37:34Z",
+      "side": 1,
+      "message": "do you need to escape the \\\" ?  you\u0027re in a single quote, and \" has no special regex meaning ...",
+      "revId": "271d42afc202ba56393d8b4addae8c207e414ef8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a7ccdbbc_fec244d4",
+        "filename": "tools/android_test_mapping_format.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2019-07-09T06:37:34Z",
+      "side": 1,
+      "message": "first line of docstrings should be all on one line.  if you have more content, put it in the following paragraph.",
+      "revId": "271d42afc202ba56393d8b4addae8c207e414ef8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1b73444e_b89043a8",
+        "filename": "tools/android_test_mapping_format.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2019-07-09T06:37:34Z",
+      "side": 1,
+      "message": "two blank lines",
+      "revId": "271d42afc202ba56393d8b4addae8c207e414ef8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
