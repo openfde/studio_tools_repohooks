@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "acbfbacf_c35745d6",
+        "filename": "tools/android_test_mapping_format.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1330217
+      },
+      "writtenOn": "2019-07-09T06:55:03Z",
+      "side": 1,
+      "message": "Yeah, but it actually is en edge-case that wouldn\u0027t be filtered.\ne.g: \"bar\\\"//baz\"\n\nAfter discussing with Dan, we need to clean it up to make it robust.",
+      "parentUuid": "e4862a28_3b702d50",
+      "revId": "271d42afc202ba56393d8b4addae8c207e414ef8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "a7ccdbbc_fec244d4",
         "filename": "tools/android_test_mapping_format.py",
         "patchSetId": 1
@@ -36,6 +54,24 @@
     },
     {
       "key": {
+        "uuid": "e2757084_f93e3228",
+        "filename": "tools/android_test_mapping_format.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1330217
+      },
+      "writtenOn": "2019-07-09T06:55:03Z",
+      "side": 1,
+      "message": "Done, thanks for reviewing.",
+      "parentUuid": "a7ccdbbc_fec244d4",
+      "revId": "271d42afc202ba56393d8b4addae8c207e414ef8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1b73444e_b89043a8",
         "filename": "tools/android_test_mapping_format.py",
         "patchSetId": 1
@@ -47,6 +83,24 @@
       "writtenOn": "2019-07-09T06:37:34Z",
       "side": 1,
       "message": "two blank lines",
+      "revId": "271d42afc202ba56393d8b4addae8c207e414ef8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7d633afc_b427dbe0",
+        "filename": "tools/android_test_mapping_format.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 1330217
+      },
+      "writtenOn": "2019-07-09T06:55:03Z",
+      "side": 1,
+      "message": "Done, thanks for reviewing.",
+      "parentUuid": "1b73444e_b89043a8",
       "revId": "271d42afc202ba56393d8b4addae8c207e414ef8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
