@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "f4d33bd5_edc5f028",
+        "filename": "tools/android_test_mapping_format.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1330217
+      },
+      "writtenOn": "2019-07-11T04:29:30Z",
+      "side": 1,
+      "message": "Yeah, \\s is enough to cope with \\t.",
+      "parentUuid": "5b0b773a_635c65b0",
+      "range": {
+        "startLine": 46,
+        "startChar": 29,
+        "endLine": 46,
+        "endChar": 31
+      },
+      "revId": "23094d605b080e9a9a54560debffdfe79431f5b3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "bddfb710_4416b7ee",
         "filename": "tools/android_test_mapping_format.py",
         "patchSetId": 5
@@ -60,6 +84,24 @@
       "writtenOn": "2019-07-10T17:42:33Z",
       "side": 1,
       "message": "so this transforms the input by stripping whitespace/newlines \u0026 comment lines.  while it works, it might be confusing to users when the exception is processed below in _load_file.  the exception there will include line+char offsets in the transformed string, not in the original file.  so it\u0027ll require guesswork by the user to figure out where things are incorrect because the error message won\u0027t line up.\n\nthe way i\u0027ve handled this in the past is like:\n\n with open(test_mapping_file) as f:\n     return \u0027\u0027.join(_COMMENTS_RE.sub(\u0027\\n\u0027, x) for x in f.readlines())\n\nthis will replace all comment lines with an empty line.  this way at least the line number\u0027s in the error messages will be correct.  i don\u0027t remember if the column count is relative to the start of the line (in which case those will still be correct) or if it\u0027s relative to the start of the file (which is harder to keep correct, and this snippet doesn\u0027t).",
+      "revId": "23094d605b080e9a9a54560debffdfe79431f5b3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a4ec4767_79bfb19d",
+        "filename": "tools/android_test_mapping_format.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 1330217
+      },
+      "writtenOn": "2019-07-11T04:29:30Z",
+      "side": 1,
+      "message": "Complete keeping the line number the same as before.",
+      "parentUuid": "bddfb710_4416b7ee",
       "revId": "23094d605b080e9a9a54560debffdfe79431f5b3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
