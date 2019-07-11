@@ -46,6 +46,30 @@
       "revId": "e94c3f566250b3aa0c6ae8699d2c05889e6aae10",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a6522845_0fe3658c",
+        "filename": "tools/android_test_mapping_format.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1330217
+      },
+      "writtenOn": "2019-07-11T08:03:10Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "259a7b60_3bdb15ac",
+      "range": {
+        "startLine": 74,
+        "startChar": 0,
+        "endLine": 77,
+        "endChar": 26
+      },
+      "revId": "e94c3f566250b3aa0c6ae8699d2c05889e6aae10",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
