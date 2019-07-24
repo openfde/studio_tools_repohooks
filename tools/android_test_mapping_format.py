@@ -136,6 +136,10 @@ def _load_file(test_mapping_file):
 
 def process_file(test_mapping_file):
     """Validate a TEST_MAPPING file."""
+    # A non-existing TEST_MAPPING file might be passed in to be validated due
+    # to a stack of commits.
+    if not os.path.exists(test_mapping_file):
+        return
     test_mapping = _load_file(test_mapping_file)
     # Validate imports.
     for import_entry in test_mapping.get(IMPORTS, []):
