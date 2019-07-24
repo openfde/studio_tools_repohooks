@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0c164dde_7b6da7b7",
+        "filename": "tools/android_test_mapping_format.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 83,
+      "author": {
+        "id": 1308044
+      },
+      "writtenOn": "2019-07-24T12:21:11Z",
+      "side": 1,
+      "message": "This one is already be a string not an file obj.\n(return rh.utils.run_command(cmd, capture_output\u003dTrue).output)\nYou can not use this term I think.\nChange to something like json_file.split(\u0027\\n\u0027)",
+      "range": {
+        "startLine": 83,
+        "startChar": 65,
+        "endLine": 83,
+        "endChar": 74
+      },
+      "revId": "19ca40766e133d5864b7ba6ee56e9907c4490e9d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
