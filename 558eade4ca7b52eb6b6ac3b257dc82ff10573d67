@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "acb8e53c_ef255e6d",
+        "filename": "tools/android_test_mapping_format.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 196,
+      "author": {
+        "id": 1088076
+      },
+      "writtenOn": "2019-07-24T16:32:11Z",
+      "side": 1,
+      "message": "seems the method name can be updated. process_json?",
+      "range": {
+        "startLine": 196,
+        "startChar": 20,
+        "endLine": 196,
+        "endChar": 24
+      },
+      "revId": "558eade4ca7b52eb6b6ac3b257dc82ff10573d67",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
