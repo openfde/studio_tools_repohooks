@@ -2,6 +2,40 @@
   "comments": [
     {
       "key": {
+        "uuid": "1fa5b56e_7ca05c7c",
+        "filename": "rh/hooks.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 643,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2019-07-24T13:48:41Z",
+      "side": 1,
+      "message": "the trailing comma after PREUPLOAD_FILES isn\u0027t needed.  we only do that when there\u0027s a single element in a tuple.",
+      "revId": "19ca40766e133d5864b7ba6ee56e9907c4490e9d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cfac935f_d73db3b8",
+        "filename": "tools/android_test_mapping_format.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2019-07-24T13:48:41Z",
+      "side": 1,
+      "message": "since it is data now, maybe:\n\n json_data: TEST_MAPPING file content (as a string).",
+      "revId": "19ca40766e133d5864b7ba6ee56e9907c4490e9d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "0c164dde_7b6da7b7",
         "filename": "tools/android_test_mapping_format.py",
         "patchSetId": 3
@@ -19,6 +53,81 @@
         "endLine": 83,
         "endChar": 74
       },
+      "revId": "19ca40766e133d5864b7ba6ee56e9907c4490e9d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "52f1c314_1b57659b",
+        "filename": "tools/android_test_mapping_format.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 83,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2019-07-24T13:48:41Z",
+      "side": 1,
+      "message": "json_file.splitlines() would handle that",
+      "parentUuid": "0c164dde_7b6da7b7",
+      "range": {
+        "startLine": 83,
+        "startChar": 65,
+        "endLine": 83,
+        "endChar": 74
+      },
+      "revId": "19ca40766e133d5864b7ba6ee56e9907c4490e9d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f12b9aed_3ce313d4",
+        "filename": "tools/android_test_mapping_format.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 180,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2019-07-24T13:48:41Z",
+      "side": 1,
+      "message": "you should move this above |project_dir|.  positional args tend to come last.\n\nthis change doesn\u0027t allow the tool to be run directly on files.  if you delete this default, you could change the code below:\n\n if opts.commit:\n     data \u003d rh.git.get_file_content(opts.commit, filename)\n else:\n     with open(opts.commit) as f:\n         data \u003d f.read()\n process_file(data)",
+      "revId": "19ca40766e133d5864b7ba6ee56e9907c4490e9d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d138c3dd_20a88a4e",
+        "filename": "tools/android_test_mapping_format_unittest.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 202,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2019-07-24T13:48:41Z",
+      "side": 1,
+      "message": "you could use |f| here as the short name for open files",
+      "revId": "19ca40766e133d5864b7ba6ee56e9907c4490e9d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "973cd97e_177dfade",
+        "filename": "tools/android_test_mapping_format_unittest.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 203,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2019-07-24T13:48:41Z",
+      "side": 1,
+      "message": "this you\u0027ll want f.read() as Bill points out",
       "revId": "19ca40766e133d5864b7ba6ee56e9907c4490e9d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
