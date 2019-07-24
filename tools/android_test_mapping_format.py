@@ -31,6 +31,16 @@ import os
 import re
 import sys
 
+_path = os.path.realpath(__file__ + '/../..')
+if sys.path[0] != _path:
+    sys.path.insert(0, _path)
+del _path
+
+# We have to import our local modules after the sys.path tweak.  We can't use
+# relative imports because this is an executable program, not a module.
+# pylint: disable=wrong-import-position
+import rh.git
+
 IMPORTS = 'imports'
 NAME = 'name'
 OPTIONS = 'options'
@@ -61,17 +71,16 @@ class InvalidTestMappingError(Error):
     """Exception to raise when detecting an invalid TEST_MAPPING file."""
 
 
-def filter_comments(test_mapping_file):
+def filter_comments(json_file):
     """Remove '//'-format comments in TEST_MAPPING file to valid format.
 
     Args:
-        test_mapping_file: Path to a TEST_MAPPING file.
+        json_file: Content of a TEST_MAPPING file.
 
     Returns:
         Valid json string without comments.
     """
-    with open(test_mapping_file) as json_file:
-        return ''.join('\n' if _COMMENTS_RE.match(x) else x for x in json_file)
+    return ''.join('\n' if _COMMENTS_RE.match(x) else x for x in json_file)
 
 
 def _validate_import(entry, test_mapping_file):
@@ -168,6 +177,8 @@ def get_parser():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('project_dir')
     parser.add_argument('files', nargs='+')
+    parser.add_argument('--commit', type=str, default='HEAD',
+                        help='Specify the commit to validate.')
     return parser
 
 
@@ -176,7 +187,8 @@ def main(argv):
     opts = parser.parse_args(argv)
     try:
         for filename in opts.files:
-            process_file(os.path.join(opts.project_dir, filename))
+            json_file = rh.git.get_file_content(opts.commit, filename)
+            process_file(json_file)
     except:
         print('Visit %s for details about the format of TEST_MAPPING '
               'file.' % TEST_MAPPING_URL, file=sys.stderr)
