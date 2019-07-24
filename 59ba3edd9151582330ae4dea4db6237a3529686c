@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e4d326fe_7076eca9",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2019-07-24T03:01:41Z",
+      "side": 1,
+      "message": "first line should be a single line",
+      "revId": "59ba3edd9151582330ae4dea4db6237a3529686c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1801d2f3_813f685a",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2019-07-24T03:01:41Z",
+      "side": 1,
+      "message": "delete this blank line",
+      "revId": "59ba3edd9151582330ae4dea4db6237a3529686c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
