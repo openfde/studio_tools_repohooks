@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "bd730244_370badd9",
+        "filename": "rh/hooks.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 318,
+      "author": {
+        "id": 1125923
+      },
+      "writtenOn": "2019-08-09T23:37:04Z",
+      "side": 1,
+      "message": "Assuming bpfmt returned -1 on non-formatted code (it currently returns 0), couldn\u0027t this whole section be written as:\n\nargs \u003d options.args((), filtered) + [d.file for d in filtered]\ncmd \u003d [bpfmt, \u0027-l\u0027] + args\nfixup_func \u003d _fixup_func_caller([bpfmt, \u0027-w\u0027] + args)\nreturn _check_cmd(\u0027bpfmt\u0027, project, commit, cmd, fixup_func\u003dfixup_func)\n\n(I realize this doesn\u0027t address any of the problems discussed regarding a stack of commits, but it makes the implementation more similar to check_clang_format\u0027s)",
+      "range": {
+        "startLine": 294,
+        "startChar": 0,
+        "endLine": 318,
+        "endChar": 57
+      },
+      "revId": "6f2f23902ad6ca4e279b0b5deaeac662ed5e84d1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
