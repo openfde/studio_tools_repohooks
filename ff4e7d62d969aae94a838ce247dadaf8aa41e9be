@@ -1,0 +1,6 @@
+Code-Review+2: android-build-prod (mdb) <android-build-team-robot@google.com>
+Submitted-by: android-build-prod (mdb) <android-build-team-robot@google.com>
+Submitted-at: Sat, 21 Sep 2019 17:03:57 +0000
+Reviewed-on: https://android-review.googlesource.com/c/platform/tools/repohooks/+/1126304
+Project: platform/tools/repohooks
+Branch: refs/heads/androidx-recyclerview-release
