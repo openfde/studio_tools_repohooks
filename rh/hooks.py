@@ -576,14 +576,14 @@ def _check_pylint(project, commit, _desc, diff, extra_args=None, options=None):
 
 def check_pylint2(project, commit, desc, diff, options=None):
     """Run pylint through Python 2."""
-    return _check_pylint(project, commit, desc, diff, options=options)
+    return _check_pylint(project, commit, desc, diff,
+                         extra_args=['--executable-path=pylint2'],
+                         options=options)
 
 
 def check_pylint3(project, commit, desc, diff, options=None):
     """Run pylint through Python 3."""
-    return _check_pylint(project, commit, desc, diff,
-                         extra_args=['--executable-path=pylint3'],
-                         options=options)
+    return _check_pylint(project, commit, desc, diff, options=options)
 
 
 def check_xmllint(project, commit, _desc, diff, options=None):
