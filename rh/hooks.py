@@ -300,9 +300,9 @@ def check_bpfmt(project, commit, _desc, diff, options=None):
         data = rh.git.get_file_content(commit, d.file)
         result = _run_command(cmd, input=data)
         if result.output:
+            error = " ".join(['bpfmt', '-w'] + options.args() + [d.file])
             ret.append(rh.results.HookResult(
-                'bpfmt', project, commit, error=result.output,
-                files=(d.file,)))
+                bpfmt, project, commit, error=error))
     return ret
 
 
