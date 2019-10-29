@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "c5a9c874_2e983bba",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2019-10-29T00:16:05Z",
+      "side": 1,
+      "message": "This is showing the output when uploading a CL:\n\nFILES: (u\u0027hidl2aidl/test/Android.bp\u0027,)    \u003cstandard input\u003e\n-\u003e\n    bpfmt -w -s hidl2aidl/test/Android.bp\n\nThere is just a couple lines of context.",
+      "parentUuid": "b8799629_2911ecb8",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 58
+      },
+      "revId": "62cd461b83e10437297860268cb16490b7c138cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "afbec743_960ec734",
         "filename": "pre-upload.py",
         "patchSetId": 1
@@ -62,6 +86,24 @@
       "revId": "62cd461b83e10437297860268cb16490b7c138cf",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "47c897ac_9a7c8372",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 303,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2019-10-29T00:16:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e5a88cab_9c3ae13d",
+      "revId": "62cd461b83e10437297860268cb16490b7c138cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
