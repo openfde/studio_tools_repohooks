@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c5d9ccdb_879ddd4f",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 175,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2019-10-29T00:07:34Z",
+      "side": 0,
+      "message": "note, this will also print the files as an array. I considered adding something like \" \".join around the files here to clean it up, not sure if you want that",
+      "range": {
+        "startLine": 175,
+        "startChar": 38,
+        "endLine": 175,
+        "endChar": 54
+      },
+      "revId": "9e9fc0e14710b80ac7073404a7695db95370d451",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}

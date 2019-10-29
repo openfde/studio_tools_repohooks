@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "afbec743_960ec734",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 177,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2019-10-29T00:07:34Z",
+      "side": 1,
+      "message": "because of this, the error will show something like this for multiple files:\nbpfmt -w -s Android.bp    bpfmt -w -s hidl2aidl/test/Android.bp\n\nWould it be preferrable to combine this into one error string?\nbpfmt -w -s Android.bp hidl2aidl/test/Android.bp\n\nOr is there a way to just prompt the user or similar that we can get easily? Anyway, this is a net improvement, but there could be much more of an improvement I think.",
+      "range": {
+        "startLine": 177,
+        "startChar": 0,
+        "endLine": 177,
+        "endChar": 60
+      },
+      "revId": "62cd461b83e10437297860268cb16490b7c138cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
