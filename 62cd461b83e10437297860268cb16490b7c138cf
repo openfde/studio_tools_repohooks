@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "b8799629_2911ecb8",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2019-10-29T00:10:59Z",
+      "side": 1,
+      "message": "i don\u0027t know what this commit message is trying to show",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 58
+      },
+      "revId": "62cd461b83e10437297860268cb16490b7c138cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "afbec743_960ec734",
         "filename": "pre-upload.py",
         "patchSetId": 1
@@ -22,6 +45,23 @@
       "revId": "62cd461b83e10437297860268cb16490b7c138cf",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e5a88cab_9c3ae13d",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 303,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2019-10-29T00:10:59Z",
+      "side": 1,
+      "message": "we use single quotes everywhere\n\nthat said, you should use rh.shell.cmd_to_str instead of doing your own ad-hoc joining",
+      "revId": "62cd461b83e10437297860268cb16490b7c138cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
