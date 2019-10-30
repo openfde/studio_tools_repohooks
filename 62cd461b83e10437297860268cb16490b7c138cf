@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "b7556633_b31e4e6d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2019-10-30T18:04:37Z",
+      "side": 1,
+      "message": "those details should be in the commit message",
+      "parentUuid": "c5a9c874_2e983bba",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 58
+      },
+      "revId": "62cd461b83e10437297860268cb16490b7c138cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "afbec743_960ec734",
         "filename": "pre-upload.py",
         "patchSetId": 1

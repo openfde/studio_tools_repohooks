@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7df48783_e88e58d5",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2019-10-30T18:04:37Z",
+      "side": 1,
+      "message": "\"N/A\" isn\u0027t a valid value.  you want \"None\".\n\nthen again, how did you get pass `repo upload` ?  it def rejects this invalid value.",
+      "revId": "d6a65e65e7349efc2ddea460417315b70e872913",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
