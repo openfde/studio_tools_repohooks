@@ -16,6 +16,24 @@
       "revId": "d6a65e65e7349efc2ddea460417315b70e872913",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d93f2cee_fc71e9af",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2019-10-30T19:42:15Z",
+      "side": 1,
+      "message": "I did --no-verify, because some other things were already failing in the python files. I think N/A is fine.",
+      "parentUuid": "7df48783_e88e58d5",
+      "revId": "d6a65e65e7349efc2ddea460417315b70e872913",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
