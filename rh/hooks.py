@@ -503,6 +503,116 @@ def check_commit_msg_test_field(project, commit, desc, _diff, options=None):
     return [rh.results.HookResult('commit msg: "%s:" check' % (field,),
                                   project, commit, error=error)]
 
+RELNOTE_MISSPELL_MSG = """Commit message contains something that looks
+similar to the "Relnote:" tag.  Maybe you meant the following case-sensitive
+regex:
+
+    %s
+
+The Relnote: stanza is free-form and should describe what developers need to
+know about your change.
+
+Some examples below:
+
+Relnote: "Added a new API `Class#isBetter` to determine whether or not the
+class is better"
+Relnote: Fixed an issue where the UI would hang on a double tap.
+
+Check the git history for more examples. It's a free-form field, so we urge
+you to develop conventions that make sense for your project.
+"""
+
+RELNOTE_MISSING_QUOTES_MSG = """Commit message contains something that looks
+similar to the "Relnote:" tag but might be malformatted.  For multiline
+release notes, you need to include a starting and closing quote.
+
+Multi-line Relnote example:
+
+Relnote: "Added a new API `Class#getSize` to get the size of the class.
+This is useful if you need to know the size of the class."
+
+Single-line Relnote example:
+
+Relnote: Added a new API `Class#containsData`
+
+"""
+
+def check_commit_msg_correctly_formatted_relnote_field(
+        project,
+        commit,
+        desc,
+        _diff,
+        options=None
+    ):
+    """ Checks the commit message for possible misspellings of the
+        'Relnote:' tag and then ensures that multiline release notes
+        are properly formatted with a starting quote and an endling quote.
+    """
+    field = 'Relnote'
+    regex_relnote = r'^%s: .*$' % (field,)
+    check_re_relnote = re.compile(regex_relnote, re.IGNORECASE)
+
+    # Check 1: Check for possible misspellings of the Relnote: field
+
+    # Regex for misspelled fields
+    possible_field_misspells = ['Relnotes', 'ReleaseNote',
+                                'Rel-note', 'Rel note']
+    regex_field_misspells = r'^(%s): .*$' % (
+        "|".join(possible_field_misspells),
+    )
+    check_re_field_misspells = re.compile(regex_field_misspells, re.IGNORECASE)
+
+    if options.args():
+        raise ValueError(
+            'commit msg %s check takes no options' % (possible_field_misspells,)
+        )
+
+    for line in desc.splitlines():
+        if check_re_field_misspells.match(line):
+            error = RELNOTE_MISSPELL_MSG % (regex_relnote)
+            return [rh.results.HookResult('commit msg: "%s:" check' % (field,),
+                                          project, commit, error=error)]
+
+    # Check 2: Check that multiline commit messages are properly formatted.
+    # we do this by finding that (1) the 'Relnote:' line does not contain a
+    # quote and (2) the following line contains content but not a field
+
+    # Regex for finding a quote
+    quote = '\"'
+    regex_quote = r'%s.*$' % (quote,)
+    check_re_quote = re.compile(regex_quote)
+
+    # Regex for finding and empty string
+    regex_empty_string = r'^$'
+    check_re_empty_string = re.compile(regex_empty_string)
+
+    # Regex to find other fields that could be used
+    other_fields = ['Test', 'Change-Id', 'Bug']
+    regex_other_fields = r'^(%s): .*$' % ("|".join(other_fields),)
+    check_re_other_fields = re.compile(regex_other_fields)
+
+    if options.args():
+        raise ValueError('commit msg %s check takes no options' % (field,))
+
+    desc_lines = desc.splitlines()
+    for i, cur_line in enumerate(desc_lines):
+        # Check that the Relnote tag exists
+        if (check_re_relnote.match(cur_line) and
+                # Check that we're not at the end of the commit message
+                i < len(desc_lines) - 1 and
+                # Check that the Relnote: line does NOT contain a quote
+                not check_re_quote.findall(cur_line)):
+            next_line = desc_lines[i+1]
+            # Check that the next line does not contain a field
+            if (not check_re_other_fields.findall(next_line) and
+                    # Check that the next line is not an empty string
+                    not check_re_empty_string.match(next_line)):
+                error = RELNOTE_MISSING_QUOTES_MSG
+                return [rh.results.HookResult(
+                    'commit msg: "%s:" check' % (field,),
+                    project, commit, error=error)]
+
+    return None
 
 def check_cpplint(project, commit, _desc, diff, options=None):
     """Run cpplint."""
@@ -656,6 +766,8 @@ BUILTIN_HOOKS = {
     'commit_msg_changeid_field': check_commit_msg_changeid_field,
     'commit_msg_prebuilt_apk_fields': check_commit_msg_prebuilt_apk_fields,
     'commit_msg_test_field': check_commit_msg_test_field,
+    'commit_msg_correctly_formatted_relnote_field':
+        check_commit_msg_correctly_formatted_relnote_field,
     'cpplint': check_cpplint,
     'gofmt': check_gofmt,
     'google_java_format': check_google_java_format,

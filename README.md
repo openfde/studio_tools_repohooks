@@ -159,6 +159,9 @@ canned hooks already included geared towards AOSP style guidelines.
 * `commit_msg_prebuilt_apk_fields`: Require badging and build information for
   prebuilt APKs.
 * `commit_msg_test_field`: Require a `Test:` line.
+* `commit_msg_correctly_formatted_relnote_field`: Checks for possible
+  misspellings of the `Relnote:` field and that multiline release notes
+  are properly formatted with quotes.
 * `cpplint`: Run through the cpplint tool (for C++ code).
 * `gofmt`: Run Go code through `gofmt`.
 * `google_java_format`: Run Java code through
