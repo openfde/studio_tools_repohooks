@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "732595bd_2831a12c",
+        "filename": "PREUPLOAD.cfg",
+        "patchSetId": 2
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2020-03-06T21:26:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2e82b1d8_362b7912",
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "548691b7_0562612f",
         "filename": "README.md",
         "patchSetId": 2
@@ -36,6 +54,24 @@
     },
     {
       "key": {
+        "uuid": "42ffdf7b_d294c9dd",
+        "filename": "README.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 162,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2020-03-06T21:26:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "548691b7_0562612f",
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "847ae7b9_a9d2b24d",
         "filename": "rh/hooks.py",
         "patchSetId": 2
@@ -50,6 +86,24 @@
       "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "436f9793_2e478ace",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 505,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2020-03-06T21:26:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "847ae7b9_a9d2b24d",
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -76,6 +130,30 @@
     },
     {
       "key": {
+        "uuid": "f31fb336_b959303d",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 507,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2020-03-06T21:26:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4bb992e7_cb2ce72e",
+      "range": {
+        "startLine": 507,
+        "startChar": 61,
+        "endLine": 507,
+        "endChar": 76
+      },
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "525215bb_c08c8fe2",
         "filename": "rh/hooks.py",
         "patchSetId": 2
@@ -87,6 +165,30 @@
       "writtenOn": "2020-03-06T17:27:25Z",
       "side": 1,
       "message": "Does the default value of None cause an exception on line 565 if it is used? It might be more clear to remove the \"\u003dNone\" default",
+      "range": {
+        "startLine": 545,
+        "startChar": 15,
+        "endLine": 545,
+        "endChar": 20
+      },
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5fa300c6_92c0c885",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 545,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2020-03-06T21:26:37Z",
+      "side": 1,
+      "message": "It\u0027s consistent with all the other repo hooks in this file.  So I\u0027d say we keep it?  I don\u0027t understand the hooks enough to say for sure that making this a required argument won\u0027t eventually break something",
+      "parentUuid": "525215bb_c08c8fe2",
       "range": {
         "startLine": 545,
         "startChar": 15,
@@ -116,6 +218,24 @@
     },
     {
       "key": {
+        "uuid": "b92d966c_1d969706",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 547,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2020-03-06T21:26:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5aa51e0a_dec8052a",
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7774dfe3_05996cb2",
         "filename": "rh/hooks.py",
         "patchSetId": 2
@@ -130,6 +250,24 @@
       "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "02e012ef_0eeaad11",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 557,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2020-03-06T21:26:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7774dfe3_05996cb2",
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -150,6 +288,24 @@
     },
     {
       "key": {
+        "uuid": "d38b3ad9_e9accfc8",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 558,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2020-03-06T21:26:37Z",
+      "side": 1,
+      "message": "Good catch. Done.",
+      "parentUuid": "d1e5c4ae_4bef18d8",
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "af71758a_123d9c72",
         "filename": "rh/hooks.py",
         "patchSetId": 2
@@ -167,6 +323,24 @@
     },
     {
       "key": {
+        "uuid": "cf6255af_4fc5592e",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 559,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2020-03-06T21:26:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "af71758a_123d9c72",
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "04e19710_9d3965d2",
         "filename": "rh/hooks.py",
         "patchSetId": 2
@@ -178,6 +352,24 @@
       "writtenOn": "2020-03-06T17:19:42Z",
       "side": 1,
       "message": "use single quotes, and add a r prefix",
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d4cca1f0_b8f42aa1",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 561,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2020-03-06T21:26:37Z",
+      "side": 1,
+      "message": "Can you clarify on \"add a r prefix\u0027?",
+      "parentUuid": "04e19710_9d3965d2",
       "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
@@ -218,6 +410,42 @@
     },
     {
       "key": {
+        "uuid": "8fce4b9b_b268cee9",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 567,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2020-03-06T21:26:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "be3ced1c_1fa14b6a",
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "337a4c6a_19cade15",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 567,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2020-03-06T21:26:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a7839123_941df909",
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "80982598_7da325a1",
         "filename": "rh/hooks.py",
         "patchSetId": 2
@@ -235,6 +463,24 @@
     },
     {
       "key": {
+        "uuid": "1758fcf6_7b625653",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 572,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2020-03-06T21:26:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "80982598_7da325a1",
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f78334e6_27025c66",
         "filename": "rh/hooks.py",
         "patchSetId": 2
@@ -249,6 +495,24 @@
       "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "326aef18_69e6ca04",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 581,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2020-03-06T21:26:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f78334e6_27025c66",
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -286,6 +550,42 @@
     },
     {
       "key": {
+        "uuid": "c78d4081_f8eaa146",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 583,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2020-03-06T21:26:37Z",
+      "side": 1,
+      "message": "Sure! Got carried away with regex lol",
+      "parentUuid": "86e18837_2c58d50c",
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1452fe8d_0b4cc9c5",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 583,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2020-03-06T21:26:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "04ba7a42_b679fc2d",
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "728ee3c9_3110cc39",
         "filename": "rh/hooks.py",
         "patchSetId": 2
@@ -300,6 +600,24 @@
       "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "df8689b0_1057600e",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 585,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2020-03-06T21:26:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "728ee3c9_3110cc39",
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -320,6 +638,24 @@
     },
     {
       "key": {
+        "uuid": "623ca08f_a06ec70e",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 587,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2020-03-06T21:26:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f5c6a12a_d8c4efa7",
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "68e708af_9d13c528",
         "filename": "rh/hooks.py",
         "patchSetId": 2
@@ -337,6 +673,24 @@
     },
     {
       "key": {
+        "uuid": "9837b2a1_c36374a6",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 589,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2020-03-06T21:26:37Z",
+      "side": 1,
+      "message": "Ah that\u0027s the regex foo I needed.  I like it!",
+      "parentUuid": "68e708af_9d13c528",
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "dbf4a5cd_3d95c437",
         "filename": "rh/hooks.py",
         "patchSetId": 2
@@ -351,6 +705,24 @@
       "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "89a72b55_4662af5b",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 594,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2020-03-06T21:26:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "dbf4a5cd_3d95c437",
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -377,6 +749,30 @@
     },
     {
       "key": {
+        "uuid": "eb303937_576a4d5a",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 604,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2020-03-06T21:26:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1e2fe389_31e35da4",
+      "range": {
+        "startLine": 604,
+        "startChar": 16,
+        "endLine": 604,
+        "endChar": 52
+      },
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7e1f56c8_2648c755",
         "filename": "rh/hooks.py",
         "patchSetId": 2
@@ -388,6 +784,30 @@
       "writtenOn": "2020-03-06T17:27:25Z",
       "side": 1,
       "message": "Is it allowed to have multiple Relnote lines in the same commit message?",
+      "range": {
+        "startLine": 607,
+        "startChar": 20,
+        "endLine": 607,
+        "endChar": 41
+      },
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "03b71eec_b863c3b5",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 607,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2020-03-06T21:26:37Z",
+      "side": 1,
+      "message": "It\u0027s not, but that seems like undefined behavior to me.  Do you suggest we check for multiple instances of \u0027Relnote:\u0027 above and fail if we find them?",
+      "parentUuid": "7e1f56c8_2648c755",
       "range": {
         "startLine": 607,
         "startChar": 20,
@@ -423,6 +843,30 @@
     },
     {
       "key": {
+        "uuid": "58b69043_14a7f422",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 609,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2020-03-06T21:26:37Z",
+      "side": 1,
+      "message": "pylint says \"Avoid comparisons to empty string (compare-to-empty-string)\"",
+      "parentUuid": "81df5d1b_19476a94",
+      "range": {
+        "startLine": 609,
+        "startChar": 20,
+        "endLine": 609,
+        "endChar": 62
+      },
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d101b05c_64622937",
         "filename": "rh/hooks.py",
         "patchSetId": 2
@@ -446,6 +890,30 @@
     },
     {
       "key": {
+        "uuid": "cc16ede3_db0d5220",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 610,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2020-03-06T21:26:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d101b05c_64622937",
+      "range": {
+        "startLine": 610,
+        "startChar": 24,
+        "endLine": 610,
+        "endChar": 50
+      },
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b5b25417_f35e80e3",
         "filename": "rh/hooks.py",
         "patchSetId": 2
@@ -460,6 +928,24 @@
       "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f46fff13_2ec746e9",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 613,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2020-03-06T21:26:37Z",
+      "side": 1,
+      "message": "Good point.  I\u0027ll add a check for that.",
+      "parentUuid": "b5b25417_f35e80e3",
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
