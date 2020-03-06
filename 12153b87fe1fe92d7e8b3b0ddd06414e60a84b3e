@@ -1,0 +1,225 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2e82b1d8_362b7912",
+        "filename": "PREUPLOAD.cfg",
+        "patchSetId": 2
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-03-06T17:19:42Z",
+      "side": 1,
+      "message": "how about \"commit_msg_relnote_field_format\" ?",
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "847ae7b9_a9d2b24d",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 505,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-03-06T17:19:42Z",
+      "side": 1,
+      "message": "two blank lines",
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5aa51e0a_dec8052a",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 547,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-03-06T17:19:42Z",
+      "side": 1,
+      "message": "this docstring is incorrectly formatted.  please consult the many others in this file.",
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7774dfe3_05996cb2",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 557,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-03-06T17:19:42Z",
+      "side": 1,
+      "message": "period at the end of sentences",
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d1e5c4ae_4bef18d8",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 558,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-03-06T17:19:42Z",
+      "side": 1,
+      "message": "how about \"rel-notes\" and \"releasenotes\" and \"release-note\" and \"release-notes\" ?",
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "af71758a_123d9c72",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 559,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-03-06T17:19:42Z",
+      "side": 1,
+      "message": "use a set instead",
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "04e19710_9d3965d2",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 561,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-03-06T17:19:42Z",
+      "side": 1,
+      "message": "use single quotes, and add a r prefix",
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "be3ced1c_1fa14b6a",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 567,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-03-06T17:19:42Z",
+      "side": 1,
+      "message": "this should be |field|, not |possible_field_misspells|",
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "80982598_7da325a1",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 572,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-03-06T17:19:42Z",
+      "side": 1,
+      "message": "needs a , to make it a tuple",
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f78334e6_27025c66",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 581,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-03-06T17:19:42Z",
+      "side": 1,
+      "message": "just inline this below",
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "86e18837_2c58d50c",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 583,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-03-06T17:19:42Z",
+      "side": 1,
+      "message": "do you really need a regex for this ?  seems writing `\u0027\"\u0027 in cur_line` is simpler.",
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "68e708af_9d13c528",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 589,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-03-06T17:19:42Z",
+      "side": 1,
+      "message": "shouldn\u0027t we halt on all tags ?  i.e. stop on \u0027^[a-zA-Z0-9-]+:\u0027.",
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "dbf4a5cd_3d95c437",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 594,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-03-06T17:19:42Z",
+      "side": 1,
+      "message": "this was already checked above, so no need to do it again",
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
