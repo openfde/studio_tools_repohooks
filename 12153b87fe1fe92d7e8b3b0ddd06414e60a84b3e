@@ -820,6 +820,30 @@
     },
     {
       "key": {
+        "uuid": "c8ea8a95_f9dc1bc1",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 607,
+      "author": {
+        "id": 1137668
+      },
+      "writtenOn": "2020-03-06T22:23:42Z",
+      "side": 1,
+      "message": "Mostly I\u0027m thinking about whether the quote-closing check could get confused by the presence of a second Relnote line\n\nThis seems reasolved to me with Patchset #6, unless you do feel like checking for that anyway 😊",
+      "parentUuid": "03b71eec_b863c3b5",
+      "range": {
+        "startLine": 607,
+        "startChar": 20,
+        "endLine": 607,
+        "endChar": 41
+      },
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "81df5d1b_19476a94",
         "filename": "rh/hooks.py",
         "patchSetId": 2
@@ -855,6 +879,30 @@
       "side": 1,
       "message": "pylint says \"Avoid comparisons to empty string (compare-to-empty-string)\"",
       "parentUuid": "81df5d1b_19476a94",
+      "range": {
+        "startLine": 609,
+        "startChar": 20,
+        "endLine": 609,
+        "endChar": 62
+      },
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "67ba1fb6_8ba6c310",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 609,
+      "author": {
+        "id": 1137668
+      },
+      "writtenOn": "2020-03-06T22:23:42Z",
+      "side": 1,
+      "message": "That\u0027s interesting\n\nhttps://stackoverflow.com/questions/9573244/how-to-check-if-the-string-is-empty suggestions\n\nindicates that the reason that pylint complains about comparing to an empty string is because it wants you to do `if not mystring`\n\nalthough I like the regex match better than the `if not mystring` because with the regex match, it enforces that this is a string and not None or something else\n\nI guess that if pylint complains about comparisons to empty strings then this seems reasonable to me",
+      "parentUuid": "58b69043_14a7f422",
       "range": {
         "startLine": 609,
         "startChar": 20,

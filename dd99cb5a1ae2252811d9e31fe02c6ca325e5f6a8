@@ -1,0 +1,193 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "bf1326e8_be156d90",
+        "filename": "rh/hooks.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 549,
+      "author": {
+        "id": 1137668
+      },
+      "writtenOn": "2020-03-06T22:23:42Z",
+      "side": 1,
+      "message": "If \"Relnote: \" is accepted but \"Relnote:\" (nospace) isn\u0027t accepted, do we want to also fail if \"Relnote:\" doesn\u0027t have a space after it?",
+      "range": {
+        "startLine": 549,
+        "startChar": 26,
+        "endLine": 549,
+        "endChar": 27
+      },
+      "revId": "dd99cb5a1ae2252811d9e31fe02c6ca325e5f6a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "94129dff_92b45a93",
+        "filename": "rh/hooks.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 573,
+      "author": {
+        "id": 1137668
+      },
+      "writtenOn": "2020-03-06T22:23:42Z",
+      "side": 1,
+      "message": "Suggest distinguishing from Check 3 via \"Relnotes are quoted\"",
+      "range": {
+        "startLine": 573,
+        "startChar": 36,
+        "endLine": 573,
+        "endChar": 75
+      },
+      "revId": "dd99cb5a1ae2252811d9e31fe02c6ca325e5f6a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "26964683_9d989bcf",
+        "filename": "rh/hooks.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 575,
+      "author": {
+        "id": 1137668
+      },
+      "writtenOn": "2020-03-06T22:23:42Z",
+      "side": 1,
+      "message": "I think we could remove this if we update line 573 to mention it",
+      "range": {
+        "startLine": 574,
+        "startChar": 0,
+        "endLine": 575,
+        "endChar": 72
+      },
+      "revId": "dd99cb5a1ae2252811d9e31fe02c6ca325e5f6a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "50eae579_32e73108",
+        "filename": "rh/hooks.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 586,
+      "author": {
+        "id": 1137668
+      },
+      "writtenOn": "2020-03-06T22:23:42Z",
+      "side": 1,
+      "message": "I think it would be clearer to say something like \"Look for a Relnote tag that is before the last line and lacking any quotes\n\n(to clarify that if no Relnote tag exists in the commit message, this doesn\u0027t fail, it ignores the commit message)",
+      "range": {
+        "startLine": 585,
+        "startChar": 0,
+        "endLine": 586,
+        "endChar": 75
+      },
+      "revId": "dd99cb5a1ae2252811d9e31fe02c6ca325e5f6a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "56832b39_0bd1d634",
+        "filename": "rh/hooks.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 599,
+      "author": {
+        "id": 1137668
+      },
+      "writtenOn": "2020-03-06T22:23:42Z",
+      "side": 1,
+      "message": "Suggest distinguishing from Check 2 via \"Relnotes contain matching quotes\"",
+      "range": {
+        "startLine": 599,
+        "startChar": 36,
+        "endLine": 599,
+        "endChar": 75
+      },
+      "revId": "dd99cb5a1ae2252811d9e31fe02c6ca325e5f6a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "330f78c6_9258c86e",
+        "filename": "rh/hooks.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 602,
+      "author": {
+        "id": 1137668
+      },
+      "writtenOn": "2020-03-06T22:23:42Z",
+      "side": 1,
+      "message": "I think we could remove this if we update line 599 to mention it",
+      "range": {
+        "startLine": 600,
+        "startChar": 0,
+        "endLine": 602,
+        "endChar": 12
+      },
+      "revId": "dd99cb5a1ae2252811d9e31fe02c6ca325e5f6a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4b49646d_36b65c57",
+        "filename": "rh/hooks.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 606,
+      "author": {
+        "id": 1137668
+      },
+      "writtenOn": "2020-03-06T22:23:42Z",
+      "side": 1,
+      "message": "I think we could shorten this (removing all of the comments) if we make local variables called:\n\n  contains_quote\n  contains_field\n\nThen line 607 would be `if first_quote_found and contains_field`",
+      "revId": "dd99cb5a1ae2252811d9e31fe02c6ca325e5f6a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fda2e80f_98225440",
+        "filename": "rh/hooks.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 613,
+      "author": {
+        "id": 1137668
+      },
+      "writtenOn": "2020-03-06T22:23:42Z",
+      "side": 1,
+      "message": "I guess we don\u0027t need to re-check whether this line contains another field if it was already checked on line 708",
+      "revId": "dd99cb5a1ae2252811d9e31fe02c6ca325e5f6a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b2d91e72_58cae531",
+        "filename": "rh/hooks.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 616,
+      "author": {
+        "id": 1137668
+      },
+      "writtenOn": "2020-03-06T22:23:42Z",
+      "side": 1,
+      "message": "Is it permitted for a single-line relnote to contain both the starting and ending quote?",
+      "revId": "dd99cb5a1ae2252811d9e31fe02c6ca325e5f6a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
