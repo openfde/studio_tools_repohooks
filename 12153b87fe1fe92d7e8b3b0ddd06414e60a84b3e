@@ -19,6 +19,23 @@
     },
     {
       "key": {
+        "uuid": "548691b7_0562612f",
+        "filename": "README.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 162,
+      "author": {
+        "id": 1137668
+      },
+      "writtenOn": "2020-03-06T17:27:25Z",
+      "side": 1,
+      "message": "Move up to keep sorted alphabetically?",
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "847ae7b9_a9d2b24d",
         "filename": "rh/hooks.py",
         "patchSetId": 2
@@ -30,6 +47,52 @@
       "writtenOn": "2020-03-06T17:19:42Z",
       "side": 1,
       "message": "two blank lines",
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4bb992e7_cb2ce72e",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 507,
+      "author": {
+        "id": 1137668
+      },
+      "writtenOn": "2020-03-06T17:27:25Z",
+      "side": 1,
+      "message": "Based on line 553, I think it is actually case-insensitive?",
+      "range": {
+        "startLine": 507,
+        "startChar": 61,
+        "endLine": 507,
+        "endChar": 76
+      },
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "525215bb_c08c8fe2",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 545,
+      "author": {
+        "id": 1137668
+      },
+      "writtenOn": "2020-03-06T17:27:25Z",
+      "side": 1,
+      "message": "Does the default value of None cause an exception on line 565 if it is used? It might be more clear to remove the \"\u003dNone\" default",
+      "range": {
+        "startLine": 545,
+        "startChar": 15,
+        "endLine": 545,
+        "endChar": 20
+      },
       "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
@@ -138,6 +201,23 @@
     },
     {
       "key": {
+        "uuid": "a7839123_941df909",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 567,
+      "author": {
+        "id": 1137668
+      },
+      "writtenOn": "2020-03-06T17:27:25Z",
+      "side": 1,
+      "message": "Can we replace this check with the one on line 594 (and move the result closer to the top of this function)?",
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "80982598_7da325a1",
         "filename": "rh/hooks.py",
         "patchSetId": 2
@@ -189,6 +269,57 @@
     },
     {
       "key": {
+        "uuid": "04ba7a42_b679fc2d",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 583,
+      "author": {
+        "id": 1137668
+      },
+      "writtenOn": "2020-03-06T17:27:25Z",
+      "side": 1,
+      "message": "Can we inline regex_quote into here to reduce the number of variables that readers might need to think about?",
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "728ee3c9_3110cc39",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 585,
+      "author": {
+        "id": 1137668
+      },
+      "writtenOn": "2020-03-06T17:27:25Z",
+      "side": 1,
+      "message": "I suggest removing this comment; I think the variable name is already clear",
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f5c6a12a_d8c4efa7",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 587,
+      "author": {
+        "id": 1137668
+      },
+      "writtenOn": "2020-03-06T17:27:25Z",
+      "side": 1,
+      "message": "I suggest inlining the value of regex_empty_string to make fewer variables for readers to think about",
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "68e708af_9d13c528",
         "filename": "rh/hooks.py",
         "patchSetId": 2
@@ -217,6 +348,115 @@
       "writtenOn": "2020-03-06T17:19:42Z",
       "side": 1,
       "message": "this was already checked above, so no need to do it again",
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1e2fe389_31e35da4",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 604,
+      "author": {
+        "id": 1137668
+      },
+      "writtenOn": "2020-03-06T17:27:25Z",
+      "side": 1,
+      "message": "Does this run more quickly than `\u0027\"\u0027 in cur_line`? That seems to me to be easier to understand and shorter to implement",
+      "range": {
+        "startLine": 604,
+        "startChar": 16,
+        "endLine": 604,
+        "endChar": 52
+      },
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7e1f56c8_2648c755",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 607,
+      "author": {
+        "id": 1137668
+      },
+      "writtenOn": "2020-03-06T17:27:25Z",
+      "side": 1,
+      "message": "Is it allowed to have multiple Relnote lines in the same commit message?",
+      "range": {
+        "startLine": 607,
+        "startChar": 20,
+        "endLine": 607,
+        "endChar": 41
+      },
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "81df5d1b_19476a94",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 609,
+      "author": {
+        "id": 1137668
+      },
+      "writtenOn": "2020-03-06T17:27:25Z",
+      "side": 1,
+      "message": "Instead of making a regex for check_re_empty_string, it\u0027s possible to do `next_line \u003d\u003d \u0027\u0027`",
+      "range": {
+        "startLine": 609,
+        "startChar": 20,
+        "endLine": 609,
+        "endChar": 62
+      },
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d101b05c_64622937",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 610,
+      "author": {
+        "id": 1137668
+      },
+      "writtenOn": "2020-03-06T17:27:25Z",
+      "side": 1,
+      "message": "I think it\u0027d be easier to read if this error were inlined into line 613, so the reader wouldn\u0027t need to do as many variable substitutions",
+      "range": {
+        "startLine": 610,
+        "startChar": 24,
+        "endLine": 610,
+        "endChar": 50
+      },
+      "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b5b25417_f35e80e3",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 613,
+      "author": {
+        "id": 1137668
+      },
+      "writtenOn": "2020-03-06T17:27:25Z",
+      "side": 1,
+      "message": "What happens if there is are mismatched quotes?\n\nSomething like `Relnote: \"Sample text`",
       "revId": "12153b87fe1fe92d7e8b3b0ddd06414e60a84b3e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
