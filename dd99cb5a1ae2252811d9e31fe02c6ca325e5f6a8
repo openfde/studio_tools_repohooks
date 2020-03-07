@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "4edc146b_19fc0bbc",
+        "filename": "rh/hooks.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 549,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2020-03-07T15:36:55Z",
+      "side": 1,
+      "message": "I don\u0027t think we do.  Removing the space",
+      "parentUuid": "bf1326e8_be156d90",
+      "range": {
+        "startLine": 549,
+        "startChar": 26,
+        "endLine": 549,
+        "endChar": 27
+      },
+      "revId": "dd99cb5a1ae2252811d9e31fe02c6ca325e5f6a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "94129dff_92b45a93",
         "filename": "rh/hooks.py",
         "patchSetId": 6
@@ -45,6 +69,30 @@
       "revId": "dd99cb5a1ae2252811d9e31fe02c6ca325e5f6a8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b5c90a41_56f873ec",
+        "filename": "rh/hooks.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 573,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2020-03-07T15:36:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "94129dff_92b45a93",
+      "range": {
+        "startLine": 573,
+        "startChar": 36,
+        "endLine": 573,
+        "endChar": 75
+      },
+      "revId": "dd99cb5a1ae2252811d9e31fe02c6ca325e5f6a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "218155de_2e8802c7",
+        "filename": "rh/hooks.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 575,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2020-03-07T15:36:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "26964683_9d989bcf",
+      "range": {
+        "startLine": 574,
+        "startChar": 0,
+        "endLine": 575,
+        "endChar": 72
+      },
+      "revId": "dd99cb5a1ae2252811d9e31fe02c6ca325e5f6a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "50eae579_32e73108",
         "filename": "rh/hooks.py",
         "patchSetId": 6
@@ -91,6 +163,30 @@
       "revId": "dd99cb5a1ae2252811d9e31fe02c6ca325e5f6a8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a73c0548_ebb66a3a",
+        "filename": "rh/hooks.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 586,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2020-03-07T15:36:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "50eae579_32e73108",
+      "range": {
+        "startLine": 585,
+        "startChar": 0,
+        "endLine": 586,
+        "endChar": 75
+      },
+      "revId": "dd99cb5a1ae2252811d9e31fe02c6ca325e5f6a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "bc9d505c_6a46452c",
+        "filename": "rh/hooks.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 599,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2020-03-07T15:36:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "56832b39_0bd1d634",
+      "range": {
+        "startLine": 599,
+        "startChar": 36,
+        "endLine": 599,
+        "endChar": 75
+      },
+      "revId": "dd99cb5a1ae2252811d9e31fe02c6ca325e5f6a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "330f78c6_9258c86e",
         "filename": "rh/hooks.py",
         "patchSetId": 6
@@ -140,6 +260,30 @@
     },
     {
       "key": {
+        "uuid": "6e3b70dd_f16d1ed5",
+        "filename": "rh/hooks.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 602,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2020-03-07T15:36:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "330f78c6_9258c86e",
+      "range": {
+        "startLine": 600,
+        "startChar": 0,
+        "endLine": 602,
+        "endChar": 12
+      },
+      "revId": "dd99cb5a1ae2252811d9e31fe02c6ca325e5f6a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4b49646d_36b65c57",
         "filename": "rh/hooks.py",
         "patchSetId": 6
@@ -154,6 +298,24 @@
       "revId": "dd99cb5a1ae2252811d9e31fe02c6ca325e5f6a8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "41f9488c_5bda0c04",
+        "filename": "rh/hooks.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 606,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2020-03-07T15:36:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4b49646d_36b65c57",
+      "revId": "dd99cb5a1ae2252811d9e31fe02c6ca325e5f6a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -174,6 +336,24 @@
     },
     {
       "key": {
+        "uuid": "471964ed_3447cb74",
+        "filename": "rh/hooks.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 613,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2020-03-07T15:36:55Z",
+      "side": 1,
+      "message": "Good point.  Removing the check.",
+      "parentUuid": "fda2e80f_98225440",
+      "revId": "dd99cb5a1ae2252811d9e31fe02c6ca325e5f6a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b2d91e72_58cae531",
         "filename": "rh/hooks.py",
         "patchSetId": 6
@@ -188,6 +368,24 @@
       "revId": "dd99cb5a1ae2252811d9e31fe02c6ca325e5f6a8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b12c8d25_53b4ee02",
+        "filename": "rh/hooks.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 616,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2020-03-07T15:36:55Z",
+      "side": 1,
+      "message": "Ah good catch, that is valid.  Added a check for that.",
+      "parentUuid": "b2d91e72_58cae531",
+      "revId": "dd99cb5a1ae2252811d9e31fe02c6ca325e5f6a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
