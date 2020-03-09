@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "ad6bd924_ae020f39",
+        "filename": "rh/hooks.py",
+        "patchSetId": 9
+      },
+      "lineNbr": 572,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2020-03-09T22:22:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0e1c5179_45d5c923",
+      "revId": "c7bfbcfc4179e61f6c207ce9bf90fbe3438f35d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9aaaf144_965a3ebc",
         "filename": "rh/hooks.py",
         "patchSetId": 9
@@ -33,6 +51,24 @@
       "revId": "c7bfbcfc4179e61f6c207ce9bf90fbe3438f35d4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3e0a23aa_185f7b0d",
+        "filename": "rh/hooks.py",
+        "patchSetId": 9
+      },
+      "lineNbr": 586,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2020-03-09T22:22:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9aaaf144_965a3ebc",
+      "revId": "c7bfbcfc4179e61f6c207ce9bf90fbe3438f35d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -53,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "c955569b_7ac48409",
+        "filename": "rh/hooks.py",
+        "patchSetId": 9
+      },
+      "lineNbr": 596,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2020-03-09T22:22:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "deeb7402_fabde065",
+      "revId": "c7bfbcfc4179e61f6c207ce9bf90fbe3438f35d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "825805e4_a8b2b0fa",
         "filename": "rh/hooks.py",
         "patchSetId": 9
@@ -67,6 +121,24 @@
       "revId": "c7bfbcfc4179e61f6c207ce9bf90fbe3438f35d4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "83961c77_3b35b600",
+        "filename": "rh/hooks.py",
+        "patchSetId": 9
+      },
+      "lineNbr": 601,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2020-03-09T22:22:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "825805e4_a8b2b0fa",
+      "revId": "c7bfbcfc4179e61f6c207ce9bf90fbe3438f35d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -87,6 +159,24 @@
     },
     {
       "key": {
+        "uuid": "eb0abac2_b6207b42",
+        "filename": "rh/hooks.py",
+        "patchSetId": 9
+      },
+      "lineNbr": 606,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2020-03-09T22:22:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a5acc8f6_61b03b7a",
+      "revId": "c7bfbcfc4179e61f6c207ce9bf90fbe3438f35d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "26a15ffb_49d04178",
         "filename": "rh/hooks.py",
         "patchSetId": 9
@@ -98,6 +188,30 @@
       "writtenOn": "2020-03-09T19:47:16Z",
       "side": 1,
       "message": "you can just `return ret`.  the caller handles this fine.",
+      "range": {
+        "startLine": 630,
+        "startChar": 0,
+        "endLine": 632,
+        "endChar": 15
+      },
+      "revId": "c7bfbcfc4179e61f6c207ce9bf90fbe3438f35d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1d6bc728_d301b2b4",
+        "filename": "rh/hooks.py",
+        "patchSetId": 9
+      },
+      "lineNbr": 632,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2020-03-09T22:22:09Z",
+      "side": 1,
+      "message": "When I remove it, I get a unittest error for a valid case:\n\nAssertionError: [] !\u003d None : Should have accepted: {{{subj}}}",
+      "parentUuid": "26a15ffb_49d04178",
       "range": {
         "startLine": 630,
         "startChar": 0,
