@@ -1,0 +1,112 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0e1c5179_45d5c923",
+        "filename": "rh/hooks.py",
+        "patchSetId": 9
+      },
+      "lineNbr": 572,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-03-09T19:47:16Z",
+      "side": 1,
+      "message": "instead of using \"check\" in each of these error messages, about giving them slight variations.  so here you\u0027d write:\n\n commit msg: \"%s:\" tag spelling error",
+      "revId": "c7bfbcfc4179e61f6c207ce9bf90fbe3438f35d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9aaaf144_965a3ebc",
+        "filename": "rh/hooks.py",
+        "patchSetId": 9
+      },
+      "lineNbr": 586,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-03-09T19:47:16Z",
+      "side": 1,
+      "message": "period at the end",
+      "revId": "c7bfbcfc4179e61f6c207ce9bf90fbe3438f35d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "deeb7402_fabde065",
+        "filename": "rh/hooks.py",
+        "patchSetId": 9
+      },
+      "lineNbr": 596,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-03-09T19:47:16Z",
+      "side": 1,
+      "message": "hanging indent should be 4 spaces relative to ( above",
+      "revId": "c7bfbcfc4179e61f6c207ce9bf90fbe3438f35d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "825805e4_a8b2b0fa",
+        "filename": "rh/hooks.py",
+        "patchSetId": 9
+      },
+      "lineNbr": 601,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-03-09T19:47:16Z",
+      "side": 1,
+      "message": "period at the end",
+      "revId": "c7bfbcfc4179e61f6c207ce9bf90fbe3438f35d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a5acc8f6_61b03b7a",
+        "filename": "rh/hooks.py",
+        "patchSetId": 9
+      },
+      "lineNbr": 606,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-03-09T19:47:16Z",
+      "side": 1,
+      "message": "don\u0027t need the \\",
+      "revId": "c7bfbcfc4179e61f6c207ce9bf90fbe3438f35d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "26a15ffb_49d04178",
+        "filename": "rh/hooks.py",
+        "patchSetId": 9
+      },
+      "lineNbr": 632,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-03-09T19:47:16Z",
+      "side": 1,
+      "message": "you can just `return ret`.  the caller handles this fine.",
+      "range": {
+        "startLine": 630,
+        "startChar": 0,
+        "endLine": 632,
+        "endChar": 15
+      },
+      "revId": "c7bfbcfc4179e61f6c207ce9bf90fbe3438f35d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
