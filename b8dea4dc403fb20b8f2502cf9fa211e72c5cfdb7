@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "490ff6f9_6d730690",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 123,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-03-10T19:35:30Z",
+      "side": 1,
+      "message": "this breaks with quoted arguments ...",
+      "revId": "b8dea4dc403fb20b8f2502cf9fa211e72c5cfdb7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
