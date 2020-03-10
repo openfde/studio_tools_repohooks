@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "78846b98_cb240965",
+        "filename": "rh/hooks.py",
+        "patchSetId": 11
+      },
+      "lineNbr": 573,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-03-10T21:55:30Z",
+      "side": 1,
+      "message": "huge nit: the style below puts the space before \"tag\" on the previous line",
+      "revId": "d08140cd38189b21872e5ce9a4f4acf17f0798a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
