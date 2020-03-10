@@ -118,6 +118,11 @@ class Placeholders(object):
         return [x.file for x in self.diff if x.status != 'D']
 
     @property
+    def var_PREUPLOAD_FILES_QUOTED(self):
+        """List of quoted files changed in this git commit."""
+        return ["'" + x.file + "'" for x in self.diff if x.status != 'D']
+
+    @property
     def var_REPO_ROOT(self):
         """The root of the repo checkout."""
         return rh.git.find_repo_root()
