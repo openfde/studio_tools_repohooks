@@ -245,6 +245,30 @@
       "revId": "c7bfbcfc4179e61f6c207ce9bf90fbe3438f35d4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "024e8ed4_819f3229",
+        "filename": "rh/hooks.py",
+        "patchSetId": 9
+      },
+      "lineNbr": 632,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2020-03-10T13:16:23Z",
+      "side": 1,
+      "message": "Ah thanks!  I\u0027ll rebase and re-upload",
+      "parentUuid": "9f3a70fe_18e772e0",
+      "range": {
+        "startLine": 630,
+        "startChar": 0,
+        "endLine": 632,
+        "endChar": 15
+      },
+      "revId": "c7bfbcfc4179e61f6c207ce9bf90fbe3438f35d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
