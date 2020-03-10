@@ -221,6 +221,30 @@
       "revId": "c7bfbcfc4179e61f6c207ce9bf90fbe3438f35d4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9f3a70fe_18e772e0",
+        "filename": "rh/hooks.py",
+        "patchSetId": 9
+      },
+      "lineNbr": 632,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-03-10T05:48:55Z",
+      "side": 1,
+      "message": "the unittest framework is a little over-eager.  i\u0027ll fix that: https://r.android.com/1253218",
+      "parentUuid": "1d6bc728_d301b2b4",
+      "range": {
+        "startLine": 630,
+        "startChar": 0,
+        "endLine": 632,
+        "endChar": 15
+      },
+      "revId": "c7bfbcfc4179e61f6c207ce9bf90fbe3438f35d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
