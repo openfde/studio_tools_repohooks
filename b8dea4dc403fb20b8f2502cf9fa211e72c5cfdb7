@@ -52,6 +52,24 @@
       "revId": "b8dea4dc403fb20b8f2502cf9fa211e72c5cfdb7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1f472fac_9267d04b",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 123,
+      "author": {
+        "id": 1497627
+      },
+      "writtenOn": "2020-03-11T01:00:00Z",
+      "side": 1,
+      "message": "In the second patch, the single quote is replaced by a double forward slash. This property should be used where it is suitable for use and where another property cannot be used.",
+      "parentUuid": "698a0742_5d70b047",
+      "revId": "b8dea4dc403fb20b8f2502cf9fa211e72c5cfdb7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
