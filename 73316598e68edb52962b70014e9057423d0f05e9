@@ -1,0 +1,11 @@
+Open-Source-Licensing+1: Lint 🤖 <android-build-prod-ayeaye@system.gserviceaccount.com>
+Code-Review+1: kokoro <noreply+kokoro@google.com>
+Code-Review+2: Mike Frysinger <vapier@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Lint+1: Lint 🤖 <android-build-prod-ayeaye@system.gserviceaccount.com>
+Autosubmit+1: Nick Anthony <nickanthony@google.com>
+Submitted-by: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-at: Thu, 12 Mar 2020 18:16:11 +0000
+Reviewed-on: https://android-review.googlesource.com/c/platform/tools/repohooks/+/1252002
+Project: platform/tools/repohooks
+Branch: refs/heads/master
