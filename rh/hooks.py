@@ -69,25 +69,30 @@ class Placeholders(object):
 
         ret = []
         for arg in args:
-            # First scan for exact matches
-            for key, val in replacements.items():
-                var = '${%s}' % (key,)
-                if arg == var:
-                    if isinstance(val, string_types):
-                        ret.append(val)
-                    else:
-                        ret.extend(val)
-                    # We break on first hit to avoid double expansion.
-                    break
+            if arg.endswith("${PREUPLOAD_FILES_PREFIXED}"):
+                prefix = arg[0: -len("${PREUPLOAD_FILES_PREFIXED}")]
+                for file in self.get("PREUPLOAD_FILES_PREFIXED"):
+                    ret.append(prefix + file)
             else:
-                # If no exact matches, do an inline replacement.
-                def replace(m):
-                    val = self.get(m.group(1))
-                    if isinstance(val, string_types):
-                        return val
-                    return ' '.join(val)
-                ret.append(re.sub(r'\$\{(%s)\}' % ('|'.join(all_vars),),
-                                  replace, arg))
+                # First scan for exact matches
+                for key, val in replacements.items():
+                    var = '${%s}' % (key,)
+                    if arg == var:
+                        if isinstance(val, string_types):
+                            ret.append(val)
+                        else:
+                            ret.extend(val)
+                        # We break on first hit to avoid double expansion.
+                        break
+                else:
+                    # If no exact matches, do an inline replacement.
+                    def replace(m):
+                        val = self.get(m.group(1))
+                        if isinstance(val, string_types):
+                            return val
+                        return ' '.join(val)
+                    ret.append(re.sub(r'\$\{(%s)\}' % ('|'.join(all_vars),),
+                                      replace, arg))
 
         return ret
 
@@ -115,6 +120,11 @@ class Placeholders(object):
     @property
     def var_PREUPLOAD_FILES(self):
         """List of files modified in this git commit."""
+        return [x.file for x in self.diff if x.status != 'D']
+
+    @property
+    def var_PREUPLOAD_FILES_PREFIXED(self):
+        """List of files, prefixed by an option, changed in this git commit."""
         return [x.file for x in self.diff if x.status != 'D']
 
     @property
