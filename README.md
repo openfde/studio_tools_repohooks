@@ -103,6 +103,16 @@ such will be expanded correctly via argument positions, so do not try to
 force your own quote handling.
 
 * `${PREUPLOAD_FILES}`: List of files to operate on.
+* `${PREUPLOAD_FILES_PREFIXED}`: A list of files to operate on.
+   Any string preceding/attached to the keyword ${PREUPLOAD_FILES_PREFIXED}
+   will be repeated for each file automatically. If no string is preceding/attached
+   to the keyword, the previous argument will be repeated before each file.
+   ### Example
+   If we have `path1/file1` and `path2/file2` preupload files, then
+   * `--file=${PREUPLOAD_FILES_PREFIXED}` will be expanded as two arguments:
+   `--file=path1/file1` and `--file=path2/file2`.
+   * `--file ${PREUPLOAD_FILES_PREFIXED}` will be expanded as four arguments:
+   `--file`, `path1/file1`, `--file`, `path2/file2`.
 * `${PREUPLOAD_COMMIT}`: Commit hash.
 * `${PREUPLOAD_COMMIT_MESSAGE}`: Commit message.
 
