@@ -103,6 +103,8 @@ such will be expanded correctly via argument positions, so do not try to
 force your own quote handling.
 
 * `${PREUPLOAD_FILES}`: List of files to operate on.
+* `${PREUPLOAD_FILES_NUL}`: The property is a string composed of file names joined by a null character.
+* `${PREUPLOAD_FILES_DOUBLE_SLASH_SURROUNDED}`: List of files, surrounded by a double slash, to operate on.
 * `${PREUPLOAD_COMMIT}`: Commit hash.
 * `${PREUPLOAD_COMMIT_MESSAGE}`: Commit message.
 

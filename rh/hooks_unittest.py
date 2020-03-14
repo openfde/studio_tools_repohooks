@@ -156,6 +156,14 @@ class PlaceholderTests(unittest.TestCase):
         """Verify handling of PREUPLOAD_FILES."""
         self.assertEqual(self.replacer.get('PREUPLOAD_FILES'), [])
 
+    def testPREUPLOAD_FILES_NUL(self):
+        """Verify handling of PREUPLOAD_FILES_NUL."""
+        self.assertEqual(self.replacer.get('PREUPLOAD_FILES_NUL'), '')
+
+    def testPREUPLOAD_FILES_DOUBLE_SLASH_SURROUNDED(self):
+        """Verify handling of PREUPLOAD_FILES_DOUBLE_SLASH_SURROUNDED."""
+        self.assertEqual(self.replacer.get('PREUPLOAD_FILES_DOUBLE_SLASH_SURROUNDED'), [])
+
     @mock.patch.object(rh.git, 'find_repo_root', return_value='/repo!')
     def testREPO_ROOT(self, m):
         """Verify handling of REPO_ROOT."""
