@@ -1,0 +1,129 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "55a48581_a7aec3e4",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-03-16T11:53:33Z",
+      "side": 1,
+      "message": "commit messages should stick to \u003c80 cols",
+      "revId": "21a1d92f64ddbc5bccf35546238151cc5cddc9a3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a5b54902_e0909f17",
+        "filename": "README.md",
+        "patchSetId": 5
+      },
+      "lineNbr": 106,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-03-16T11:53:33Z",
+      "side": 1,
+      "message": "this is kind of unclear.  how about something like:\n\n A list of files to operate on.  Any option preceding/attached to it will be repeated\n for each file automatically.",
+      "revId": "21a1d92f64ddbc5bccf35546238151cc5cddc9a3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "89ad2719_178c894b",
+        "filename": "rh/hooks.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-03-16T11:53:33Z",
+      "side": 1,
+      "message": "use single quotes",
+      "revId": "21a1d92f64ddbc5bccf35546238151cc5cddc9a3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "847bb1ff_a05ba6ae",
+        "filename": "rh/hooks.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-03-16T11:53:33Z",
+      "side": 1,
+      "message": "no space after the :",
+      "revId": "21a1d92f64ddbc5bccf35546238151cc5cddc9a3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "172c1330_6f993496",
+        "filename": "rh/hooks.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-03-16T11:53:33Z",
+      "side": 1,
+      "message": "use ret.extend and a generator/list comprehension to do this in one line",
+      "range": {
+        "startLine": 74,
+        "startChar": 0,
+        "endLine": 75,
+        "endChar": 45
+      },
+      "revId": "21a1d92f64ddbc5bccf35546238151cc5cddc9a3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "065e6a9d_84daf934",
+        "filename": "rh/hooks.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 127,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-03-16T11:53:33Z",
+      "side": 1,
+      "message": "this is the same as PREUPLOAD_FILES, so there\u0027s no need to duplicate it",
+      "revId": "21a1d92f64ddbc5bccf35546238151cc5cddc9a3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f9274b22_c9b08051",
+        "filename": "rh/hooks_unittest.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 161,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-03-16T11:53:33Z",
+      "side": 1,
+      "message": "this needs a proper unittest",
+      "revId": "21a1d92f64ddbc5bccf35546238151cc5cddc9a3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
