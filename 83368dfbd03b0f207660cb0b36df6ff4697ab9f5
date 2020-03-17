@@ -1,0 +1,61 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "61819c14_05aeb871",
+        "filename": "README.md",
+        "patchSetId": 10
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-03-17T13:51:05Z",
+      "side": 1,
+      "message": "a-\u003ethe",
+      "range": {
+        "startLine": 109,
+        "startChar": 19,
+        "endLine": 109,
+        "endChar": 20
+      },
+      "revId": "83368dfbd03b0f207660cb0b36df6ff4697ab9f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7986fc94_64ccf1ce",
+        "filename": "README.md",
+        "patchSetId": 10
+      },
+      "lineNbr": 110,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-03-17T13:51:05Z",
+      "side": 1,
+      "message": "i wasn\u0027t going to suggest adding examples inline because of how mess it makes this section to read:\nhttps://android.googlesource.com/platform/tools/repohooks/+/refs/changes/66/1254666/10/README.md#Placeholders\n\nwe could create an ### Examples subsection here, or we could try adding a sublist for each example.\n\n * `${PREUPLOAD_FILES_PREFIXED}`: A list of files to operate on.\n    Any string preceding/attached to the keyword ${PREUPLOAD_FILES_PREFIXED}\n    will be repeated for each file automatically. If no string is preceding/attached\n    to the keyword, a previous argument will be repeated before each file.\n    * `--file\u003d${PREUPLOAD_FILES_PREFIXED}` will be expanded as two arguments:\n      `--file\u003dpath1/file1` and `--file\u003dpath2/file2`.\n    * `--file ${PREUPLOAD_FILES_PREFIXED}` will be expanded as four arguments:\n      `--file`, `path1/file1`, `--file` and `path2/file2`.\n\nnot sure how well that renders in gitiles for readability.",
+      "revId": "83368dfbd03b0f207660cb0b36df6ff4697ab9f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3a4f1307_030e2c2d",
+        "filename": "rh/hooks.py",
+        "patchSetId": 10
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-03-17T13:51:05Z",
+      "side": 1,
+      "message": "we should have access to this via ret[-1], so there\u0027s no need to cache this\n\nyou just have to add an assert below in case people try to make it the first argument by mistake.  actually, it prob shouldn\u0027t be the 2nd argument either when the first argument is the program ... i can\u0027t think of a valid reason for that to happen.\n\n assert len(ret) \u003e 1, \u0027PREUPLOAD_FILES_PREFIXED cannot be the 1st or 2nd argument\u0027",
+      "revId": "83368dfbd03b0f207660cb0b36df6ff4697ab9f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
