@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4a61af84_0aa44846",
+        "filename": "rh/hooks.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-03-17T04:46:52Z",
+      "side": 1,
+      "message": "you don\u0027t need the [] here.  that will create a generator to pass to extend().",
+      "revId": "db01d74033e9296a7c18f859debc207158ecf72b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "606c60f5_dfcc439b",
+        "filename": "rh/hooks_unittest.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 100,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-03-17T04:46:52Z",
+      "side": 1,
+      "message": "line is too long",
+      "revId": "db01d74033e9296a7c18f859debc207158ecf72b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0ab14bbe_34bd62b2",
+        "filename": "rh/hooks_unittest.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 162,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-03-17T04:46:52Z",
+      "side": 1,
+      "message": "prefer to line wrap the entire 2nd arg\n\n self.assertEqual(self.replacer.get(\u0027PREUPLOAD_FILES\u0027),\n                  [\u0027path1/file1\u0027, ...])",
+      "revId": "db01d74033e9296a7c18f859debc207158ecf72b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
