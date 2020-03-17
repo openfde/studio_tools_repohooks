@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "a4a7bce5_82db632e",
+        "filename": "README.md",
+        "patchSetId": 10
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 1497627
+      },
+      "writtenOn": "2020-03-17T15:01:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "61819c14_05aeb871",
+      "range": {
+        "startLine": 109,
+        "startChar": 19,
+        "endLine": 109,
+        "endChar": 20
+      },
+      "revId": "83368dfbd03b0f207660cb0b36df6ff4697ab9f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7986fc94_64ccf1ce",
         "filename": "README.md",
         "patchSetId": 10
@@ -42,6 +66,24 @@
     },
     {
       "key": {
+        "uuid": "8a97c3c2_3c3833da",
+        "filename": "README.md",
+        "patchSetId": 10
+      },
+      "lineNbr": 110,
+      "author": {
+        "id": 1497627
+      },
+      "writtenOn": "2020-03-17T15:01:54Z",
+      "side": 1,
+      "message": "I think that the variant with ### Examples sub-section and with sub-lists looks more readable.\n   ### Example\n   If we have `path1/file1` and `path2/file2` preupload files, then\n   * `--file\u003d${PREUPLOAD_FILES_PREFIXED}` will be expanded as two arguments:\n   `--file\u003dpath1/file1` and `--file\u003dpath2/file2`.\n   * `--file ${PREUPLOAD_FILES_PREFIXED}` will be expanded as four arguments:\n   `--file`, `path1/file1`, `--file`, `path2/file2`.",
+      "parentUuid": "7986fc94_64ccf1ce",
+      "revId": "83368dfbd03b0f207660cb0b36df6ff4697ab9f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3a4f1307_030e2c2d",
         "filename": "rh/hooks.py",
         "patchSetId": 10
@@ -56,6 +98,24 @@
       "revId": "83368dfbd03b0f207660cb0b36df6ff4697ab9f5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "93f4122e_468a0010",
+        "filename": "rh/hooks.py",
+        "patchSetId": 10
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1497627
+      },
+      "writtenOn": "2020-03-17T15:01:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3a4f1307_030e2c2d",
+      "revId": "83368dfbd03b0f207660cb0b36df6ff4697ab9f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
