@@ -84,6 +84,24 @@
     },
     {
       "key": {
+        "uuid": "f42c106e_14cf1f0b",
+        "filename": "README.md",
+        "patchSetId": 10
+      },
+      "lineNbr": 110,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-03-27T17:11:48Z",
+      "side": 1,
+      "message": "sorry for not being clear, but i meant putting the example section below rather than part of this list.  that way this section stays small enough to see everything available at a glance, and we have freedom to make the examples section as big/detailed as we like.\n\n ## Placeholders\n\n ...\n\n * `${PREUPLOAD_FILES}`: List of files to operate on.\n * `${PREUPLOAD_FILES_PREFIXED}`: A list of files to operate on.  ...basic explanation...\n * `${PREUPLOAD_COMMIT_MESSAGE}`: Commit message.\n\n ...\n\n ### Examples\n\n Here some examples of using the placeholders.\n\n ...write out detailed examples...",
+      "parentUuid": "8a97c3c2_3c3833da",
+      "revId": "83368dfbd03b0f207660cb0b36df6ff4697ab9f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "3a4f1307_030e2c2d",
         "filename": "rh/hooks.py",
         "patchSetId": 10
