@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "077f59e5_15c73f99",
+        "filename": "README.md",
+        "patchSetId": 13
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-03-28T01:01:16Z",
+      "side": 1,
+      "message": "you want this just before ## [Options] below ... $REPO_ROOT and such are also placeholders",
+      "revId": "a45cf07f2371c9b9187d72505a3c5e23ccefdc73",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "06ec3f5c_4e8a232b",
+        "filename": "README.md",
+        "patchSetId": 13
+      },
+      "lineNbr": 116,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-03-28T01:01:16Z",
+      "side": 1,
+      "message": "code blocks don\u0027t see like the appropriate style here.  how about something like:\n\n Here are some examples of using the placeholders.\n\n Consider this sample config file.\n\n ```\n [Hook Scripts]\n lister \u003d ls ${PREUPLOAD_FILES}\n checker prefix \u003d check --file\u003d${PREUPLOAD_FILES_PREFIXED}\n checker flag \u003d check --file ${PREUPLOAD_FILES_PREFIXED}\n ```\n\n With a commit that changes `path1/file1` and `path2/file2`, then this will run\n programs with the arguments:\n\n * [\u0027ls\u0027, \u0027path1/file1\u0027, \u0027path2/file2\u0027]\n * [\u0027check\u0027, \u0027--file\u003dpath1/file1\u0027, \u0027--file\u003dpath2/file2\u0027]\n * [\u0027check\u0027, \u0027--file\u0027, \u0027path1/file1\u0027, \u0027--file\u0027, \u0027path2/file2\u0027]",
+      "revId": "a45cf07f2371c9b9187d72505a3c5e23ccefdc73",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bb5ef3e2_2c554683",
+        "filename": "rh/hooks.py",
+        "patchSetId": 13
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-03-28T01:01:16Z",
+      "side": 1,
+      "message": "you can use () here rather than \\",
+      "revId": "a45cf07f2371c9b9187d72505a3c5e23ccefdc73",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
