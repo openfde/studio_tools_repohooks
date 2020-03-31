@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d0f202a8_821ee8f1",
+        "filename": "README.md",
+        "patchSetId": 4
+      },
+      "lineNbr": 164,
+      "author": {
+        "id": 1137668
+      },
+      "writtenOn": "2020-03-31T16:30:45Z",
+      "side": 1,
+      "message": "Thoughts about \"current_txt_requires_relnote\" or \"commit_msg_relnote_for_current_txt\"?",
+      "range": {
+        "startLine": 164,
+        "startChar": 3,
+        "endLine": 164,
+        "endChar": 38
+      },
+      "revId": "931f0fa4b567c03f9ec0da4c0e217710e43ee706",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "63dd4aa0_67c581fb",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 646,
+      "author": {
+        "id": 1137668
+      },
+      "writtenOn": "2020-03-31T16:30:45Z",
+      "side": 1,
+      "message": "Is this (the skipping of \"N/A\") implemented (yet)?\n\nIf you type a different value like \u0027Relnote: \"none\"\u0027 or \u0027Relnote: \"skipped\"\u0027 or \u0027Relnote: \"n/a\"\u0027, do those get treated as skipped too?\n\nIt seems that the entity that\u0027s parsing these values (frameworks/support/development/release-notes/GitClient.py) is different than the entity that\u0027s validating them (rh/hooks.py), so if one of them changes then there\u0027s a risk that the other one won\u0027t update, and we might not notice it until it\u0027s time to generate release notes.\n\nIt\u0027s probably not super urgent to figure out the details but I\u0027m curious about your thoughts",
+      "revId": "931f0fa4b567c03f9ec0da4c0e217710e43ee706",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "687f35ac_0b4eef1f",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 657,
+      "author": {
+        "id": 1137668
+      },
+      "writtenOn": "2020-03-31T16:30:45Z",
+      "side": 1,
+      "message": "I think this would be relevant to people reading this code but probably not relevant to people that are seeing this message. Does that seem right? Maybe turn this into a comment?",
+      "range": {
+        "startLine": 656,
+        "startChar": 41,
+        "endLine": 657,
+        "endChar": 60
+      },
+      "revId": "931f0fa4b567c03f9ec0da4c0e217710e43ee706",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
