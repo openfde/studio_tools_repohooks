@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "2c8ca704_8b9212c7",
+        "filename": "README.md",
+        "patchSetId": 4
+      },
+      "lineNbr": 164,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2020-03-31T20:05:29Z",
+      "side": 1,
+      "message": "Sure, I\u0027ll go with commit_msg_relnote_for_current_txt for consistency",
+      "parentUuid": "d0f202a8_821ee8f1",
+      "range": {
+        "startLine": 164,
+        "startChar": 3,
+        "endLine": 164,
+        "endChar": 38
+      },
+      "revId": "931f0fa4b567c03f9ec0da4c0e217710e43ee706",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "63dd4aa0_67c581fb",
         "filename": "rh/hooks.py",
         "patchSetId": 4
@@ -42,6 +66,24 @@
     },
     {
       "key": {
+        "uuid": "06135134_10f469bf",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 646,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2020-03-31T20:05:29Z",
+      "side": 1,
+      "message": "aosp/1275132 is the CL\n\nI don\u0027t really have a way to keep them in sync and validating that `Relnote: N/A` is properly used is a difficult problem (we could block on false positives).  So I do not have a solution here.  As you said, worst case, we will just see it in the release notes and remove it then.",
+      "parentUuid": "63dd4aa0_67c581fb",
+      "revId": "931f0fa4b567c03f9ec0da4c0e217710e43ee706",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "687f35ac_0b4eef1f",
         "filename": "rh/hooks.py",
         "patchSetId": 4
@@ -53,6 +95,30 @@
       "writtenOn": "2020-03-31T16:30:45Z",
       "side": 1,
       "message": "I think this would be relevant to people reading this code but probably not relevant to people that are seeing this message. Does that seem right? Maybe turn this into a comment?",
+      "range": {
+        "startLine": 656,
+        "startChar": 41,
+        "endLine": 657,
+        "endChar": 60
+      },
+      "revId": "931f0fa4b567c03f9ec0da4c0e217710e43ee706",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bbac7052_14dfb4df",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 657,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2020-03-31T20:05:29Z",
+      "side": 1,
+      "message": "I don\u0027t feel strongly either way, but FWIW, it is the same as RELNOTE_MISSPELL_MSG and TEST_MSG",
+      "parentUuid": "687f35ac_0b4eef1f",
       "range": {
         "startLine": 656,
         "startChar": 41,
