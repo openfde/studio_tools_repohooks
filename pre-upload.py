@@ -43,7 +43,6 @@ elif sys.version_info.major == 3 and sys.version_info < (3, 6):
     print('repohooks: warning: Python-3.6+ is going to be required; '
           'please upgrade soon to maintain support.', file=sys.stderr)
 
-
 _path = os.path.dirname(os.path.realpath(__file__))
 if sys.path[0] != _path:
     sys.path.insert(0, _path)
