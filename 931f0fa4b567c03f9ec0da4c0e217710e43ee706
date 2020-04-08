@@ -102,6 +102,24 @@
     },
     {
       "key": {
+        "uuid": "8c759c22_b353a247",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 646,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2020-04-08T14:15:28Z",
+      "side": 1,
+      "message": "I think the current structure makes sense for now.  This isn\u0027t likely to change and moving either script would require more overhead to maintain to make them work",
+      "parentUuid": "8d148b8b_84ecd1e3",
+      "revId": "931f0fa4b567c03f9ec0da4c0e217710e43ee706",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "687f35ac_0b4eef1f",
         "filename": "rh/hooks.py",
         "patchSetId": 4
@@ -161,6 +179,30 @@
       "side": 1,
       "message": "That\u0027s interesting. The part about \"we urge you to develop conventions that make sense for your project\" I imagine as meaning that the people that work on your project know what the conventions are and that the people that wrote this hook don\u0027t know what the conventions are.\n\nThe former (that your teammates know the conventions) I imagine as indicating that you can ask your teammates what the conventions are, although I think that should be expected anyway.\n\nThe latter (that the authors of this hook don\u0027t know what the conventions are) I imagine as indicating that it\u0027s not convenient to update this message to give clearer guidance, but I imagine that as being only relevant to people that are trying to update the message (hence wanting to make it a comment).\n\nTheoretically I could imagine there being a third implication, that users are free to invent their own conventions if their teammates like those conventions, but I think that could be implied by just shortening this to \"This is a free-form field.\"\n\nI guess if there are already other messages like this then it doesn\u0027t have to be a blocker for submitting this change",
       "parentUuid": "bbac7052_14dfb4df",
+      "range": {
+        "startLine": 656,
+        "startChar": 41,
+        "endLine": 657,
+        "endChar": 60
+      },
+      "revId": "931f0fa4b567c03f9ec0da4c0e217710e43ee706",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "190297d7_58778fdb",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 657,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2020-04-08T14:15:28Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f32a96c0_b503cc14",
       "range": {
         "startLine": 656,
         "startChar": 41,
