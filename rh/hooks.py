@@ -466,6 +466,94 @@ def check_commit_msg_prebuilt_apk_fields(project, commit, desc, diff,
     return [rh.results.HookResult('commit msg: "prebuilt apk:" check',
                                   project, commit, error=error)]
 
+STANDARD_FORMAT_ERROR_MSG = """Commit message does not follow the standard format. It must
+contain a subject on the first line and a description below with an empty line in between. For
+example:
+
+-----------------------------------------------
+Subject of commit
+
+Description of the commit. Note the empty line
+between the this description and the subject.
+-----------------------------------------------
+
+The subject length max length is %s. This can be changed with the Builtin Hook Options
+"--max-subject-length".
+
+The description cannot match the regex: %s
+"""
+STANDARD_FORMAT_FIRST_LINE_EMPTY_MSG = "* The commit cannot have an empty first line"
+STANDARD_FORMAT_SUBJECT_TOO_LONG_MSG = "* Subject title cannot exceed %s"
+STANDARD_FORMAT_DESCRIPTION_LINE_EMPTY_MSG = "* Description cannot be empty"
+STANDARD_FORMAT_INVALID_DESCRIPTION_MSG = "* Description cannot match regex %s"
+STANDARD_FORMAT_DESCRIPTION_NOT_FOUND_MSG = "* Description not found"
+REASONS_CHECKS_FAILED = "Reason(s) check failed:"
+DEFAULT_MAX_SUBJECT_LENGTH = 80
+STANDARD_FORMAT_INVALID_DESCRIPTION_REGEX = r'^.*: .*$'
+
+
+def check_commit_msg_standard_format(
+        project, commit, desc, diff, options=None):
+    """Check that the commit message contains a subject and description"""
+    args = options.args(['--max-subject-length=' +
+                         str(DEFAULT_MAX_SUBJECT_LENGTH)])[0].split('=')
+
+    if len(args) != 2:
+        raise ValueError(
+            "Hook options for check_commit_msg_standard_format is formatted incorrectly")
+
+    if args[0] != '--max-subject-length':
+        raise ValueError(
+            '%s is an invalid flag for check_commit_msg_standard_format',
+            args[0])
+
+    if not args[1].isdigit():
+        raise ValueError(
+            '%s is invalid. The value must be a non negative number', args[1])
+
+    max_subject_length = args[1]
+    desc_splitlines = desc.splitlines()
+    check_re = re.compile(STANDARD_FORMAT_INVALID_DESCRIPTION_REGEX)
+    errors= []
+    length = 0
+    found_subject = False
+    found_description = False
+    for i, line in enumerate(desc_splitlines):
+        if not found_subject:
+            length += len(line)
+            # found empty line. Must be end of subject
+            if len(line) == 0:
+                if length == 0:
+                    errors.append(STANDARD_FORMAT_FIRST_LINE_EMPTY_MSG)
+                    break
+                elif length > int(max_subject_length):
+                    errors.append(STANDARD_FORMAT_SUBJECT_TOO_LONG_MSG % max_subject_length)
+                    break
+                found_subject = True
+        
+        # only need to check first line in description
+        else:
+            if len(line) == 0:
+                errors.append(STANDARD_FORMAT_DESCRIPTION_LINE_EMPTY_MSG)
+                
+            if check_re.match(line):
+                errors.append(STANDARD_FORMAT_INVALID_DESCRIPTION_MSG % STANDARD_FORMAT_INVALID_DESCRIPTION_REGEX)
+            found_description = True
+            break
+
+    if len(errors) == 0 and not found_description:
+        errors.append(STANDARD_FORMAT_DESCRIPTION_NOT_FOUND_MSG)
+            
+    if len(errors) > 0:
+        errors.insert(0, REASONS_CHECKS_FAILED + "\n")
+        errors.append(
+            "\n" + STANDARD_FORMAT_ERROR_MSG %
+            (max_subject_length, STANDARD_FORMAT_INVALID_DESCRIPTION_REGEX))
+        return [rh.results.HookResult('commit msg: commit format check',
+                                    project, commit, error='\n'.join(errors))]
+    
+    return None
+
 
 TEST_MSG = """Commit message is missing a "Test:" line.  It must match the
 following case-sensitive regex:
@@ -799,6 +887,7 @@ BUILTIN_HOOKS = {
     'commit_msg_bug_field': check_commit_msg_bug_field,
     'commit_msg_changeid_field': check_commit_msg_changeid_field,
     'commit_msg_prebuilt_apk_fields': check_commit_msg_prebuilt_apk_fields,
+    'commit_msg_standard_format': check_commit_msg_standard_format,
     'commit_msg_test_field': check_commit_msg_test_field,
     'commit_msg_relnote_field_format': check_commit_msg_relnote_field_format,
     'cpplint': check_cpplint,
