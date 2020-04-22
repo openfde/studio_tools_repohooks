@@ -17,6 +17,7 @@
 
 from __future__ import print_function
 
+import argparse
 import json
 import os
 import platform
@@ -467,6 +468,86 @@ def check_commit_msg_prebuilt_apk_fields(project, commit, desc, diff,
                                   project, commit, error=error)]
 
 
+STANDARD_FORMAT_ERROR_MSG = """Commit message does not follow the standard
+format. It must contain a subject on the first line and a description below with
+an empty line in between. For example:
+
+-----------------------------------------------
+Subject of commit
+
+Description of the commit. Note the empty line
+between the this description and the subject.
+-----------------------------------------------
+
+The subject length max length is %s. This can be changed with the Builtin Hook
+Options "--max-subject-length".
+
+The description cannot match the regex: %s
+
+For tips on writing good commit messages:
+https://chris.beams.io/posts/git-commit/
+"""
+STANDARD_FORMAT_FIRST_LINE_EMPTY_MSG = ('* The commit cannot have an empty'
+    'first line')
+STANDARD_FORMAT_SUBJECT_EXCEED_ONE_LINE = ('* The subject cannot excced'
+    'one line')
+STANDARD_FORMAT_SUBJECT_TOO_LONG_MSG = ('* Subject title cannot exceed %s'
+    'characters')
+STANDARD_FORMAT_DESCRIPTION_LINE_EMPTY_MSG = '* Description cannot be empty'
+STANDARD_FORMAT_INVALID_DESCRIPTION_MSG = ('* Description cannot match regex'
+    '%s. Is a description missing?')
+STANDARD_FORMAT_TOO_SHORT = ('* Commit has too few lines to be valid. Is it'
+    'missing a description?')
+REASONS_CHECKS_FAILED = 'Reason(s) check failed:'
+DEFAULT_MAX_SUBJECT_LENGTH = 80
+STANDARD_FORMAT_INVALID_DESCRIPTION_REGEX = r'^.*: .*$'
+
+
+def check_commit_msg_standard_format(
+        project, commit, desc, diff, options=None):
+    """Check that the commit message contains a subject and description"""
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--max-subject-length', type=int,
+        default=DEFAULT_MAX_SUBJECT_LENGTH)
+    opts = parser.parse_args(options.args())
+
+    if opts.max_subject_length <= 0:
+        raise ValueError(
+            '%s is invalid. The value must be a positive number' %
+                (opts.max_subject_length,))
+
+    lines = desc.splitlines()
+    check_re = re.compile(STANDARD_FORMAT_INVALID_DESCRIPTION_REGEX)
+    errors = []
+    if len(lines) > 2:
+        if not lines[0].strip():
+            errors.append(STANDARD_FORMAT_FIRST_LINE_EMPTY_MSG)
+        elif lines[1].strip():
+            errors.append(STANDARD_FORMAT_SUBJECT_EXCEED_ONE_LINE)
+        elif len(lines[0].strip()) > opts.max_subject_length:
+            errors.append(STANDARD_FORMAT_SUBJECT_TOO_LONG_MSG %
+                opts.max_subject_length)
+        elif not len(lines[2].strip()):
+            errors.append(STANDARD_FORMAT_DESCRIPTION_LINE_EMPTY_MSG)
+
+        elif check_re.match(lines[2].strip()):
+            errors.append(STANDARD_FORMAT_INVALID_DESCRIPTION_MSG %
+                STANDARD_FORMAT_INVALID_DESCRIPTION_REGEX)
+    else:
+        errors.append(STANDARD_FORMAT_TOO_SHORT)
+
+    if errors:
+        errors.insert(0, REASONS_CHECKS_FAILED + '\n')
+        errors.append(
+            '\n' + STANDARD_FORMAT_ERROR_MSG %
+            (opts.max_subject_length,
+                STANDARD_FORMAT_INVALID_DESCRIPTION_REGEX))
+        return [rh.results.HookResult('commit msg: commit format check',
+            project, commit, error='\n'.join(errors))]
+
+    return None
+
+
 TEST_MSG = """Commit message is missing a "Test:" line.  It must match the
 following case-sensitive regex:
 
@@ -865,6 +946,7 @@ BUILTIN_HOOKS = {
     'commit_msg_bug_field': check_commit_msg_bug_field,
     'commit_msg_changeid_field': check_commit_msg_changeid_field,
     'commit_msg_prebuilt_apk_fields': check_commit_msg_prebuilt_apk_fields,
+    'commit_msg_standard_format': check_commit_msg_standard_format,
     'commit_msg_test_field': check_commit_msg_test_field,
     'commit_msg_relnote_field_format': check_commit_msg_relnote_field_format,
     'commit_msg_relnote_for_current_txt':
