@@ -590,6 +590,7 @@ class BuiltinHooksTests(unittest.TestCase):
         diff = [rh.git.RawDiffEntry(file='foo.go')]
         ret = rh.hooks.check_gofmt(
             self.project, 'commit', 'desc', diff, options=self.options)
+
         self.assertNotEqual(ret, None)
 
     def test_jsonlint(self, mock_check, _mock_run):
@@ -616,6 +617,10 @@ class BuiltinHooksTests(unittest.TestCase):
         """Verify the pylint3 builtin hook."""
         self._test_file_filter(mock_check, rh.hooks.check_pylint3,
                                ('foo.py',))
+
+    def test_rustfmt(self, mock_check, _mock_run):
+        self._test_file_filter(mock_check, rh.hooks.check_rustfmt,
+                               ('foo.rs',))
 
     def test_xmllint(self, mock_check, _mock_run):
         """Verify the xmllint builtin hook."""
