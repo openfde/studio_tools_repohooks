@@ -1,0 +1,163 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8d6b6b27_6f00e08c",
+        "filename": "README.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 184,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-04-22T23:02:45Z",
+      "side": 1,
+      "message": "keep line wrapped to 80 cols\n\nhow about instead of getting into specifics, we say \"Require standard git commit message format/conventions\" and link to https://chris.beams.io/posts/git-commit/ ?",
+      "revId": "fcfada097dfd304ffdd4ee02d1c5b434b32780e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a2251339_9cb103ea",
+        "filename": "rh/config_test.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-04-22T23:02:45Z",
+      "side": 1,
+      "message": "this looks unrelated.  can you create a dedicated CL for it ?",
+      "revId": "fcfada097dfd304ffdd4ee02d1c5b434b32780e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3795bccd_09f29552",
+        "filename": "rh/config_test.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-04-22T23:02:45Z",
+      "side": 1,
+      "message": "you prob want os.path.join() instead so you don\u0027t need to check os.name at all",
+      "revId": "fcfada097dfd304ffdd4ee02d1c5b434b32780e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "89523a92_2300ac70",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 482,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-04-22T23:02:45Z",
+      "side": 1,
+      "message": "how about linking to https://chris.beams.io/posts/git-commit/ for tips for writing a good commit message ?",
+      "revId": "fcfada097dfd304ffdd4ee02d1c5b434b32780e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3f6667c8_a76193b3",
+        "filename": "rh/hooks_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 493,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-04-22T23:02:45Z",
+      "side": 1,
+      "message": "never use \\ in python.  you can use () to wrap long lines instead.",
+      "revId": "fcfada097dfd304ffdd4ee02d1c5b434b32780e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9e125db5_47c0432c",
+        "filename": "rh/hooks_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 497,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-04-22T23:02:45Z",
+      "side": 1,
+      "message": "comments are complete sentences, so add periods at the end\n\ncomes up a lot below too",
+      "revId": "fcfada097dfd304ffdd4ee02d1c5b434b32780e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3428a973_0b04817d",
+        "filename": "rh/hooks_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 506,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-04-22T23:02:45Z",
+      "side": 1,
+      "message": "line wrap these long lines so they stick to 80 cols",
+      "revId": "fcfada097dfd304ffdd4ee02d1c5b434b32780e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a78e2ba8_3ca82552",
+        "filename": "rh/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 509,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-04-22T23:02:45Z",
+      "side": 1,
+      "message": "this looks unrelated.  the output of popen should always be bytes which means turning into a string shouldn\u0027t be a problem.",
+      "revId": "fcfada097dfd304ffdd4ee02d1c5b434b32780e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "17d32e28_5ca26a2c",
+        "filename": "rh/utils_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-04-22T23:02:45Z",
+      "side": 1,
+      "message": "use single quotes with \u0027win\u0027\n\nthat said, i don\u0027t think we need sudo_run in the tree at all.  i\u0027ll just delete it.",
+      "range": {
+        "startLine": 135,
+        "startChar": 41,
+        "endLine": 135,
+        "endChar": 46
+      },
+      "revId": "fcfada097dfd304ffdd4ee02d1c5b434b32780e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}

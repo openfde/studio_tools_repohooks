@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a0d0a5ae_ffc9456d",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 468,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-04-22T23:02:45Z",
+      "side": 0,
+      "message": "two blank lines",
+      "revId": "2bbd47c729c0158812fad67ff3b9fc583b77ae2e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
