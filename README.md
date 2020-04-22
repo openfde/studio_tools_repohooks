@@ -184,6 +184,11 @@ canned hooks already included geared towards AOSP style guidelines.
 * `commit_msg_relnote_for_current_txt`: Check that CLs with changes to
   current.txt or public_plus_experimental_current.txt also contain a
   `Relnote:` field in the commit message.
+* `commit_msg_standard_format`: Require standard git commit message
+  format/convention
+  [`git standard format`](https://chris.beams.io/posts/git-commit/)
+  Currently only check the presense of a subject and descrition. Also check
+  subject max length.
 * `commit_msg_test_field`: Require a `Test:` line.
 * `cpplint`: Run through the cpplint tool (for C++ code).
 * `gofmt`: Run Go code through `gofmt`.
