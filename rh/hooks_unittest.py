@@ -261,7 +261,7 @@ class BuiltinHooksTests(unittest.TestCase):
                                   remote='remote')
         self.options = rh.hooks.HookOptions('hook name', [], {})
 
-    def _test_commit_messages(self, func, accept, msgs, files=None):
+    def _test_commit_messages(self, func, accept, msgs, files=None, error_msg=None):
         """Helper for testing commit message hooks.
 
         Args:
@@ -282,6 +282,10 @@ class BuiltinHooksTests(unittest.TestCase):
             else:
                 self.assertTrue(
                     bool(ret), msg='Should have rejected: {{{%s}}}' % (desc,))
+
+                if error_msg is not None:
+                    self.assertEqual(ret[0].error, error_msg,
+                                     msg='Error message should be \n%s' % error_msg)
 
     def _test_file_filter(self, mock_check, func, files):
         """Helper for testing hooks that filter by files and run external tools.
@@ -478,6 +482,91 @@ class BuiltinHooksTests(unittest.TestCase):
                  'Bug: 123\nTest: test\nChange-Id: XXXXXXX\n'),
             ),
             ['foo.apk', 'bar.py',]
+        )
+
+    def test_commit_msg_standard_format(self, _mock_check, _mock_run):
+        """Verify the commit_msg_standard_format builtin hook"""
+
+        self.maxDiff = None
+
+        def create_error_message(error):
+            return (rh.hooks.REASONS_CHECKS_FAILED + '\n\n' + error + '\n\n' +
+                    rh.hooks.STANDARD_FORMAT_ERROR_MSG %
+                        (rh.hooks.DEFAULT_MAX_SUBJECT_LENGTH,
+                            rh.hooks.STANDARD_FORMAT_INVALID_DESCRIPTION_REGEX))
+
+        # Check good message.
+        self._test_commit_messages(
+            rh.hooks.check_commit_msg_standard_format, True, (
+                'Good subject\n\nThis test should pass\n'
+                'Test: i did done dood it\n',
+            ))
+
+        # Check bad message. Multiline subject
+        self._test_commit_messages(
+            rh.hooks.check_commit_msg_standard_format, False, (
+                'Good subject\nmultiline subject\n\nThis test should pass\n'
+                'multipleline\ndescipriont\nTest: i did done dood it\n',
+            ), rh.hooks.STANDARD_FORMAT_SUBJECT_EXCEED_ONE_LINE)
+
+        # Check bad message. Description not seperated from subject with new line.
+        self._test_commit_messages(
+            rh.hooks.check_commit_msg_standard_format, False, (
+                'Subject is fine\nThis descirption looks like it is part of the'
+                'subject since no newline\nTest: should fail',),
+            error_msg=create_error_message(
+                rh.hooks.STANDARD_FORMAT_SUBJECT_EXCEED_ONE_LINE)
+        )
+
+        # Check bad message. No description.
+        self._test_commit_messages(
+            rh.hooks.check_commit_msg_standard_format, False, (
+                'This is a bad message because the description of the CL is'
+                'part of the subject\nTest: i did done dood it\n',
+            ),
+            error_msg=create_error_message(
+                rh.hooks.STANDARD_FORMAT_TOO_SHORT)
+        )
+
+        # Check bad message. Empty subject line.
+        self._test_commit_messages(
+            rh.hooks.check_commit_msg_standard_format, False, (
+                '\nThe first line should not be empty\n'
+                'Test: i did done dood it\n',
+            ),
+            error_msg=create_error_message(
+                rh.hooks.STANDARD_FORMAT_FIRST_LINE_EMPTY_MSG)
+        )
+
+        # Check bad message. Description line empty.
+        self._test_commit_messages(
+            rh.hooks.check_commit_msg_standard_format, False, (
+                'Good subject\n\n\nTest: i did done dood it\n',
+            ),
+            error_msg=create_error_message(
+                rh.hooks.STANDARD_FORMAT_DESCRIPTION_LINE_EMPTY_MSG)
+        )
+
+        # Check bad message. Description line is "^.*: .*$".
+        self._test_commit_messages(
+            rh.hooks.check_commit_msg_standard_format, False, (
+                'Good subject\n\nTest: This is an invalid description\n',
+            ),
+            error_msg=create_error_message(
+                rh.hooks.STANDARD_FORMAT_INVALID_DESCRIPTION_MSG %
+                    rh.hooks.STANDARD_FORMAT_INVALID_DESCRIPTION_REGEX)
+        )
+
+        # Check bad message. Subject length is too long.
+        self._test_commit_messages(
+            rh.hooks.check_commit_msg_standard_format, False, (
+                'This subject is way too long there are 85 many characters.'
+                'This should definitely fail\n\nThis test should Fail\n'
+                'Test: test failed\n',
+            ),
+            error_msg=create_error_message(
+                rh.hooks.STANDARD_FORMAT_SUBJECT_TOO_LONG_MSG %
+                    rh.hooks.DEFAULT_MAX_SUBJECT_LENGTH)
         )
 
     def test_commit_msg_test_field(self, _mock_check, _mock_run):
