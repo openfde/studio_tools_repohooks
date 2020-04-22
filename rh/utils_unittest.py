@@ -132,6 +132,7 @@ class CalledProcessErrorTests(unittest.TestCase):
 
 
 # We shouldn't require sudo to run unittests :).
+@unittest.skipIf(sys.platform.startswith("win"), "sudo command doesn't exist on windows")
 @mock.patch.object(rh.utils, 'run')
 @mock.patch.object(os, 'geteuid', return_value=1000)
 class SudoRunCommandTests(unittest.TestCase):

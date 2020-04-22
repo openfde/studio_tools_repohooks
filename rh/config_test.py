@@ -64,7 +64,10 @@ def check_files(files):
 def check_env():
     """Verify all exported env vars look sane."""
     assertEnv('REPO_PROJECT', 'platform/tools/repohooks')
-    assertEnv('REPO_PATH', 'tools/repohooks')
+    if os.name == 'nt':
+        assertEnv('REPO_PATH', 'tools\\repohooks')
+    else:
+        assertEnv('REPO_PATH', 'tools/repohooks')
     assertEnv('REPO_REMOTE', 'aosp')
     check_commit_id(os.environ['REPO_LREV'])
     print(os.environ['REPO_RREV'])
