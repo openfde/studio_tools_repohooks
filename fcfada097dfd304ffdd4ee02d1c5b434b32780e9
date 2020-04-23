@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "8197d40c_d3dea741",
+        "filename": "README.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 184,
+      "author": {
+        "id": 1683635
+      },
+      "writtenOn": "2020-04-23T01:23:21Z",
+      "side": 1,
+      "message": "Maybe this should be changed to something like \"commit_msg_subject_description\"? Since this doesn\u0027t enforce the other rules in the link.",
+      "parentUuid": "8d6b6b27_6f00e08c",
+      "revId": "fcfada097dfd304ffdd4ee02d1c5b434b32780e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "a2251339_9cb103ea",
         "filename": "rh/config_test.py",
         "patchSetId": 2
@@ -33,6 +51,24 @@
       "revId": "fcfada097dfd304ffdd4ee02d1c5b434b32780e9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9c5e31e7_00bfd8e5",
+        "filename": "rh/config_test.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1683635
+      },
+      "writtenOn": "2020-04-23T01:23:21Z",
+      "side": 1,
+      "message": "I could put this in a separate CL, but I will need to disable more checks in PREUPLOAD.cfg.",
+      "parentUuid": "a2251339_9cb103ea",
+      "revId": "fcfada097dfd304ffdd4ee02d1c5b434b32780e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -53,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "f4d8c9d4_806d5544",
+        "filename": "rh/config_test.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1683635
+      },
+      "writtenOn": "2020-04-23T01:23:21Z",
+      "side": 1,
+      "message": "I\u0027ll implement it like that in a separate CL",
+      "parentUuid": "3795bccd_09f29552",
+      "revId": "fcfada097dfd304ffdd4ee02d1c5b434b32780e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "89523a92_2300ac70",
         "filename": "rh/hooks.py",
         "patchSetId": 2
@@ -67,6 +121,24 @@
       "revId": "fcfada097dfd304ffdd4ee02d1c5b434b32780e9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fb0bd97f_de0bb944",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 482,
+      "author": {
+        "id": 1683635
+      },
+      "writtenOn": "2020-04-23T01:23:21Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "89523a92_2300ac70",
+      "revId": "fcfada097dfd304ffdd4ee02d1c5b434b32780e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -87,6 +159,24 @@
     },
     {
       "key": {
+        "uuid": "42135d77_4f61c2de",
+        "filename": "rh/hooks_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 493,
+      "author": {
+        "id": 1683635
+      },
+      "writtenOn": "2020-04-23T01:23:21Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3f6667c8_a76193b3",
+      "revId": "fcfada097dfd304ffdd4ee02d1c5b434b32780e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9e125db5_47c0432c",
         "filename": "rh/hooks_unittest.py",
         "patchSetId": 2
@@ -101,6 +191,24 @@
       "revId": "fcfada097dfd304ffdd4ee02d1c5b434b32780e9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "138703d1_cefca530",
+        "filename": "rh/hooks_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 497,
+      "author": {
+        "id": 1683635
+      },
+      "writtenOn": "2020-04-23T01:23:21Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9e125db5_47c0432c",
+      "revId": "fcfada097dfd304ffdd4ee02d1c5b434b32780e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -121,6 +229,24 @@
     },
     {
       "key": {
+        "uuid": "308c6bc2_c1f251ed",
+        "filename": "rh/hooks_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 506,
+      "author": {
+        "id": 1683635
+      },
+      "writtenOn": "2020-04-23T01:23:21Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3428a973_0b04817d",
+      "revId": "fcfada097dfd304ffdd4ee02d1c5b434b32780e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a78e2ba8_3ca82552",
         "filename": "rh/utils.py",
         "patchSetId": 2
@@ -135,6 +261,24 @@
       "revId": "fcfada097dfd304ffdd4ee02d1c5b434b32780e9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "32aa9554_ee6dc158",
+        "filename": "rh/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 509,
+      "author": {
+        "id": 1683635
+      },
+      "writtenOn": "2020-04-23T01:23:21Z",
+      "side": 1,
+      "message": "When running pylint built in hooks, I get the error:\nAttributeError: \u0027str\u0027 object has no attribute \u0027decode\u0027\n\nThe stderror looks like a windows error. I\u0027ll remove this since I\u0027m not running the pylint checks (too much trouble to setup on windows) but I thought this could help with potential future windows issues.",
+      "parentUuid": "a78e2ba8_3ca82552",
+      "revId": "fcfada097dfd304ffdd4ee02d1c5b434b32780e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -158,6 +302,30 @@
       "revId": "fcfada097dfd304ffdd4ee02d1c5b434b32780e9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b2b4627b_4e8b5d7b",
+        "filename": "rh/utils_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1683635
+      },
+      "writtenOn": "2020-04-23T01:23:21Z",
+      "side": 1,
+      "message": "Oh ok. I\u0027ll just remove this line if you\u0027re going to delete this test.",
+      "parentUuid": "17d32e28_5ca26a2c",
+      "range": {
+        "startLine": 135,
+        "startChar": 41,
+        "endLine": 135,
+        "endChar": 46
+      },
+      "revId": "fcfada097dfd304ffdd4ee02d1c5b434b32780e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
