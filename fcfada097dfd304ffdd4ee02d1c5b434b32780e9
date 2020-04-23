@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "c55d2174_31fe6d25",
+        "filename": "README.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 184,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-04-23T03:44:00Z",
+      "side": 1,
+      "message": "i think we should keep the name \"standard\" so we keep it a bit open ended\n\nfor example, it\u0027d be easy to add \"no trailing periods\" check, although it doesn\u0027t have to be now",
+      "parentUuid": "8197d40c_d3dea741",
+      "revId": "fcfada097dfd304ffdd4ee02d1c5b434b32780e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "a2251339_9cb103ea",
         "filename": "rh/config_test.py",
         "patchSetId": 2
