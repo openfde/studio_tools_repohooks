@@ -55,6 +55,24 @@
     },
     {
       "key": {
+        "uuid": "f0c30585_ec9c8065",
+        "filename": "README.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 184,
+      "author": {
+        "id": 1683635
+      },
+      "writtenOn": "2020-04-23T19:18:46Z",
+      "side": 1,
+      "message": "Ok sounds good. I modified the description.",
+      "parentUuid": "c55d2174_31fe6d25",
+      "revId": "fcfada097dfd304ffdd4ee02d1c5b434b32780e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a2251339_9cb103ea",
         "filename": "rh/config_test.py",
         "patchSetId": 2
