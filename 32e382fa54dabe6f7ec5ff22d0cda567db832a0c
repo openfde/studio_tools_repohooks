@@ -1,0 +1,48 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000002657733",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1293160?revision\u003d5",
+      "fixSuggestions": [
+        {
+          "fixId": "9faf17cc_18c28a15",
+          "description": "Change to \"rh/hooks_unittest.py\"",
+          "replacements": [
+            {
+              "path": "rh/hooks_unittest.py",
+              "range": {
+                "startLine": 512,
+                "startChar": 45,
+                "endLine": 512,
+                "endChar": 54
+              },
+              "replacement": "separated"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "fc442a13_906b93fd",
+        "filename": "rh/hooks_unittest.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 512,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-04-24T18:57:25Z",
+      "side": 1,
+      "message": "Common typo found: \"seperated\" -- should it be \"separated\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line.",
+      "range": {
+        "startLine": 512,
+        "startChar": 45,
+        "endLine": 512,
+        "endChar": 54
+      },
+      "revId": "32e382fa54dabe6f7ec5ff22d0cda567db832a0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
