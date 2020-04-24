@@ -347,6 +347,24 @@
     },
     {
       "key": {
+        "uuid": "a0cff396_3e28cc83",
+        "filename": "rh/hooks.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 527,
+      "author": {
+        "id": 1683635
+      },
+      "writtenOn": "2020-04-24T19:04:51Z",
+      "side": 1,
+      "message": "That\u0027s fair",
+      "parentUuid": "93021591_6599118e",
+      "revId": "0d5e671da81dc2b750206ee30d08d01cef1238ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "bbc78258_19eb609f",
         "filename": "rh/hooks.py",
         "patchSetId": 3
