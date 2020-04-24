@@ -329,6 +329,24 @@
     },
     {
       "key": {
+        "uuid": "93021591_6599118e",
+        "filename": "rh/hooks.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 527,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-04-24T07:21:20Z",
+      "side": 1,
+      "message": "\u003e From what I\u0027ve noticed, the subject can be multiple lines\n\nthat is not a standard commit message and what we actively want to reject ;)\n\nthe subject must fit on one line",
+      "parentUuid": "face23e5_dbe23de1",
+      "revId": "0d5e671da81dc2b750206ee30d08d01cef1238ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "bbc78258_19eb609f",
         "filename": "rh/hooks.py",
         "patchSetId": 3
