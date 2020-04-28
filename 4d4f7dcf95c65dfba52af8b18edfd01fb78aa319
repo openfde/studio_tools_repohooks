@@ -1,0 +1,271 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "dc03f731_fbaa88a5",
+        "filename": "README.md",
+        "patchSetId": 6
+      },
+      "lineNbr": 186,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-04-28T22:57:52Z",
+      "side": 1,
+      "message": "period at the end",
+      "revId": "4d4f7dcf95c65dfba52af8b18edfd01fb78aa319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "30c0a54d_1a539408",
+        "filename": "README.md",
+        "patchSetId": 6
+      },
+      "lineNbr": 187,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-04-28T22:57:52Z",
+      "side": 1,
+      "message": "\"description\"",
+      "range": {
+        "startLine": 187,
+        "startChar": 53,
+        "endLine": 187,
+        "endChar": 63
+      },
+      "revId": "4d4f7dcf95c65dfba52af8b18edfd01fb78aa319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "90a20f84_ae30f310",
+        "filename": "README.md",
+        "patchSetId": 6
+      },
+      "lineNbr": 188,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-04-28T22:57:52Z",
+      "side": 1,
+      "message": "i would omit this and just leave it vague\n\nif you want to document the options this hook takes, you could add a new subsection to [Builtin Hooks Options] below",
+      "range": {
+        "startLine": 187,
+        "startChar": 65,
+        "endLine": 188,
+        "endChar": 21
+      },
+      "revId": "4d4f7dcf95c65dfba52af8b18edfd01fb78aa319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4672de9e_28d5b92f",
+        "filename": "rh/hooks.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 471,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-04-28T22:57:52Z",
+      "side": 1,
+      "message": "the line wrapping here makes sense for the code, but not for display.  you can fix this by doing:\n\n STANDARD_FORMAT_ERROR_MSG \u003d \"\"\"\\\n Commit message does not follow the standard format. It must contain a subject on the\n first line and a description below with an empty line in between. For example:",
+      "revId": "4d4f7dcf95c65dfba52af8b18edfd01fb78aa319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3cdeb814_bdbd068e",
+        "filename": "rh/hooks.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 490,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-04-28T22:57:52Z",
+      "side": 1,
+      "message": "all these string splits miss adding a space between them, so you end up with \"emptyfirst\" instead of \"empty first\"",
+      "revId": "4d4f7dcf95c65dfba52af8b18edfd01fb78aa319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4a483816_2184c3f4",
+        "filename": "rh/hooks.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 491,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-04-28T22:57:52Z",
+      "side": 1,
+      "message": "there are a lot of pylint errors in this CL.  please make sure to run recent pylint version across it.",
+      "revId": "4d4f7dcf95c65dfba52af8b18edfd01fb78aa319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "32febbec_d9db4cb5",
+        "filename": "rh/hooks.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 499,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-04-28T22:57:52Z",
+      "side": 1,
+      "message": "this is a bit harsh.  imo things like spelling/typos don\u0027t require descriptions.  but i\u0027m not sure how to avoid those false positives.\n\ni guess this should be an option for people to control and perhaps default it to off ?  wdyt ?",
+      "revId": "4d4f7dcf95c65dfba52af8b18edfd01fb78aa319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "55e894c9_f2c67882",
+        "filename": "rh/hooks.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 501,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-04-28T22:57:52Z",
+      "side": 1,
+      "message": "how about \"Errors detected:\" ?",
+      "revId": "4d4f7dcf95c65dfba52af8b18edfd01fb78aa319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "019b683b_e3046202",
+        "filename": "rh/hooks.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 503,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-04-28T22:57:52Z",
+      "side": 1,
+      "message": "this regex is too restrictive.  it basically bans the use of colons at all.  the commit message you use in this CL for example violates it.\n\nassuming you\u0027re trying to ban tags, you probably want something like:\n\n ^[[:alnum]-]+: .+$",
+      "revId": "4d4f7dcf95c65dfba52af8b18edfd01fb78aa319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4ddbaf9f_688adcd1",
+        "filename": "rh/hooks.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 511,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-04-28T22:57:52Z",
+      "side": 1,
+      "message": "should be aligned with the ( above",
+      "revId": "4d4f7dcf95c65dfba52af8b18edfd01fb78aa319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6477ff24_62ebb42c",
+        "filename": "rh/hooks.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 517,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-04-28T22:57:52Z",
+      "side": 1,
+      "message": "this should be aligned with the \u0027 above",
+      "revId": "4d4f7dcf95c65dfba52af8b18edfd01fb78aa319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "eed0d052_4413f550",
+        "filename": "rh/hooks.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 529,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-04-28T22:57:52Z",
+      "side": 1,
+      "message": "align with the ( above",
+      "revId": "4d4f7dcf95c65dfba52af8b18edfd01fb78aa319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "859ac89b_5cc655cd",
+        "filename": "rh/hooks.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 530,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-04-28T22:57:52Z",
+      "side": 1,
+      "message": "you don\u0027t need the len() here",
+      "revId": "4d4f7dcf95c65dfba52af8b18edfd01fb78aa319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "62860abd_27a522c3",
+        "filename": "rh/hooks.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 535,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-04-28T22:57:52Z",
+      "side": 1,
+      "message": "should be aligned with the ( bove",
+      "revId": "4d4f7dcf95c65dfba52af8b18edfd01fb78aa319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "634c9ca8_6d423736",
+        "filename": "rh/hooks.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 546,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-04-28T22:57:52Z",
+      "side": 1,
+      "message": "align with the [ above",
+      "revId": "4d4f7dcf95c65dfba52af8b18edfd01fb78aa319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
