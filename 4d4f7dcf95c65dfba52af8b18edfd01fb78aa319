@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "f8ef42b7_eb0e9d11",
+        "filename": "README.md",
+        "patchSetId": 6
+      },
+      "lineNbr": 186,
+      "author": {
+        "id": 1683635
+      },
+      "writtenOn": "2020-04-29T02:39:40Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "dc03f731_fbaa88a5",
+      "revId": "4d4f7dcf95c65dfba52af8b18edfd01fb78aa319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "30c0a54d_1a539408",
         "filename": "README.md",
         "patchSetId": 6
@@ -39,6 +57,30 @@
       "revId": "4d4f7dcf95c65dfba52af8b18edfd01fb78aa319",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f68dfd04_bf045b2a",
+        "filename": "README.md",
+        "patchSetId": 6
+      },
+      "lineNbr": 187,
+      "author": {
+        "id": 1683635
+      },
+      "writtenOn": "2020-04-29T02:39:40Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "30c0a54d_1a539408",
+      "range": {
+        "startLine": 187,
+        "startChar": 53,
+        "endLine": 187,
+        "endChar": 63
+      },
+      "revId": "4d4f7dcf95c65dfba52af8b18edfd01fb78aa319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -65,6 +107,30 @@
     },
     {
       "key": {
+        "uuid": "542417ee_a23bb8bd",
+        "filename": "README.md",
+        "patchSetId": 6
+      },
+      "lineNbr": 188,
+      "author": {
+        "id": 1683635
+      },
+      "writtenOn": "2020-04-29T02:39:40Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "90a20f84_ae30f310",
+      "range": {
+        "startLine": 187,
+        "startChar": 65,
+        "endLine": 188,
+        "endChar": 21
+      },
+      "revId": "4d4f7dcf95c65dfba52af8b18edfd01fb78aa319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4672de9e_28d5b92f",
         "filename": "rh/hooks.py",
         "patchSetId": 6
@@ -76,6 +142,24 @@
       "writtenOn": "2020-04-28T22:57:52Z",
       "side": 1,
       "message": "the line wrapping here makes sense for the code, but not for display.  you can fix this by doing:\n\n STANDARD_FORMAT_ERROR_MSG \u003d \"\"\"\\\n Commit message does not follow the standard format. It must contain a subject on the\n first line and a description below with an empty line in between. For example:",
+      "revId": "4d4f7dcf95c65dfba52af8b18edfd01fb78aa319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "dd8b2400_934fd0c4",
+        "filename": "rh/hooks.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 471,
+      "author": {
+        "id": 1683635
+      },
+      "writtenOn": "2020-04-29T02:39:40Z",
+      "side": 1,
+      "message": "Changed. Does it not look right in a linux terminal? because it looks fine on windows powershell.\n\nAlso how come the other error messages don\u0027t follow the backslash format?",
+      "parentUuid": "4672de9e_28d5b92f",
       "revId": "4d4f7dcf95c65dfba52af8b18edfd01fb78aa319",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
@@ -99,6 +183,24 @@
     },
     {
       "key": {
+        "uuid": "5c66e51c_9bd1cf25",
+        "filename": "rh/hooks.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 490,
+      "author": {
+        "id": 1683635
+      },
+      "writtenOn": "2020-04-29T02:39:40Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3cdeb814_bdbd068e",
+      "revId": "4d4f7dcf95c65dfba52af8b18edfd01fb78aa319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4a483816_2184c3f4",
         "filename": "rh/hooks.py",
         "patchSetId": 6
@@ -116,6 +218,24 @@
     },
     {
       "key": {
+        "uuid": "4fe8e0b7_587e1068",
+        "filename": "rh/hooks.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 491,
+      "author": {
+        "id": 1683635
+      },
+      "writtenOn": "2020-04-29T02:39:40Z",
+      "side": 1,
+      "message": "Ran on hooks and hooks_unittest. I fixed the lints relevant to me but there were many other lints about snack_case issues that I didn\u0027t touch. I assume that was done on purpose.",
+      "parentUuid": "4a483816_2184c3f4",
+      "revId": "4d4f7dcf95c65dfba52af8b18edfd01fb78aa319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "32febbec_d9db4cb5",
         "filename": "rh/hooks.py",
         "patchSetId": 6
@@ -127,6 +247,24 @@
       "writtenOn": "2020-04-28T22:57:52Z",
       "side": 1,
       "message": "this is a bit harsh.  imo things like spelling/typos don\u0027t require descriptions.  but i\u0027m not sure how to avoid those false positives.\n\ni guess this should be an option for people to control and perhaps default it to off ?  wdyt ?",
+      "revId": "4d4f7dcf95c65dfba52af8b18edfd01fb78aa319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c8e2f188_d40c046a",
+        "filename": "rh/hooks.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 499,
+      "author": {
+        "id": 1683635
+      },
+      "writtenOn": "2020-04-29T02:39:40Z",
+      "side": 1,
+      "message": "An option to turn this check off? I don\u0027t think a user switch is needed. Instead we should decide to have this check or not.\n\nI think we should keep it because it does enforce that a description is present. We could omit the first sentence and just state \"A description is missing\", since there is no way for a description to be present with a \u003c\u003d 2 line commit.",
+      "parentUuid": "32febbec_d9db4cb5",
       "revId": "4d4f7dcf95c65dfba52af8b18edfd01fb78aa319",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
@@ -150,6 +288,24 @@
     },
     {
       "key": {
+        "uuid": "77e5d51c_22ad00d7",
+        "filename": "rh/hooks.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 501,
+      "author": {
+        "id": 1683635
+      },
+      "writtenOn": "2020-04-29T02:39:40Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "55e894c9_f2c67882",
+      "revId": "4d4f7dcf95c65dfba52af8b18edfd01fb78aa319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "019b683b_e3046202",
         "filename": "rh/hooks.py",
         "patchSetId": 6
@@ -161,6 +317,24 @@
       "writtenOn": "2020-04-28T22:57:52Z",
       "side": 1,
       "message": "this regex is too restrictive.  it basically bans the use of colons at all.  the commit message you use in this CL for example violates it.\n\nassuming you\u0027re trying to ban tags, you probably want something like:\n\n ^[[:alnum]-]+: .+$",
+      "revId": "4d4f7dcf95c65dfba52af8b18edfd01fb78aa319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0e80aa9e_30682864",
+        "filename": "rh/hooks.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 503,
+      "author": {
+        "id": 1683635
+      },
+      "writtenOn": "2020-04-29T02:39:40Z",
+      "side": 1,
+      "message": "The commit message still should be fine. It should fail if there is a space after the colon though.\n\nI tried using that regex and ran it through online python regex checkers and it doesn\u0027t seem to catch tags like \"Test: testmsg\" and \"Bug: 123456\". What is the regex intended to check for?\n\nAlso what if new tags gets added, wouldn\u0027t it make sense to have something like \"^.+: .+$\" instead?\n\nIf that is too restrictive, we could add a list of tags, but that would be a bit of work. Or we can omit this check completely but then we won\u0027t be checking for the presence of a description.",
+      "parentUuid": "019b683b_e3046202",
       "revId": "4d4f7dcf95c65dfba52af8b18edfd01fb78aa319",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
@@ -184,6 +358,24 @@
     },
     {
       "key": {
+        "uuid": "955945dc_d6fd8085",
+        "filename": "rh/hooks.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 511,
+      "author": {
+        "id": 1683635
+      },
+      "writtenOn": "2020-04-29T02:39:40Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4ddbaf9f_688adcd1",
+      "revId": "4d4f7dcf95c65dfba52af8b18edfd01fb78aa319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6477ff24_62ebb42c",
         "filename": "rh/hooks.py",
         "patchSetId": 6
@@ -198,6 +390,24 @@
       "revId": "4d4f7dcf95c65dfba52af8b18edfd01fb78aa319",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "eefd1d6c_04b383ee",
+        "filename": "rh/hooks.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 517,
+      "author": {
+        "id": 1683635
+      },
+      "writtenOn": "2020-04-29T02:39:40Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6477ff24_62ebb42c",
+      "revId": "4d4f7dcf95c65dfba52af8b18edfd01fb78aa319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -218,6 +428,24 @@
     },
     {
       "key": {
+        "uuid": "8ff82047_820987ef",
+        "filename": "rh/hooks.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 529,
+      "author": {
+        "id": 1683635
+      },
+      "writtenOn": "2020-04-29T02:39:40Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "eed0d052_4413f550",
+      "revId": "4d4f7dcf95c65dfba52af8b18edfd01fb78aa319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "859ac89b_5cc655cd",
         "filename": "rh/hooks.py",
         "patchSetId": 6
@@ -232,6 +460,24 @@
       "revId": "4d4f7dcf95c65dfba52af8b18edfd01fb78aa319",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "aada5c2e_2a6117cb",
+        "filename": "rh/hooks.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 530,
+      "author": {
+        "id": 1683635
+      },
+      "writtenOn": "2020-04-29T02:39:40Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "859ac89b_5cc655cd",
+      "revId": "4d4f7dcf95c65dfba52af8b18edfd01fb78aa319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -252,6 +498,24 @@
     },
     {
       "key": {
+        "uuid": "ea05ff97_5f66695a",
+        "filename": "rh/hooks.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 535,
+      "author": {
+        "id": 1683635
+      },
+      "writtenOn": "2020-04-29T02:39:40Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "62860abd_27a522c3",
+      "revId": "4d4f7dcf95c65dfba52af8b18edfd01fb78aa319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "634c9ca8_6d423736",
         "filename": "rh/hooks.py",
         "patchSetId": 6
@@ -266,6 +530,24 @@
       "revId": "4d4f7dcf95c65dfba52af8b18edfd01fb78aa319",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a7ca7d6d_fa8b4580",
+        "filename": "rh/hooks.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 546,
+      "author": {
+        "id": 1683635
+      },
+      "writtenOn": "2020-04-29T02:39:40Z",
+      "side": 1,
+      "message": "Linter suggested align with (",
+      "parentUuid": "634c9ca8_6d423736",
+      "revId": "4d4f7dcf95c65dfba52af8b18edfd01fb78aa319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
