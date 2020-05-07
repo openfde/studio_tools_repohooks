@@ -166,6 +166,24 @@
     },
     {
       "key": {
+        "uuid": "ffbfa273_f072c606",
+        "filename": "rh/hooks.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 471,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-05-07T06:59:53Z",
+      "side": 1,
+      "message": "not sure what you mean by \"looks fine\".  the output is readable, but is not really suitable for the user.  it looks like:\n\n a few words not nearly 80 cols\n the rest of the sentence that fills up to the standard 80 col width.",
+      "parentUuid": "dd8b2400_934fd0c4",
+      "revId": "4d4f7dcf95c65dfba52af8b18edfd01fb78aa319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "3cdeb814_bdbd068e",
         "filename": "rh/hooks.py",
         "patchSetId": 6
@@ -271,6 +289,24 @@
     },
     {
       "key": {
+        "uuid": "96799ea3_00be2dab",
+        "filename": "rh/hooks.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 499,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-05-07T06:59:53Z",
+      "side": 1,
+      "message": "i\u0027m saying that always requiring a description is overly restrictive.  there are plenty of small commits where it\u0027s perfectly acceptable to not have a description, only the one-line summary.  so this could easily end up annoying people more than it\u0027s worth which is why i\u0027m suggesting it be made an option for whoever is writing the PREUPLOAD.cfg settings.",
+      "parentUuid": "c8e2f188_d40c046a",
+      "revId": "4d4f7dcf95c65dfba52af8b18edfd01fb78aa319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "55e894c9_f2c67882",
         "filename": "rh/hooks.py",
         "patchSetId": 6
@@ -335,6 +371,24 @@
       "side": 1,
       "message": "The commit message still should be fine. It should fail if there is a space after the colon though.\n\nI tried using that regex and ran it through online python regex checkers and it doesn\u0027t seem to catch tags like \"Test: testmsg\" and \"Bug: 123456\". What is the regex intended to check for?\n\nAlso what if new tags gets added, wouldn\u0027t it make sense to have something like \"^.+: .+$\" instead?\n\nIf that is too restrictive, we could add a list of tags, but that would be a bit of work. Or we can omit this check completely but then we won\u0027t be checking for the presence of a description.",
       "parentUuid": "019b683b_e3046202",
+      "revId": "4d4f7dcf95c65dfba52af8b18edfd01fb78aa319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8456e0ce_435ec5f3",
+        "filename": "rh/hooks.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 503,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-05-07T06:59:53Z",
+      "side": 1,
+      "message": "this will incorrectly reject:\n\n some short summary\n\n A note for readers: This line is wrongly flagged because it has a colon.\n\n Bug: 1234\n Test: Yep\n Change-Id: .......\n\nthat\u0027s why i suggested reducing the regex to something reasonable.\n\nalternatively, you could drop the tag/regex logic entirely in this CL so we can merge the rest, and then we can discuss it in a follow up if you wanted.",
+      "parentUuid": "0e80aa9e_30682864",
       "revId": "4d4f7dcf95c65dfba52af8b18edfd01fb78aa319",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
