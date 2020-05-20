@@ -440,9 +440,9 @@ def run(cmd, redirect_stdout=False, redirect_stderr=False, cwd=None, input=None,
                                 None, None)
 
     # Make sure output is returned as a string rather than bytes.
-    if result.stdout is not None:
+    if result.stdout is not None and not isinstance(result.stdout, str):
         result.stdout = result.stdout.decode('utf-8', 'replace')
-    if result.stderr is not None:
+    if result.stderr is not None and not isinstance(result.stderr, str):
         result.stderr = result.stderr.decode('utf-8', 'replace')
 
     return result
