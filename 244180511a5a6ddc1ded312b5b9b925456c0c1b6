@@ -1,0 +1,95 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "fd9998d2_9d418a60",
+        "filename": "rh/hooks.py",
+        "patchSetId": 12
+      },
+      "lineNbr": 650,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-05-20T07:42:05Z",
+      "side": 1,
+      "message": "i noticed with other hooks that wrapping based on code leads to poor output for users.  this should be written:\n\n RELNOTE_REQUIRED_CURRENT_TXT_MSG \u003d \"\"\"\\\n Commit contains a change to current.txt ....\n\nthis way the output/wrapping to 80 cols is the same in the source \u0026 what users see.",
+      "revId": "244180511a5a6ddc1ded312b5b9b925456c0c1b6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9ada49f2_7a1ce831",
+        "filename": "rh/hooks.py",
+        "patchSetId": 12
+      },
+      "lineNbr": 653,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-05-20T07:42:05Z",
+      "side": 1,
+      "message": "this sentence is redundant isn\u0027t it ?  seems like you could merge with the previous one by writing \"the required `Relnote:` tag\" in the previous sentence.",
+      "range": {
+        "startLine": 652,
+        "startChar": 27,
+        "endLine": 653,
+        "endChar": 51
+      },
+      "revId": "244180511a5a6ddc1ded312b5b9b925456c0c1b6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5a6dae43_99a3891b",
+        "filename": "rh/hooks.py",
+        "patchSetId": 12
+      },
+      "lineNbr": 678,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-05-20T07:42:05Z",
+      "side": 1,
+      "message": "do you want to enforce a space after the : ?  and that the tag has actual content ? \n you could write:\n\n r\u0027^%s: .+$",
+      "revId": "244180511a5a6ddc1ded312b5b9b925456c0c1b6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8e7b6349_72a58767",
+        "filename": "rh/hooks.py",
+        "patchSetId": 12
+      },
+      "lineNbr": 871,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-05-20T07:42:05Z",
+      "side": 1,
+      "message": "we never use \\ in Python.  it\u0027s also not needed here since you\u0027re in a {} block.",
+      "revId": "244180511a5a6ddc1ded312b5b9b925456c0c1b6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c2221178_c2ca031a",
+        "filename": "rh/hooks_unittest.py",
+        "patchSetId": 12
+      },
+      "lineNbr": 599,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-05-20T07:42:05Z",
+      "side": 1,
+      "message": "the trailing ) for the func call should be unindented one level (so it matches the self._test_commit_messages above)",
+      "revId": "244180511a5a6ddc1ded312b5b9b925456c0c1b6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
