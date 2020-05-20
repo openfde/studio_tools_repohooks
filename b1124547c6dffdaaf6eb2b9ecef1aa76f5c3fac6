@@ -1,0 +1,107 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "555c8afe_8a1d0003",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 14
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-05-20T16:37:55Z",
+      "side": 1,
+      "message": "this line is a bit long.\nhttps://chris.beams.io/posts/git-commit/\n\nhow about:\n\n hooks: require a Relnote field when changing current.txt\n\ni think we can omit the other longer filename while maintaining clarity.",
+      "revId": "b1124547c6dffdaaf6eb2b9ecef1aa76f5c3fac6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c9a71916_c4e7840d",
+        "filename": "rh/hooks.py",
+        "patchSetId": 14
+      },
+      "lineNbr": 654,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-05-20T16:37:55Z",
+      "side": 1,
+      "message": "seems like you want to rewrap this to 80 cols ?  breaking in the middle there is a bit weird.",
+      "range": {
+        "startLine": 652,
+        "startChar": 0,
+        "endLine": 654,
+        "endChar": 62
+      },
+      "revId": "b1124547c6dffdaaf6eb2b9ecef1aa76f5c3fac6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3fa62168_4a969531",
+        "filename": "rh/hooks.py",
+        "patchSetId": 14
+      },
+      "lineNbr": 663,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-05-20T16:37:55Z",
+      "side": 1,
+      "message": "you can delete \"below\"",
+      "range": {
+        "startLine": 663,
+        "startChar": 14,
+        "endLine": 663,
+        "endChar": 19
+      },
+      "revId": "b1124547c6dffdaaf6eb2b9ecef1aa76f5c3fac6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e64f6186_3a08b783",
+        "filename": "rh/hooks.py",
+        "patchSetId": 14
+      },
+      "lineNbr": 670,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-05-20T16:37:55Z",
+      "side": 1,
+      "message": "this was already stated in the explanation above right ?",
+      "range": {
+        "startLine": 670,
+        "startChar": 41,
+        "endLine": 670,
+        "endChar": 67
+      },
+      "revId": "b1124547c6dffdaaf6eb2b9ecef1aa76f5c3fac6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "74b73bfe_6839bb5e",
+        "filename": "rh/hooks.py",
+        "patchSetId": 14
+      },
+      "lineNbr": 676,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-05-20T16:37:55Z",
+      "side": 1,
+      "message": "this doesn\u0027t follow docstring conventions -- the 1st line most fit on one line.  you can see many examples in this file, or check out go/pystyle#docstrings for more details.",
+      "revId": "b1124547c6dffdaaf6eb2b9ecef1aa76f5c3fac6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
