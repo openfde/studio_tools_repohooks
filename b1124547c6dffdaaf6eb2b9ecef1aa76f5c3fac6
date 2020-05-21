@@ -84,6 +84,30 @@
     },
     {
       "key": {
+        "uuid": "f122ca5c_f27ea9ad",
+        "filename": "rh/hooks.py",
+        "patchSetId": 14
+      },
+      "lineNbr": 654,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-05-21T04:25:31Z",
+      "side": 1,
+      "message": "i think it puts it exactly at 80 cols ?\n\n $ printf \"Commit contains a change to current.txt or public_plus_experimental_current.txt,\" | wc -c\n 80",
+      "parentUuid": "beb2633f_5ed24b92",
+      "range": {
+        "startLine": 652,
+        "startChar": 0,
+        "endLine": 654,
+        "endChar": 62
+      },
+      "revId": "b1124547c6dffdaaf6eb2b9ecef1aa76f5c3fac6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3fa62168_4a969531",
         "filename": "rh/hooks.py",
         "patchSetId": 14
