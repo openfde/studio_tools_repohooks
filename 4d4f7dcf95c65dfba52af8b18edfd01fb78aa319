@@ -184,6 +184,24 @@
     },
     {
       "key": {
+        "uuid": "144c516a_715fad38",
+        "filename": "rh/hooks.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 471,
+      "author": {
+        "id": 1683635
+      },
+      "writtenOn": "2020-06-02T01:00:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ffbfa273_f072c606",
+      "revId": "4d4f7dcf95c65dfba52af8b18edfd01fb78aa319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3cdeb814_bdbd068e",
         "filename": "rh/hooks.py",
         "patchSetId": 6
@@ -307,6 +325,24 @@
     },
     {
       "key": {
+        "uuid": "a2c443cf_acefffbe",
+        "filename": "rh/hooks.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 499,
+      "author": {
+        "id": 1683635
+      },
+      "writtenOn": "2020-06-02T01:00:08Z",
+      "side": 1,
+      "message": "That\u0027s a fair point. Removing this check",
+      "parentUuid": "96799ea3_00be2dab",
+      "revId": "4d4f7dcf95c65dfba52af8b18edfd01fb78aa319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "55e894c9_f2c67882",
         "filename": "rh/hooks.py",
         "patchSetId": 6
@@ -392,6 +428,24 @@
       "revId": "4d4f7dcf95c65dfba52af8b18edfd01fb78aa319",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8c67b714_fb2c181d",
+        "filename": "rh/hooks.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 503,
+      "author": {
+        "id": 1683635
+      },
+      "writtenOn": "2020-06-02T01:00:08Z",
+      "side": 1,
+      "message": "I did realize the case you mentioned is one that didn\u0027t work, but I thought it would be an ok tradeoff.\n\nWe can drop the check for the existence of description so this regex won\u0027t be needed",
+      "parentUuid": "8456e0ce_435ec5f3",
+      "revId": "4d4f7dcf95c65dfba52af8b18edfd01fb78aa319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
