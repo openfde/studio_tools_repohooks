@@ -575,11 +575,12 @@ class BuiltinHooksTests(unittest.TestCase):
 
     def test_commit_msg_relnote_for_current_txt(self, _mock_check, _mock_run):
         """Verify the commit_msg_relnote_for_current_txt builtin hook."""
-        diff_without_current_txt = ['foo.txt',
+        diff_without_current_txt = ['bar/foo.txt',
                                     'foo.cpp',
                                     'foo.java',
-                                    'current.java']
-        diff_with_current_txt = diff_without_current_txt + ['current.txt']
+                                    'current.java',
+                                    'baz/current.java']
+        diff_with_current_txt = diff_without_current_txt + ['qux/current.txt']
         diff_with_experimental_current_txt = \
             diff_without_current_txt + ['public_plus_experimental_current.txt']
         # Check some good messages.
