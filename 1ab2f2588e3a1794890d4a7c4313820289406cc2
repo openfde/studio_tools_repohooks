@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b07666b9_e5cf1823",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 685,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-06-19T16:19:14Z",
+      "side": 1,
+      "message": "you don\u0027t need to escape /",
+      "revId": "1ab2f2588e3a1794890d4a7c4313820289406cc2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
