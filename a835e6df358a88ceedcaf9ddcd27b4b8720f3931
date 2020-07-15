@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5d8b936d_36a38154",
+        "filename": "tools/pylint.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 1067793
+      },
+      "writtenOn": "2020-07-15T04:38:12Z",
+      "side": 1,
+      "message": "do you need to check the return value here and sys.exit(1) ?\notherwise it will just keep on happily without failing.",
+      "range": {
+        "startLine": 98,
+        "startChar": 0,
+        "endLine": 98,
+        "endChar": 26
+      },
+      "revId": "a835e6df358a88ceedcaf9ddcd27b4b8720f3931",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
