@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d17a544b_a7c22a3c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1081223
+      },
+      "writtenOn": "2020-07-15T09:37:57Z",
+      "side": 1,
+      "message": "My changes switching to py3 for lint are still up.\nGet to them when ready!",
+      "revId": "e67d4807cc699824adcb071d683f8db6eb34a178",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
