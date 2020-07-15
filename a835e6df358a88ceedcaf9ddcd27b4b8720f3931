@@ -22,6 +22,30 @@
       "revId": "a835e6df358a88ceedcaf9ddcd27b4b8720f3931",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "31c36721_5cf970aa",
+        "filename": "tools/pylint.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-07-15T05:02:41Z",
+      "side": 1,
+      "message": "the intention is to keep running.  whether we exit ourselves, or pylint (might) fail, it\u0027s the same to the user: the tool didn\u0027t work.  we hope for the best that pylint will actually work.",
+      "parentUuid": "5d8b936d_36a38154",
+      "range": {
+        "startLine": 98,
+        "startChar": 0,
+        "endLine": 98,
+        "endChar": 26
+      },
+      "revId": "a835e6df358a88ceedcaf9ddcd27b4b8720f3931",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
