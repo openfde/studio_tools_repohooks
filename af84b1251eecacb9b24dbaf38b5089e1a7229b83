@@ -33,6 +33,24 @@
       "revId": "af84b1251eecacb9b24dbaf38b5089e1a7229b83",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ac7591c5_3a39d248",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1047769
+      },
+      "writtenOn": "2020-07-29T16:19:52Z",
+      "side": 1,
+      "message": "Done. PTAL",
+      "parentUuid": "83912b06_e7672400",
+      "revId": "af84b1251eecacb9b24dbaf38b5089e1a7229b83",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
