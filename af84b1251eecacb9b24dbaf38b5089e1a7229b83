@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "485d150b_61581caf",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1047769
+      },
+      "writtenOn": "2020-07-29T01:26:12Z",
+      "side": 1,
+      "message": "Uploaded a version of this to github upstream at https://github.com/google/styleguide/pull/570\n\nWill instead sync from there once/if it\u0027s merged.",
+      "revId": "af84b1251eecacb9b24dbaf38b5089e1a7229b83",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
