@@ -16,6 +16,23 @@
       "revId": "af84b1251eecacb9b24dbaf38b5089e1a7229b83",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "83912b06_e7672400",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-07-29T05:21:50Z",
+      "side": 1,
+      "message": "cpplint is a mirror of upstream.  get the fixes merged there and then use the local cpplint.py-update to pull in updates.  happy to rubberstamp any mirror of upstream, but not a fork.",
+      "revId": "af84b1251eecacb9b24dbaf38b5089e1a7229b83",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
