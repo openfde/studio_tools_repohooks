@@ -36,6 +36,24 @@
     },
     {
       "key": {
+        "uuid": "090d8d84_d8c146b4",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1019983
+      },
+      "writtenOn": "2020-07-31T23:34:23Z",
+      "side": 1,
+      "message": "For some formats (e.g., `--format\u003dmedium`), the output has changed over time, but I agree that this one isn\u0027t likely to change.\n\nI can rephrase to say something about getting in the habit of using plumbing commands. Alternatively, if you prefer, this can use \"git log --no-walk\".",
+      "parentUuid": "dc58afb1_e54ff8b1",
+      "revId": "51b7b329c07e69a1cb7124ec3b55a16126013d1c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "85f390c6_202e1d11",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 1
@@ -50,6 +68,24 @@
       "revId": "51b7b329c07e69a1cb7124ec3b55a16126013d1c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "61bbcc31_d3a2f816",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1019983
+      },
+      "writtenOn": "2020-07-31T23:34:23Z",
+      "side": 1,
+      "message": "Just noticed while writing https://android-review.googlesource.com/c/platform/tools/repohooks/+/1383803.\n\nI can add \"Noticed by code inspection\" to the commit message.",
+      "parentUuid": "85f390c6_202e1d11",
+      "revId": "51b7b329c07e69a1cb7124ec3b55a16126013d1c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
