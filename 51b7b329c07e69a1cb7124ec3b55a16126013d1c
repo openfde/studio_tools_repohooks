@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "50b393dd_bdd56282",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-07-31T22:33:44Z",
+      "side": 1,
+      "message": "just to clarify, it\u0027s just the immediate parents of the commit, not the entire ancestry.  i.e. git-log will normally process 2 commits (or 3 with most merge commits), but git-diff-tree only ever processes 1 commit.",
+      "revId": "51b7b329c07e69a1cb7124ec3b55a16126013d1c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "dc58afb1_e54ff8b1",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-07-31T22:33:44Z",
+      "side": 1,
+      "message": "we\u0027re using --format\u003d in both cases, so i think we already have that strong guarantee",
+      "revId": "51b7b329c07e69a1cb7124ec3b55a16126013d1c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "85f390c6_202e1d11",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-07-31T22:33:44Z",
+      "side": 1,
+      "message": "was there something that made you change this to fix a problem ?  or did you just happen to notice it ?",
+      "revId": "51b7b329c07e69a1cb7124ec3b55a16126013d1c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
