@@ -139,7 +139,11 @@ This section allows for setting options that affect the overall behavior of the
 pre-upload checks.  The following options are recognized:
 
 * `ignore_merged_commits`: If set to `true`, the hooks will not run on commits
-  that are merged.  Hooks will still run on the merge commit itself.
+  that are merged.  Hooks will still run on the merge commit itself.  May be
+  used in conjunction with `ignore_merge_commits`.
+* `ignore_merge_commits`: If set to `true`, the hooks will not run on merge
+  commits.  Hooks will still run on commits that are merged.  May be used in
+  conjunction with `ignore_merge_commits`.
 
 ## [Hook Scripts]
 

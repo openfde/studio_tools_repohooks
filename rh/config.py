@@ -104,7 +104,11 @@ class PreUploadConfig(object):
     OPTIONS_SECTION = 'Options'
 
     OPTION_IGNORE_MERGED_COMMITS = 'ignore_merged_commits'
-    VALID_OPTIONS = (OPTION_IGNORE_MERGED_COMMITS,)
+    OPTION_IGNORE_MERGE_COMMITS = 'ignore_merge_commits'
+    VALID_OPTIONS = {
+        OPTION_IGNORE_MERGED_COMMITS,
+        OPTION_IGNORE_MERGE_COMMITS,
+    }
 
     def __init__(self, paths=('',), global_paths=()):
         """Initialize.
@@ -184,6 +188,14 @@ class PreUploadConfig(object):
                             self.OPTION_IGNORE_MERGED_COMMITS, None),
             False)
 
+    @property
+    def ignore_merge_commits(self):
+        """Whether to skip hooks for merge commits."""
+        return rh.shell.boolean_shell_value(
+            self.config.get(self.OPTIONS_SECTION,
+                            self.OPTION_IGNORE_MERGE_COMMITS, None),
+            False)
+
     def _validate(self):
         """Run consistency checks on the config settings."""
         config = self.config
@@ -252,7 +264,7 @@ class PreUploadConfig(object):
                                       (self.paths, bad_tools))
 
         # Reject unknown options.
-        valid_options = set(self.VALID_OPTIONS)
+        valid_options = self.VALID_OPTIONS
         if config.has_section(self.OPTIONS_SECTION):
             options = set(config.options(self.OPTIONS_SECTION))
             bad_options = options - valid_options

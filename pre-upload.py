@@ -295,7 +295,8 @@ def _run_project_hooks_in_cwd(project_name, proj_dir, output, commit_list=None):
 
     if not commit_list:
         commit_list = rh.git.get_commits(
-            ignore_merged_commits=config.ignore_merged_commits)
+            ignore_merged_commits=config.ignore_merged_commits,
+            ignore_merge_commits=config.ignore_merge_commits)
 
     ret = True
     fixup_func_list = []

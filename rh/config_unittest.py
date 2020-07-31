@@ -81,6 +81,7 @@ cpplint = --some 'more args'
 
 [Options]
 ignore_merged_commits = true
+ignore_merge_commits = true
 """)
         rh.config.PreUploadConfig(paths=(self.tempdir,))
 
