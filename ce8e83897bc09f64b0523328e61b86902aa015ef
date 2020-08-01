@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b2140c2f_f0f2a9ed",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1019983
+      },
+      "writtenOn": "2020-08-01T01:20:15Z",
+      "side": 1,
+      "message": "The `^-` shorthand was introduced in Git v2.11.0-rc0~81^2 (revision: new rev^-n shorthand for rev^n..rev, 2016-09-27) so we can count on Git being new enough to support it.",
+      "revId": "ce8e83897bc09f64b0523328e61b86902aa015ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
