@@ -1,0 +1,10 @@
+Autosubmit+1: Jonathan Nieder <jrn@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Code-Review+2: Mike Frysinger <vapier@google.com>
+Open-Source-Licensing+1: Lint 🤖 <android-build-prod-ayeaye@system.gserviceaccount.com>
+Lint+1: Lint 🤖 <android-build-prod-ayeaye@system.gserviceaccount.com>
+Submitted-by: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-at: Sun, 02 Aug 2020 17:22:57 +0000
+Reviewed-on: https://android-review.googlesource.com/c/platform/tools/repohooks/+/1383803
+Project: platform/tools/repohooks
+Branch: refs/heads/master
