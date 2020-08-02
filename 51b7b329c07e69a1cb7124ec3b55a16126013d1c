@@ -72,6 +72,24 @@
     },
     {
       "key": {
+        "uuid": "a7049f8b_71274517",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-02T17:24:40Z",
+      "side": 1,
+      "message": "the named formats are allowed to change for sure, but if git changes behavior in cases of using % modifiers like this, then that\u0027s a bug in git\n\nespecially since you\u0027re using the same --format\u003d in both commands, these really should be equivalent",
+      "parentUuid": "da448be7_c10ef965",
+      "revId": "51b7b329c07e69a1cb7124ec3b55a16126013d1c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "85f390c6_202e1d11",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 1
@@ -119,6 +137,24 @@
       "side": 1,
       "message": "Done",
       "parentUuid": "61bbcc31_d3a2f816",
+      "revId": "51b7b329c07e69a1cb7124ec3b55a16126013d1c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f1e39099_a2298ffa",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-02T17:24:40Z",
+      "side": 1,
+      "message": "i was just curious",
+      "parentUuid": "d896e1b7_81ac3e6f",
       "revId": "51b7b329c07e69a1cb7124ec3b55a16126013d1c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
