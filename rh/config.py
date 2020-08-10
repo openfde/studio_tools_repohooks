@@ -100,6 +100,7 @@ class PreUploadConfig(object):
     CUSTOM_HOOKS_SECTION = 'Hook Scripts'
     BUILTIN_HOOKS_SECTION = 'Builtin Hooks'
     BUILTIN_HOOKS_OPTIONS_SECTION = 'Builtin Hooks Options'
+    BUILTIN_HOOKS_EXCLUDE_SECTION = 'Builtin Hooks Exclude Paths'
     TOOL_PATHS_SECTION = 'Tool Paths'
     OPTIONS_SECTION = 'Options'
 
@@ -121,15 +122,27 @@ class PreUploadConfig(object):
             for path in paths:
                 path = os.path.join(path, filename)
                 if os.path.exists(path):
-                    self.paths.append(path)
-                    try:
-                        config.read(path)
-                    except configparser.ParsingError as e:
-                        raise ValidationError('%s: %s' % (path, e))
+                    yield path
 
         self.paths = []
-        _search(global_paths, self.GLOBAL_FILENAME)
-        _search(paths, self.FILENAME)
+        # Read the global configuration.
+        for path in _search(global_paths, self.GLOBAL_FILENAME):
+            self.paths.append(path)
+            try:
+                config.read(path)
+            except configparser.ParsingError as e:
+                raise ValidationError('%s: %s' % (path, e))
+
+        # Read the local configuration.
+        for path in _search(paths, self.FILENAME):
+            self.paths.append(path)
+            try:
+                local_config = RawConfigParser()
+                local_config.read(path)
+                self._validate_local_config(local_config)
+                config.read(path)
+            except configparser.ParsingError as e:
+                raise ValidationError('%s: %s' % (path, e))
 
         self.config = config
 
@@ -155,26 +168,35 @@ class PreUploadConfig(object):
         return shlex.split(self.config.get(self.BUILTIN_HOOKS_OPTIONS_SECTION,
                                            hook, ''))
 
+    def builtin_hook_exclude_paths(self, hook):
+        """List of paths for which |hook| should not be executed."""
+        return shlex.split(self.config.get(self.BUILTIN_HOOKS_EXCLUDE_SECTION,
+                                           hook, ''))
+
     @property
     def tool_paths(self):
         """List of all tool paths."""
         return dict(self.config.items(self.TOOL_PATHS_SECTION, ()))
 
     def callable_hooks(self):
-        """Yield a name and callback for each hook to be executed."""
+        """Yield a CallableHook for each hook to be executed."""
+        scope = rh.hooks.ExclusionScope([])
         for hook in self.custom_hooks:
             options = rh.hooks.HookOptions(hook,
                                            self.custom_hook(hook),
                                            self.tool_paths)
-            yield (hook, functools.partial(rh.hooks.check_custom,
-                                           options=options))
+            func = functools.partial(rh.hooks.check_custom, options=options)
+            yield rh.hooks.CallableHook(hook, func, scope)
 
         for hook in self.builtin_hooks:
             options = rh.hooks.HookOptions(hook,
                                            self.builtin_hook_option(hook),
                                            self.tool_paths)
-            yield (hook, functools.partial(rh.hooks.BUILTIN_HOOKS[hook],
-                                           options=options))
+            func = functools.partial(rh.hooks.BUILTIN_HOOKS[hook],
+                                     options=options)
+            scope = rh.hooks.ExclusionScope(
+                self.builtin_hook_exclude_paths(hook))
+            yield rh.hooks.CallableHook(hook, func, scope)
 
     @property
     def ignore_merged_commits(self):
@@ -193,6 +215,7 @@ class PreUploadConfig(object):
             self.CUSTOM_HOOKS_SECTION,
             self.BUILTIN_HOOKS_SECTION,
             self.BUILTIN_HOOKS_OPTIONS_SECTION,
+            self.BUILTIN_HOOKS_EXCLUDE_SECTION,
             self.TOOL_PATHS_SECTION,
             self.OPTIONS_SECTION,
         ))
@@ -259,3 +282,12 @@ class PreUploadConfig(object):
             if bad_options:
                 raise ValidationError('%s: unknown options: %s' %
                                       (self.paths, bad_options))
+
+    def _validate_local_config(self, local_config):
+        """Run consistency checks on the project-local settings."""
+
+        # Reject Exclude Paths section.
+        if local_config.has_section(self.BUILTIN_HOOKS_EXCLUDE_SECTION):
+            raise ValidationError(
+                'Builtin Hooks Exclude Paths is only accept in'
+                '%s' % self.GLOBAL_FILENAME)
