@@ -79,6 +79,9 @@ cpplint = true
 [Builtin Hooks Options]
 cpplint = --some 'more args'
 
+[Builtin Hooks Ignored Paths]
+cpplint = external/
+
 [Options]
 ignore_merged_commits = true
 """)

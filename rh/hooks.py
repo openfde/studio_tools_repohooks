@@ -141,6 +141,30 @@ class Placeholders(object):
         return _get_build_os_name()
 
 
+class HookExclusionScope(object):
+    """Exclusion scope for a hook"""
+
+    def __init__(self, scope):
+        """Initialize.
+
+        Args:
+          scope: A list of regular expressions.
+        """
+        self._scope = scope
+
+    def __contains__(self, proj_dir):
+        """Verifies if a project belongs to the exclusion scope.
+
+        Args:
+          proj_dir: The relative path of the project.
+
+        """
+        for exclusion_path in self._scope:
+            if re.match(exclusion_path, proj_dir):
+                return True
+        return False
+
+
 class HookOptions(object):
     """Holder class for hook options."""
 

@@ -100,6 +100,7 @@ class PreUploadConfig(object):
     CUSTOM_HOOKS_SECTION = 'Hook Scripts'
     BUILTIN_HOOKS_SECTION = 'Builtin Hooks'
     BUILTIN_HOOKS_OPTIONS_SECTION = 'Builtin Hooks Options'
+    BUILTIN_HOOKS_IGNORED_SECTION = 'Builtin Hooks Ignored Paths'
     TOOL_PATHS_SECTION = 'Tool Paths'
     OPTIONS_SECTION = 'Options'
 
@@ -155,26 +156,33 @@ class PreUploadConfig(object):
         return shlex.split(self.config.get(self.BUILTIN_HOOKS_OPTIONS_SECTION,
                                            hook, ''))
 
+    def builtin_hook_ignored_paths(self, hook):
+        return self.config.get(
+            self.BUILTIN_HOOKS_IGNORED_SECTION, hook, '').split()
+
     @property
     def tool_paths(self):
         """List of all tool paths."""
         return dict(self.config.items(self.TOOL_PATHS_SECTION, ()))
 
     def callable_hooks(self):
-        """Yield a name and callback for each hook to be executed."""
+        """Yield a name, a callback and a scope for each hook to be executed."""
         for hook in self.custom_hooks:
             options = rh.hooks.HookOptions(hook,
                                            self.custom_hook(hook),
                                            self.tool_paths)
+            scope = rh.hooks.HookExclusionScope([])
             yield (hook, functools.partial(rh.hooks.check_custom,
-                                           options=options))
+                                           options=options), scope)
 
         for hook in self.builtin_hooks:
             options = rh.hooks.HookOptions(hook,
                                            self.builtin_hook_option(hook),
                                            self.tool_paths)
+            scope = rh.hooks.HookExclusionScope(
+                self.builtin_hook_ignored_paths(hook))
             yield (hook, functools.partial(rh.hooks.BUILTIN_HOOKS[hook],
-                                           options=options))
+                                           options=options), scope)
 
     @property
     def ignore_merged_commits(self):
@@ -193,6 +201,7 @@ class PreUploadConfig(object):
             self.CUSTOM_HOOKS_SECTION,
             self.BUILTIN_HOOKS_SECTION,
             self.BUILTIN_HOOKS_OPTIONS_SECTION,
+            self.BUILTIN_HOOKS_IGNORED_SECTION,
             self.TOOL_PATHS_SECTION,
             self.OPTIONS_SECTION,
         ))

@@ -70,6 +70,9 @@ cpplint = true
 [Builtin Hooks Options]
 cpplint = --filter=-x ${PREUPLOAD_FILES}
 
+[Builtin Hooks Ignored Paths]
+cpplint = external/ hardware/(?!google) vendor/
+
 [Tool Paths]
 clang-format = /usr/bin/clang-format
 ```
@@ -226,6 +229,21 @@ See [Placeholders](#Placeholders) for variables you can expand automatically.
 # Pass more filter args to cpplint.
 cpplint = --filter=-x ${PREUPLOAD_FILES}
 ```
+
+## [Builtin Hooks Ignored Paths]
+
+Used to explicitly ignore some paths when processing a hook. With this section,
+it is possible to define a hook that should apply to the majority of projects
+except a few. For instance, a linter can be applied to all projects excepted
+for external/ or vendor/:
+
+```
+[Builtin Hooks Ignored Paths]
+cpplint = external/ vendor/
+```
+
+Paths are space-separated and can rely on regular expressions. Paths are
+evaluated relatively to the root (see `REPO_PATH`).
 
 ## [Tool Paths]
 
