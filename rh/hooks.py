@@ -17,6 +17,8 @@
 
 from __future__ import print_function
 
+import collections
+import fnmatch
 import json
 import os
 import platform
@@ -141,6 +143,33 @@ class Placeholders(object):
         return _get_build_os_name()
 
 
+class HookExclusionScope(object):
+    """Exclusion scope for a hook"""
+
+    def __init__(self, scope):
+        """Initialize.
+
+        Args:
+          scope: A list of shell-style wildcards (fnmatch) or regular
+            expression. Regular expressions must start with the ^ character.
+        """
+        self._scope = scope
+
+    def __contains__(self, proj_dir):
+        """Verifies if a project belongs to the exclusion scope.
+
+        Args:
+          proj_dir: The relative path of the project.
+        """
+        for exclusion_path in self._scope:
+            if (exclusion_path.startswith('^') and
+                    re.match(exclusion_path, proj_dir)):
+                return True
+            if fnmatch.fnmatch(proj_dir, exclusion_path):
+                return True
+        return False
+
+
 class HookOptions(object):
     """Holder class for hook options."""
 
@@ -198,6 +227,8 @@ class HookOptions(object):
         tool_path = os.path.normpath(self._tool_paths[tool_name])
         return self.expand_vars([tool_path])[0]
 
+# A callable hook.
+CallableHook = collections.namedtuple('CallableHook', ('name', 'hook', 'scope'))
 
 def _run(cmd, **kwargs):
     """Helper command for checks that tend to gather output."""

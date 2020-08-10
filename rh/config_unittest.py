@@ -108,6 +108,19 @@ ignore_merged_commits = true
         self.assertRaises(rh.config.ValidationError, rh.config.PreUploadConfig,
                           paths=(self.tempdir,))
 
+    def testInvalidLocalConfig(self):
+        self._write_config("""[Builtin Hooks Exclude Paths]
+cpplint = external/ 'test directory' ^vendor/(?!google/)
+""")
+        self.assertRaises(rh.config.ValidationError, rh.config.PreUploadConfig,
+                          paths=(self.tempdir,))
+
+    def testGlobalExcludeScope(self):
+        self._write_global_config("""[Builtin Hooks Exclude Paths]
+cpplint = external/ 'test directory' ^vendor/(?!google/)
+""")
+        rh.config.PreUploadConfig(paths=(self.tempdir,))
+
     def testInvalidString(self):
         """Catch invalid string quoting."""
         self._write_config("""[Hook Scripts]

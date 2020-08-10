@@ -182,6 +182,24 @@ class PlaceholderTests(unittest.TestCase):
         self.assertEqual(self.replacer.get('BUILD_OS'), m.return_value)
 
 
+class HookExclusionScopeTests(unittest.TestCase):
+    """Verify behavior of HookExclusionScope object."""
+
+    def testContains(self):
+        """Verify the in operator."""
+        scope = rh.hooks.HookExclusionScope([])
+        self.assertNotIn('external/*', scope)
+
+        scope = rh.hooks.HookExclusionScope(['vendor/*', 'external/*'])
+        self.assertIn('external/tools', scope)
+
+        scope = rh.hooks.HookExclusionScope(['^vendor/(?!google)',
+                                             'external/*'])
+        self.assertIn('vendor/', scope)
+        self.assertNotIn('vendor/google/', scope)
+        self.assertIn('vendor/other/', scope)
+
+
 class HookOptionsTests(unittest.TestCase):
     """Verify behavior of HookOptions object."""
 

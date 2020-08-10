@@ -70,6 +70,9 @@ cpplint = true
 [Builtin Hooks Options]
 cpplint = --filter=-x ${PREUPLOAD_FILES}
 
+[Builtin Hooks Exclude Paths]
+cpplint = external/ hardware/(?!google) vendor/
+
 [Tool Paths]
 clang-format = /usr/bin/clang-format
 ```
@@ -226,6 +229,30 @@ See [Placeholders](#Placeholders) for variables you can expand automatically.
 # Pass more filter args to cpplint.
 cpplint = --filter=-x ${PREUPLOAD_FILES}
 ```
+
+## [Builtin Hooks Exclude Paths]
+
+Used to explicitly exclude some project when processing a hook. With this
+section, it is possible to define a hook that should apply to the majority of
+projects except a few. For instance, a linter can be applied to all projects
+except for ones under external/ or vendor/:
+
+```
+[Builtin Hooks Exclude Paths]
+cpplint = external/* vendor/*
+```
+
+An entry must completely match the project's `REPO_PATH`.  The paths can
+use the shell-style wildcards and quotes.  For advanced cases, it is possible to
+use a regular expresion by using the `^` prefix. For instance:
+
+```
+[Builtin Hooks Exclude Paths]
+rustfmt = external/* ^hardware/(!?google)
+```
+
+This section can only be added to the repo project-wide settings
+(GLOBAL-PREUPLOAD.cfg).
 
 ## [Tool Paths]
 
