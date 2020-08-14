@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e2b8f490_ea5fedb4",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 809,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-14T22:10:59Z",
+      "side": 1,
+      "message": "do you need |data_out| ?  you only use it once below, so just inline result.stdout ?",
+      "revId": "9e670ac263db7ea31e085e330dfc3a6ed97c239b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "96ecdf3a_d5022f38",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 811,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-14T22:10:59Z",
+      "side": 1,
+      "message": "the error message should take a form that is easy to copy \u0026 paste.  when it\u0027s embedded in quotes in the middle of a line, that\u0027s very difficult.  put it at the end after a colon like:\n\n msg \u003d \u0027To fix, please run: %s\u0027 ...",
+      "revId": "9e670ac263db7ea31e085e330dfc3a6ed97c239b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2cf62e76_b43c9cad",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 812,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-14T22:10:59Z",
+      "side": 1,
+      "message": "use single quotes everywhere, not double quotes\n\nthat said, never try to do your own command line joining.  it will mishandle quoting.  we have a rh.shell.cmd_to_str which correctly formats an argv, so use it like: rh.shell.cmd_to_str(cmd + [d.file])",
+      "revId": "9e670ac263db7ea31e085e330dfc3a6ed97c239b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}

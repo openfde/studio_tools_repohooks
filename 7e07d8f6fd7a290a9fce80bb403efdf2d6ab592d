@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6e8ab1c1_8d0f26cd",
+        "filename": "rh/hooks_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 728,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-14T22:10:59Z",
+      "side": 0,
+      "message": "why this change ?  seems like you\u0027ve just copied \u0026 pasted _test_file_filter.",
+      "revId": "7e07d8f6fd7a290a9fce80bb403efdf2d6ab592d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
