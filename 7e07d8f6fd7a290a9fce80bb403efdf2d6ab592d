@@ -16,6 +16,24 @@
       "revId": "7e07d8f6fd7a290a9fce80bb403efdf2d6ab592d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5ef1a5f6_f2ec063d",
+        "filename": "rh/hooks_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 728,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2020-08-17T07:53:49Z",
+      "side": 0,
+      "message": "This is based on the test for gofmt. The difference is the last line which makes no assumption on |mock_check|. gofmt, bpfmt and rustfmt are calling |_run| directly (and not |_check_cmd|). In this case, the mock is not populated and the last assertion would fail.\n\nThere is potential for some refactoring here. I\u0027ve kept the comments so it\u0027s obvious which parts should be merged.",
+      "parentUuid": "6e8ab1c1_8d0f26cd",
+      "revId": "7e07d8f6fd7a290a9fce80bb403efdf2d6ab592d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
