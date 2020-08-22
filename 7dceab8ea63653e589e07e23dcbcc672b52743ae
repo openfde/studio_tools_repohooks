@@ -1,0 +1,221 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f62afcab_ed523018",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 233,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-22T08:29:20Z",
+      "side": 1,
+      "message": "nit: how about Ignored-\u003eExclude ?  that seems to align a bit with other tools like cpplint, and the naming you use in the code here already.",
+      "range": {
+        "startLine": 233,
+        "startChar": 18,
+        "endLine": 233,
+        "endChar": 25
+      },
+      "revId": "7dceab8ea63653e589e07e23dcbcc672b52743ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "df5d5355_65c1f900",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 235,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-22T08:29:20Z",
+      "side": 1,
+      "message": "this can be pretty confusing for people.  as named \u0026 written currently, it makes it sound like this setting can be used on a per-project basis to selectively filter out files for consideration by a hook.\n\nfor example, if a user put the code snippet below into their specific project, they might expect cpplint to apply to all paths in that project except for the external/ and vendor/ subdirs.\n\nthat functionality might be generally useful actually, but it hasn\u0027t been implemented here.\n\nat the very least, the documentation has to make its scope clear, and the config files have to reject the section if used in a project PREUPLOAD.cfg.",
+      "revId": "7dceab8ea63653e589e07e23dcbcc672b52743ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a7bb8520_1449a55e",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 237,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-22T08:29:20Z",
+      "side": 1,
+      "message": "\"except\"",
+      "range": {
+        "startLine": 237,
+        "startChar": 68,
+        "endLine": 237,
+        "endChar": 76
+      },
+      "revId": "7dceab8ea63653e589e07e23dcbcc672b52743ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bd717fcd_59301ea4",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 238,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-22T08:29:20Z",
+      "side": 1,
+      "message": "\"for ones under\"",
+      "revId": "7dceab8ea63653e589e07e23dcbcc672b52743ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0e430380_753a9866",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 245,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-22T08:29:20Z",
+      "side": 1,
+      "message": "the split logic needs to be more intelligent than this.  we already make a point of [Builtin Hooks Options] behaving naturally by handling quotes.  this should too.  look at builtin_hook_option in config.py.",
+      "range": {
+        "startLine": 245,
+        "startChar": 0,
+        "endLine": 245,
+        "endChar": 25
+      },
+      "revId": "7dceab8ea63653e589e07e23dcbcc672b52743ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "94b5bb37_b1214195",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 245,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-22T08:29:20Z",
+      "side": 1,
+      "message": "imo regular expressions on paths is unnecessarily complicated, at least by default.  it would be better to support basic FS globs instead via fnmatch.  those are generally easier to understand \u0026 read too.\n\nif you really think regexes should be supported, you can require people use an explicit ^ anchor on each component.  that should be uncommon enough with manifests that anyone wanting a literal leading ^ can escape it.\n\n cpplint \u003d external/* \"a dir with spaces/\" ^foo.*bar/.*",
+      "range": {
+        "startLine": 245,
+        "startChar": 42,
+        "endLine": 245,
+        "endChar": 61
+      },
+      "revId": "7dceab8ea63653e589e07e23dcbcc672b52743ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8302402c_3c80ba22",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 246,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-22T08:29:20Z",
+      "side": 1,
+      "message": "how about:\n\n An entry must completely match the project\u0027s `REPO_PATH`.",
+      "range": {
+        "startLine": 245,
+        "startChar": 63,
+        "endLine": 246,
+        "endChar": 51
+      },
+      "revId": "7dceab8ea63653e589e07e23dcbcc672b52743ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "827d0162_b8487064",
+        "filename": "rh/config.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 169,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-22T08:29:20Z",
+      "side": 1,
+      "message": "yielding/returning two things pushes it, but 3+ is def too many.  at that point, better to switch to returning a namedtuple.\n\nyou could do like:\n\n CallableHook \u003d collections.namedtuple(\u0027CallableHook\u0027, (\u0027name\u0027, \u0027hook\u0027, \u0027scope\u0027))",
+      "revId": "7dceab8ea63653e589e07e23dcbcc672b52743ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a10b65cc_8bfe19ae",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 160,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-22T08:29:20Z",
+      "side": 1,
+      "message": "no trailing blank lines in docstrings",
+      "revId": "7dceab8ea63653e589e07e23dcbcc672b52743ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4722360e_a0d621bc",
+        "filename": "rh/hooks_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 187,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-22T08:29:20Z",
+      "side": 1,
+      "message": "all funcs should have a docstring",
+      "revId": "7dceab8ea63653e589e07e23dcbcc672b52743ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "244305cc_fc1475f4",
+        "filename": "rh/hooks_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 189,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-22T08:29:20Z",
+      "side": 1,
+      "message": "use assertIn and assertNotIn for all these tests",
+      "revId": "7dceab8ea63653e589e07e23dcbcc672b52743ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
