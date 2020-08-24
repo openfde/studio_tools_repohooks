@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "2adc95bc_d28c1ae7",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 233,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2020-08-24T15:04:01Z",
+      "side": 1,
+      "message": "Yes, this is more consistent with the code. Done.\n\nOn your comment below about the confusion with file paths within a project, I could also rename \"Paths\" -\u003e \"Projects\" to be more explicit. Thoughts?",
+      "parentUuid": "f62afcab_ed523018",
+      "range": {
+        "startLine": 233,
+        "startChar": 18,
+        "endLine": 233,
+        "endChar": 25
+      },
+      "revId": "7dceab8ea63653e589e07e23dcbcc672b52743ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "df5d5355_65c1f900",
         "filename": "README.md",
         "patchSetId": 1
@@ -36,6 +60,24 @@
       "writtenOn": "2020-08-22T08:29:20Z",
       "side": 1,
       "message": "this can be pretty confusing for people.  as named \u0026 written currently, it makes it sound like this setting can be used on a per-project basis to selectively filter out files for consideration by a hook.\n\nfor example, if a user put the code snippet below into their specific project, they might expect cpplint to apply to all paths in that project except for the external/ and vendor/ subdirs.\n\nthat functionality might be generally useful actually, but it hasn\u0027t been implemented here.\n\nat the very least, the documentation has to make its scope clear, and the config files have to reject the section if used in a project PREUPLOAD.cfg.",
+      "revId": "7dceab8ea63653e589e07e23dcbcc672b52743ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a9a68a5a_eca04a18",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 235,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2020-08-24T15:04:01Z",
+      "side": 1,
+      "message": "Agreed. I rewrote this section, please have a look. I also added a check for the local config to make sure that section was not defined.",
+      "parentUuid": "df5d5355_65c1f900",
       "revId": "7dceab8ea63653e589e07e23dcbcc672b52743ae",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
@@ -65,6 +107,30 @@
     },
     {
       "key": {
+        "uuid": "90633e7d_35a02004",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 237,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2020-08-24T15:04:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a7bb8520_1449a55e",
+      "range": {
+        "startLine": 237,
+        "startChar": 68,
+        "endLine": 237,
+        "endChar": 76
+      },
+      "revId": "7dceab8ea63653e589e07e23dcbcc672b52743ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "bd717fcd_59301ea4",
         "filename": "README.md",
         "patchSetId": 1
@@ -79,6 +145,24 @@
       "revId": "7dceab8ea63653e589e07e23dcbcc672b52743ae",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0e351a51_4845a89d",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 238,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2020-08-24T15:04:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bd717fcd_59301ea4",
+      "revId": "7dceab8ea63653e589e07e23dcbcc672b52743ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -128,6 +212,54 @@
     },
     {
       "key": {
+        "uuid": "e95ea833_05d250f0",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 245,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2020-08-24T15:04:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0e430380_753a9866",
+      "range": {
+        "startLine": 245,
+        "startChar": 0,
+        "endLine": 245,
+        "endChar": 25
+      },
+      "revId": "7dceab8ea63653e589e07e23dcbcc672b52743ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9926a337_fee1bab0",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 245,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2020-08-24T15:04:01Z",
+      "side": 1,
+      "message": "Agreed. I\u0027ve implemented your suggestion with the regex case.",
+      "parentUuid": "94b5bb37_b1214195",
+      "range": {
+        "startLine": 245,
+        "startChar": 42,
+        "endLine": 245,
+        "endChar": 61
+      },
+      "revId": "7dceab8ea63653e589e07e23dcbcc672b52743ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8302402c_3c80ba22",
         "filename": "README.md",
         "patchSetId": 1
@@ -151,6 +283,30 @@
     },
     {
       "key": {
+        "uuid": "4db7adf9_984982de",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 246,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2020-08-24T15:04:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8302402c_3c80ba22",
+      "range": {
+        "startLine": 245,
+        "startChar": 63,
+        "endLine": 246,
+        "endChar": 51
+      },
+      "revId": "7dceab8ea63653e589e07e23dcbcc672b52743ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "827d0162_b8487064",
         "filename": "rh/config.py",
         "patchSetId": 1
@@ -165,6 +321,24 @@
       "revId": "7dceab8ea63653e589e07e23dcbcc672b52743ae",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "85b0c152_3d7c9518",
+        "filename": "rh/config.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 169,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2020-08-24T15:04:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "827d0162_b8487064",
+      "revId": "7dceab8ea63653e589e07e23dcbcc672b52743ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -185,6 +359,24 @@
     },
     {
       "key": {
+        "uuid": "cba36fc7_c934ccdd",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 160,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2020-08-24T15:04:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a10b65cc_8bfe19ae",
+      "revId": "7dceab8ea63653e589e07e23dcbcc672b52743ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4722360e_a0d621bc",
         "filename": "rh/hooks_unittest.py",
         "patchSetId": 1
@@ -202,6 +394,24 @@
     },
     {
       "key": {
+        "uuid": "71a799a0_92158fc2",
+        "filename": "rh/hooks_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 187,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2020-08-24T15:04:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4722360e_a0d621bc",
+      "revId": "7dceab8ea63653e589e07e23dcbcc672b52743ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "244305cc_fc1475f4",
         "filename": "rh/hooks_unittest.py",
         "patchSetId": 1
@@ -216,6 +426,24 @@
       "revId": "7dceab8ea63653e589e07e23dcbcc672b52743ae",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "05dc7d22_ad4cefa0",
+        "filename": "rh/hooks_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 189,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2020-08-24T15:04:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "244305cc_fc1475f4",
+      "revId": "7dceab8ea63653e589e07e23dcbcc672b52743ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
