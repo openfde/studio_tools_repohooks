@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "bf41cdf5_5a3de5a2",
+        "filename": "rh/config.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 261,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2020-08-25T09:46:09Z",
+      "side": 1,
+      "message": "I don\u0027t think that direct inheritance is the best abstraction. Effectively, this class will have a `self.path` and `self.paths`, with `self.path` always set to None. This creates a bug in the last _validate (line 294) which will report the ValidationError to the None file.\n\nMost of the methods of PreUploadConfig only relies on self.config. I would create 2 classes: PreUploadFile and GlobalPreUploadFile. Each would generate their own PreUploadConfig (and each would implement their own Validate method, which is one of the goal here).",
+      "range": {
+        "startLine": 261,
+        "startChar": 24,
+        "endLine": 261,
+        "endChar": 39
+      },
+      "revId": "fe912afd204e56f99c6bf3b91ec209368da7b79e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
