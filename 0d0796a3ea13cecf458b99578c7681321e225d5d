@@ -1,0 +1,11 @@
+Code-Review+2: Thiébaud Weksteen <tweek@google.com>
+Verified+1: Mike Frysinger <vapier@google.com>
+Open-Source-Licensing+1: Lint 🤖 <android-build-prod-ayeaye@system.gserviceaccount.com>
+Presubmit-Verified-Together+1: Treehugger Robot <treehugger-gerrit@google.com>
+Lint+1: Lint 🤖 <android-build-prod-ayeaye@system.gserviceaccount.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-by: Mike Frysinger <vapier@google.com>
+Submitted-at: Tue, 25 Aug 2020 19:19:59 +0000
+Reviewed-on: https://android-review.googlesource.com/c/platform/tools/repohooks/+/1409410
+Project: platform/tools/repohooks
+Branch: refs/heads/master
