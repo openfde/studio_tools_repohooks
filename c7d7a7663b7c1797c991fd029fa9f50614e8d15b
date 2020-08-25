@@ -22,6 +22,30 @@
       "revId": "c7d7a7663b7c1797c991fd029fa9f50614e8d15b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "af1b48c1_6cbea1fd",
+        "filename": "rh/config.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-25T16:07:33Z",
+      "side": 1,
+      "message": "the configparser.ConfigParser class does not offer any APIs like what are defined below.  you have to manually `has_section` \u0026 `has_option` first.\n\nhttps://docs.python.org/3/library/configparser.html#configparser.ConfigParser.options\n\nif you\u0027re aware of existing APIs that i\u0027m missing, feel free to point them out in the docs.",
+      "parentUuid": "56754cfa_6e6aff52",
+      "range": {
+        "startLine": 48,
+        "startChar": 6,
+        "endLine": 48,
+        "endChar": 21
+      },
+      "revId": "c7d7a7663b7c1797c991fd029fa9f50614e8d15b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
