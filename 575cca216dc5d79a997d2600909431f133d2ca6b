@@ -36,6 +36,24 @@
     },
     {
       "key": {
+        "uuid": "bb528320_ae6203fa",
+        "filename": "README.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2020-08-25T11:41:06Z",
+      "side": 1,
+      "message": "Ack, removed.",
+      "parentUuid": "d2ce0285_2a5cc29c",
+      "revId": "575cca216dc5d79a997d2600909431f133d2ca6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ef37873b_75e94acf",
         "filename": "README.md",
         "patchSetId": 2
@@ -50,6 +68,24 @@
       "revId": "575cca216dc5d79a997d2600909431f133d2ca6b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "91d7325f_1794c2bf",
+        "filename": "README.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 233,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2020-08-25T11:41:06Z",
+      "side": 1,
+      "message": "Agreed. This reads much better, especially the examples documentation. Thanks.",
+      "parentUuid": "ef37873b_75e94acf",
+      "revId": "575cca216dc5d79a997d2600909431f133d2ca6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -76,6 +112,30 @@
     },
     {
       "key": {
+        "uuid": "a30a56fd_bf62901e",
+        "filename": "README.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 235,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2020-08-25T11:41:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9208a81d_79eee79b",
+      "range": {
+        "startLine": 235,
+        "startChar": 27,
+        "endLine": 235,
+        "endChar": 39
+      },
+      "revId": "575cca216dc5d79a997d2600909431f133d2ca6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7d021204_e2baff6f",
         "filename": "README.md",
         "patchSetId": 2
@@ -96,6 +156,30 @@
       "revId": "575cca216dc5d79a997d2600909431f133d2ca6b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9ef16c78_47263c5a",
+        "filename": "README.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 246,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2020-08-25T11:41:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7d021204_e2baff6f",
+      "range": {
+        "startLine": 246,
+        "startChar": 8,
+        "endLine": 246,
+        "endChar": 29
+      },
+      "revId": "575cca216dc5d79a997d2600909431f133d2ca6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -122,6 +206,30 @@
     },
     {
       "key": {
+        "uuid": "b7b3cc22_50d24783",
+        "filename": "README.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 247,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2020-08-25T11:41:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ea0bbc86_2fe48cbb",
+      "range": {
+        "startLine": 247,
+        "startChar": 6,
+        "endLine": 247,
+        "endChar": 23
+      },
+      "revId": "575cca216dc5d79a997d2600909431f133d2ca6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "19d3de6b_054abd88",
         "filename": "README.md",
         "patchSetId": 2
@@ -136,6 +244,24 @@
       "revId": "575cca216dc5d79a997d2600909431f133d2ca6b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b4ab857e_34ecbc7a",
+        "filename": "README.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 254,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2020-08-25T11:41:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "19d3de6b_054abd88",
+      "revId": "575cca216dc5d79a997d2600909431f133d2ca6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -156,6 +282,24 @@
     },
     {
       "key": {
+        "uuid": "38aed3e9_bfd2f214",
+        "filename": "README.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 255,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2020-08-25T11:41:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6ac8da45_b4f93f28",
+      "revId": "575cca216dc5d79a997d2600909431f133d2ca6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4ff12eb2_74a609cb",
         "filename": "rh/config.py",
         "patchSetId": 2
@@ -167,6 +311,24 @@
       "writtenOn": "2020-08-25T05:00:14Z",
       "side": 1,
       "message": "i sent you a bunch of refactor CLs in this module.  with those, i think you can simplify this logic by like passing an is_global setting down and keeping the local-vs-global validation contained in there.",
+      "revId": "575cca216dc5d79a997d2600909431f133d2ca6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e3e9417c_39e5edcb",
+        "filename": "rh/config.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 128,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2020-08-25T11:41:06Z",
+      "side": 1,
+      "message": "Ack, thanks for that. Do you think we could submit it as-is and refactor when the other changes are in?",
+      "parentUuid": "4ff12eb2_74a609cb",
       "revId": "575cca216dc5d79a997d2600909431f133d2ca6b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
@@ -190,6 +352,24 @@
     },
     {
       "key": {
+        "uuid": "f6efeacf_25da1622",
+        "filename": "rh/config.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 188,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2020-08-25T11:41:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "114761ba_7c69b0d2",
+      "revId": "575cca216dc5d79a997d2600909431f133d2ca6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e30ba769_b88e4e8c",
         "filename": "rh/config.py",
         "patchSetId": 2
@@ -204,6 +384,24 @@
       "revId": "575cca216dc5d79a997d2600909431f133d2ca6b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "68c3e0ac_c9cb79ba",
+        "filename": "rh/config.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 197,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2020-08-25T11:41:06Z",
+      "side": 1,
+      "message": "No, the scope here depends on the hook.",
+      "parentUuid": "e30ba769_b88e4e8c",
+      "revId": "575cca216dc5d79a997d2600909431f133d2ca6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -224,6 +422,24 @@
     },
     {
       "key": {
+        "uuid": "7a1f238e_413f4d56",
+        "filename": "rh/config_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2020-08-25T11:41:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a2f38eda_45e23c1e",
+      "revId": "575cca216dc5d79a997d2600909431f133d2ca6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "779a975d_e0241e80",
         "filename": "rh/hooks.py",
         "patchSetId": 2
@@ -238,6 +454,24 @@
       "revId": "575cca216dc5d79a997d2600909431f133d2ca6b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "108f069a_e2a60524",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 146,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2020-08-25T11:41:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "779a975d_e0241e80",
+      "revId": "575cca216dc5d79a997d2600909431f133d2ca6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -258,6 +492,24 @@
     },
     {
       "key": {
+        "uuid": "0eef5acc_a932e3ca",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 147,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2020-08-25T11:41:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b080e910_4f5a58ec",
+      "revId": "575cca216dc5d79a997d2600909431f133d2ca6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "bd4d8edd_58b71c6d",
         "filename": "rh/hooks.py",
         "patchSetId": 2
@@ -272,6 +524,24 @@
       "revId": "575cca216dc5d79a997d2600909431f133d2ca6b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "324fa4f8_6ed8536e",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 154,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2020-08-25T11:41:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bd4d8edd_58b71c6d",
+      "revId": "575cca216dc5d79a997d2600909431f133d2ca6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -292,6 +562,24 @@
     },
     {
       "key": {
+        "uuid": "6c749070_5158c376",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 159,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2020-08-25T11:41:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "be815625_8cfbdeb0",
+      "revId": "575cca216dc5d79a997d2600909431f133d2ca6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "48435d5f_b19c99d9",
         "filename": "rh/hooks.py",
         "patchSetId": 2
@@ -306,6 +594,24 @@
       "revId": "575cca216dc5d79a997d2600909431f133d2ca6b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ba1a0609_dd9a9aaa",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 166,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2020-08-25T11:41:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "48435d5f_b19c99d9",
+      "revId": "575cca216dc5d79a997d2600909431f133d2ca6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -332,6 +638,30 @@
     },
     {
       "key": {
+        "uuid": "2da5a22f_1e4c68cb",
+        "filename": "rh/hooks_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 186,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2020-08-25T11:41:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e24c0340_b2477331",
+      "range": {
+        "startLine": 186,
+        "startChar": 45,
+        "endLine": 186,
+        "endChar": 51
+      },
+      "revId": "575cca216dc5d79a997d2600909431f133d2ca6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "410fb8ad_2be746e8",
         "filename": "rh/hooks_unittest.py",
         "patchSetId": 2
@@ -346,6 +676,24 @@
       "revId": "575cca216dc5d79a997d2600909431f133d2ca6b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "21389f6f_68f67192",
+        "filename": "rh/hooks_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 190,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2020-08-25T11:41:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "410fb8ad_2be746e8",
+      "revId": "575cca216dc5d79a997d2600909431f133d2ca6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }

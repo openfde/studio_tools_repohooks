@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "e8bbbbc0_f62a692f",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 200,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2020-08-25T11:41:06Z",
+      "side": 0,
+      "message": "Done. Is there a way to setup pylint to catch these?",
+      "parentUuid": "d3b0bb44_aac503f6",
+      "revId": "f773756405c17b50e2ab9a5e45a0ced873708947",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5611e1ed_2d15d7ed",
         "filename": "rh/hooks.py",
         "patchSetId": 2
@@ -33,6 +51,24 @@
       "revId": "f773756405c17b50e2ab9a5e45a0ced873708947",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "dfbf4b86_74b83814",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2020-08-25T11:41:06Z",
+      "side": 0,
+      "message": "Done",
+      "parentUuid": "5611e1ed_2d15d7ed",
+      "revId": "f773756405c17b50e2ab9a5e45a0ced873708947",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
