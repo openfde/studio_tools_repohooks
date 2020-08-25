@@ -1,0 +1,48 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000004598544",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1395027?revision\u003d3",
+      "fixSuggestions": [
+        {
+          "fixId": "f1eeb96f_e4bd2321",
+          "description": "Change to \"rh/hooks.py\"",
+          "replacements": [
+            {
+              "path": "rh/hooks.py",
+              "range": {
+                "startLine": 149,
+                "startChar": 7,
+                "endLine": 149,
+                "endChar": 15
+              },
+              "replacement": "exclusion"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "c9cd96e5_fa1524ac",
+        "filename": "rh/hooks.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 149,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-08-25T11:30:48Z",
+      "side": 1,
+      "message": "Common typo found: \"exlusion\" -- should it be \"exclusion\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line or include \u0027NO_TYPO_CHECK\u003d\u003creason\u003e\u0027in the commit message.",
+      "range": {
+        "startLine": 149,
+        "startChar": 7,
+        "endLine": 149,
+        "endChar": 15
+      },
+      "revId": "3fd57524b6816a7edd5b40bc80847cc6639f1917",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
