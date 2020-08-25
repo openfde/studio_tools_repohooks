@@ -16,6 +16,336 @@
       "revId": "575cca216dc5d79a997d2600909431f133d2ca6b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d2ce0285_2a5cc29c",
+        "filename": "README.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-25T05:00:14Z",
+      "side": 1,
+      "message": "example needs updating.  or just omit this section entirely and leave it below.  we can re-add it if/when the section is made available in all files and not just the global one.",
+      "revId": "575cca216dc5d79a997d2600909431f133d2ca6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ef37873b_75e94acf",
+        "filename": "README.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 233,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-25T05:00:14Z",
+      "side": 1,
+      "message": "i think this section would read better if we didn\u0027t interleave high level docs with examples as much.  wdyt of:\n\n ## [Builtin Hooks Exclude Paths]\n\n *** note\n This section can only be added to the repo project-wide settings\n [GLOBAL-PREUPLOAD.cfg].\n ***\n\n Used to explicitly exclude some project when processing a hook. With this\n section, it is possible to define a hook that should apply to the majority of\n projects except a few.\n\n An entry must completely match the project\u0027s `REPO_PATH`.  The paths can\n use the shell-style wildcards and quotes.  For advanced cases, it is possible to\n use a regular expresion by using the `^` prefix.\n\n .```\n [Builtin Hooks Exclude Paths]\n # Run cpplint on all projects except ones under external/ and vendor/.\n # The \"external\" and \"vendor\" projects, if they exist, will still run cpplint.\n cpplint \u003d external/* vendor/*\n\n # Run rustfmt on all projects except ones under external/.  All projects under\n # hardware/ will be excluded except for ones starting with hardware/google (due to\n # the negative regex match).\n rustfmt \u003d external/* ^hardware/(!?google)\n .```",
+      "revId": "575cca216dc5d79a997d2600909431f133d2ca6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9208a81d_79eee79b",
+        "filename": "README.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 235,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-25T05:00:14Z",
+      "side": 1,
+      "message": "\"projects\"",
+      "range": {
+        "startLine": 235,
+        "startChar": 27,
+        "endLine": 235,
+        "endChar": 39
+      },
+      "revId": "575cca216dc5d79a997d2600909431f133d2ca6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7d021204_e2baff6f",
+        "filename": "README.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 246,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-25T05:00:14Z",
+      "side": 1,
+      "message": "link this text to https://docs.python.org/library/fnmatch.html\n\nthat\u0027ll explain * ? [...] syntax",
+      "range": {
+        "startLine": 246,
+        "startChar": 8,
+        "endLine": 246,
+        "endChar": 29
+      },
+      "revId": "575cca216dc5d79a997d2600909431f133d2ca6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ea0bbc86_2fe48cbb",
+        "filename": "README.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 247,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-25T05:00:14Z",
+      "side": 1,
+      "message": "link this text to https://docs.python.org/howto/regex.html",
+      "range": {
+        "startLine": 247,
+        "startChar": 6,
+        "endLine": 247,
+        "endChar": 23
+      },
+      "revId": "575cca216dc5d79a997d2600909431f133d2ca6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "19d3de6b_054abd88",
+        "filename": "README.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 254,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-25T05:00:14Z",
+      "side": 1,
+      "message": "move this to the top of the section and use a *** block to call it out\n\nhttps://gerrit.googlesource.com/gitiles/+/HEAD/Documentation/markdown.md#Notification_aside_promotion-blocks",
+      "revId": "575cca216dc5d79a997d2600909431f133d2ca6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6ac8da45_b4f93f28",
+        "filename": "README.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 255,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-25T05:00:14Z",
+      "side": 1,
+      "message": "assuming you meant to link this, you need [] instead of ()",
+      "revId": "575cca216dc5d79a997d2600909431f133d2ca6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4ff12eb2_74a609cb",
+        "filename": "rh/config.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 128,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-25T05:00:14Z",
+      "side": 1,
+      "message": "i sent you a bunch of refactor CLs in this module.  with those, i think you can simplify this logic by like passing an is_global setting down and keeping the local-vs-global validation contained in there.",
+      "revId": "575cca216dc5d79a997d2600909431f133d2ca6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "114761ba_7c69b0d2",
+        "filename": "rh/config.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 188,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-25T05:00:14Z",
+      "side": 1,
+      "message": "there\u0027s no need to instantiate a new one for every hook.  just do it once and pass the same one down when yielding.",
+      "revId": "575cca216dc5d79a997d2600909431f133d2ca6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e30ba769_b88e4e8c",
+        "filename": "rh/config.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 197,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-25T05:00:14Z",
+      "side": 1,
+      "message": "same here",
+      "revId": "575cca216dc5d79a997d2600909431f133d2ca6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a2f38eda_45e23c1e",
+        "filename": "rh/config_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-25T05:00:14Z",
+      "side": 1,
+      "message": "please add one-line docstrings for funcs",
+      "revId": "575cca216dc5d79a997d2600909431f133d2ca6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "779a975d_e0241e80",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 146,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-25T05:00:14Z",
+      "side": 1,
+      "message": "omit \"Hook\"",
+      "revId": "575cca216dc5d79a997d2600909431f133d2ca6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b080e910_4f5a58ec",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 147,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-25T05:00:14Z",
+      "side": 1,
+      "message": "period at the end\n\nthis could use more detail as it\u0027s a bit vague atm.  in the extended description you can write that it\u0027s used to determine whether a hook is disabled for a specific project.",
+      "revId": "575cca216dc5d79a997d2600909431f133d2ca6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bd4d8edd_58b71c6d",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 154,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-25T05:00:14Z",
+      "side": 1,
+      "message": "4 space hanging indent",
+      "revId": "575cca216dc5d79a997d2600909431f133d2ca6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "be815625_8cfbdeb0",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 159,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-25T05:00:14Z",
+      "side": 1,
+      "message": "\"Verifies\" is a weird word to use here.  how about:\n\n Check if |proj_dir| matches the excluded paths.",
+      "revId": "575cca216dc5d79a997d2600909431f133d2ca6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "48435d5f_b19c99d9",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 166,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-25T05:00:14Z",
+      "side": 1,
+      "message": "should we precompile these in __init__ ?  should be easy to do.",
+      "revId": "575cca216dc5d79a997d2600909431f133d2ca6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e24c0340_b2477331",
+        "filename": "rh/hooks_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 186,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-25T05:00:14Z",
+      "side": 1,
+      "message": "object-\u003eclass",
+      "range": {
+        "startLine": 186,
+        "startChar": 45,
+        "endLine": 186,
+        "endChar": 51
+      },
+      "revId": "575cca216dc5d79a997d2600909431f133d2ca6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "410fb8ad_2be746e8",
+        "filename": "rh/hooks_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 190,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-25T05:00:14Z",
+      "side": 1,
+      "message": "each of these should be a sep test\n\nyou have testEmpty, testGlobs, and testRegex here",
+      "revId": "575cca216dc5d79a997d2600909431f133d2ca6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }

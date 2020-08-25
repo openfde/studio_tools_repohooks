@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d3b0bb44_aac503f6",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 200,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-25T05:00:14Z",
+      "side": 0,
+      "message": "2 blank lines between module level funcs/classes",
+      "revId": "f773756405c17b50e2ab9a5e45a0ced873708947",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5611e1ed_2d15d7ed",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-25T05:00:14Z",
+      "side": 0,
+      "message": "2 blank lines between module level funcs/classes",
+      "revId": "f773756405c17b50e2ab9a5e45a0ced873708947",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
