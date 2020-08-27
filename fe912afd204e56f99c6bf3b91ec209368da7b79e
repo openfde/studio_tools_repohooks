@@ -22,6 +22,30 @@
       "revId": "fe912afd204e56f99c6bf3b91ec209368da7b79e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "71a3ff76_345a8181",
+        "filename": "rh/config.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 261,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-27T07:09:05Z",
+      "side": 1,
+      "message": "you are certainly correct there\u0027s a little bit of confusion/smashing going on here (and the path-vs-paths is somewhat buggy, but somewhat accurate -- validation errors at that point are not due to any particular file, but to the union of them all).  this state is intended to be an intermediate step to keep the CL generally smaller and to setup further work in the future, although i don\u0027t have plans to get to that now -- i just wanted enough to unblock you.\n\nmy longer term plan here is for PreUploadSettings to not be used directly at all.  it would be an encapsulation of all config files, and constructing a merged view would be done on demand.  this would allow for nested PREUPLOAD.cfg files in a single repository which is useful for some of the larger projects which are somewhat like a monorepo.\n\nso we\u0027d instantiate PreUploadSettings with the global/top-level files, then it\u0027d have helpers to search for PREUPLOAD.cfg for all modified files, and build a map of generated configs to those files.  but PreUploadSettings itself would no longer extend the PreUploadConfig class.",
+      "parentUuid": "bf41cdf5_5a3de5a2",
+      "range": {
+        "startLine": 261,
+        "startChar": 24,
+        "endLine": 261,
+        "endChar": 39
+      },
+      "revId": "fe912afd204e56f99c6bf3b91ec209368da7b79e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
