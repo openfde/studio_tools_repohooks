@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1b76b579_f1526dfa",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-27T22:25:04Z",
+      "side": 1,
+      "message": "thanks, i can\u0027t normally find people to review CLs in here, and it helps keep me honest ;)",
+      "revId": "1baec120bf1814fca307928fd6e62982875a3951",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
