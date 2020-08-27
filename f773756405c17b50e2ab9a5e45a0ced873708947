@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "563afba6_bb0f25ac",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 200,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-27T22:26:43Z",
+      "side": 0,
+      "message": "i\u0027ve looked multiple times in the past and haven\u0027t found a way without having to write a custom pylint plugin :(",
+      "parentUuid": "e8bbbbc0_f62a692f",
+      "revId": "f773756405c17b50e2ab9a5e45a0ced873708947",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5611e1ed_2d15d7ed",
         "filename": "rh/hooks.py",
         "patchSetId": 2
