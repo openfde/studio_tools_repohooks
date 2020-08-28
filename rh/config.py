@@ -18,6 +18,7 @@
 from __future__ import print_function
 
 import functools
+import itertools
 import os
 import shlex
 import sys
@@ -270,6 +271,31 @@ class PreUploadFile(PreUploadConfig):
 
         self._validate()
 
+    @classmethod
+    def search(cls, paths):
+        """Search for files within paths that matches the class FILENAME.
+
+        Args:
+            paths: The directories to look for config files.
+
+        Yields:
+            A pair (path, object). For each file found, an instance is created
+            and returned.
+
+        """
+        for path in paths:
+            path = os.path.join(path, cls.FILENAME) # pylint: disable=no-member
+            if os.path.exists(path):
+                yield (path, cls(path))
+
+
+class LocalPreUploadFile(PreUploadFile):
+    FILENAME = 'PREUPLOAD.cfg'
+
+
+class GlobalPreUploadFile(PreUploadFile):
+    FILENAME = 'GLOBAL-PREUPLOAD.cfg'
+
 
 class PreUploadSettings(PreUploadConfig):
     """Settings for `repo upload` hooks.
@@ -277,9 +303,6 @@ class PreUploadSettings(PreUploadConfig):
     This encompasses multiple config files and provides the final (merged)
     settings for a particular project.
     """
-
-    FILENAME = 'PREUPLOAD.cfg'
-    GLOBAL_FILENAME = 'GLOBAL-PREUPLOAD.cfg'
 
     def __init__(self, paths=('',), global_paths=()):
         """Initialize.
@@ -292,16 +315,13 @@ class PreUploadSettings(PreUploadConfig):
         """
         super(PreUploadSettings, self).__init__()
 
-        def _search(paths, filename):
-            for path in paths:
-                path = os.path.join(path, filename)
-                if os.path.exists(path):
-                    self.paths.append(path)
-                    self.update(PreUploadFile(path))
-
         self.paths = []
-        _search(global_paths, self.GLOBAL_FILENAME)
-        _search(paths, self.FILENAME)
+        for path, config in itertools.chain(
+                GlobalPreUploadFile.search(global_paths),
+                LocalPreUploadFile.search(paths)):
+            self.paths.append(path)
+            self.update(config)
+
 
         # We validated configs in isolation, now do one final pass altogether.
         self.source = '{%s}' % '|'.join(self.paths)
