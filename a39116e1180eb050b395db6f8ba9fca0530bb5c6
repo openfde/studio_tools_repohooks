@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "cfa1b7e6_43743a15",
+        "filename": "rh/config_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-29T06:44:53Z",
+      "side": 1,
+      "message": "\"FileTestCase\"\n\nthe \"TestCase\" suffix indicates it\u0027s a base class (i.e. no tests) as it matches \"unittest.TestCase\" convention.  the \"Tests\" suffix indicates it\u0027s a class with actual tests in it.",
+      "range": {
+        "startLine": 47,
+        "startChar": 6,
+        "endLine": 47,
+        "endChar": 19
+      },
+      "revId": "a39116e1180eb050b395db6f8ba9fca0530bb5c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bf964245_2257d4d1",
+        "filename": "rh/config_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 129,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-29T06:44:53Z",
+      "side": 1,
+      "message": "i would move these methods to FileTestsBase",
+      "revId": "a39116e1180eb050b395db6f8ba9fca0530bb5c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
