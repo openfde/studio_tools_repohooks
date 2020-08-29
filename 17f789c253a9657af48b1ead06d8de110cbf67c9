@@ -1,0 +1,72 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "bdb94d42_05a25787",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-29T06:50:06Z",
+      "side": 1,
+      "message": "just nits",
+      "revId": "17f789c253a9657af48b1ead06d8de110cbf67c9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f7c41c85_d03c2737",
+        "filename": "rh/config.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 312,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-29T06:50:06Z",
+      "side": 1,
+      "message": "you want:\n\n \u0027%s: [%s] is not valid in local files\u0027 % (self.path, self.BUILTIN_HOOKS_EXCLUDE_SECTION)",
+      "revId": "17f789c253a9657af48b1ead06d8de110cbf67c9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4b8940ce_ca890ada",
+        "filename": "rh/config_unittest.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 126,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-29T06:50:06Z",
+      "side": 1,
+      "message": "add a docstring",
+      "revId": "17f789c253a9657af48b1ead06d8de110cbf67c9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "16225203_d3e8bc63",
+        "filename": "rh/hooks.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 176,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-29T06:50:06Z",
+      "side": 1,
+      "message": "use isinstance(exclusion_path, re.Pattern) instead",
+      "revId": "17f789c253a9657af48b1ead06d8de110cbf67c9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
