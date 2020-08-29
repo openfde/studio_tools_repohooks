@@ -1,0 +1,146 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d9061113_66fb8730",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-29T06:41:55Z",
+      "side": 1,
+      "message": "i\u0027m planning on changing repohooks to be python3-only on Monday ;)",
+      "revId": "72f25aa4d0ac2e8d25fbdcba0ff37e2d40b30a61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fd519399_96524ec6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-29T06:41:55Z",
+      "side": 1,
+      "message": "mostly nits.  i\u0027m on the fence with \"LocalPreUploadFile\" vs \"PreUploadLocalFile\" and such.",
+      "revId": "72f25aa4d0ac2e8d25fbdcba0ff37e2d40b30a61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d53d2d94_89fe14d9",
+        "filename": "rh/config.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 275,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-29T06:41:55Z",
+      "side": 1,
+      "message": "\"search\" is a confusing name for a factory method.  Python stdlib seems to use the \"from\" prefix for its factory methods, and that\u0027s what i\u0027m loosely used to (not that i write too many factory methods in the first place).\n\nso how about \"from_search\" ?",
+      "revId": "72f25aa4d0ac2e8d25fbdcba0ff37e2d40b30a61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6ec638c8_59bcb682",
+        "filename": "rh/config.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 279,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-29T06:41:55Z",
+      "side": 1,
+      "message": "\"List of directories\"",
+      "range": {
+        "startLine": 279,
+        "startChar": 19,
+        "endLine": 279,
+        "endChar": 34
+      },
+      "revId": "72f25aa4d0ac2e8d25fbdcba0ff37e2d40b30a61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1daeb4d0_267c5a13",
+        "filename": "rh/config.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 284,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-29T06:41:55Z",
+      "side": 1,
+      "message": "trim trailing blank line",
+      "revId": "72f25aa4d0ac2e8d25fbdcba0ff37e2d40b30a61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3b28c3b1_c4016c99",
+        "filename": "rh/config.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 287,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-29T06:41:55Z",
+      "side": 1,
+      "message": "you can add a FILENAME \u003d None and put a comment above it explaining its usage.  then you don\u0027t need the linter, and it makes users of the class more obvious when implementing the interface.",
+      "revId": "72f25aa4d0ac2e8d25fbdcba0ff37e2d40b30a61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "25e9f84f_b94d9a7a",
+        "filename": "rh/config.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 289,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-29T06:41:55Z",
+      "side": 1,
+      "message": "i don\u0027t think you need to yield |path|.  the returned object will have a .path member that you can access instead.",
+      "revId": "72f25aa4d0ac2e8d25fbdcba0ff37e2d40b30a61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "511a7ee8_dd314073",
+        "filename": "rh/config.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 292,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-29T06:41:55Z",
+      "side": 1,
+      "message": "all classes need at least a one-line docstring",
+      "revId": "72f25aa4d0ac2e8d25fbdcba0ff37e2d40b30a61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
