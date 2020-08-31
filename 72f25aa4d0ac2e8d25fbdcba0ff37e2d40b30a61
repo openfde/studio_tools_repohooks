@@ -53,6 +53,24 @@
     },
     {
       "key": {
+        "uuid": "0d3cd4bc_fb95adee",
+        "filename": "rh/config.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 275,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2020-08-31T09:59:49Z",
+      "side": 1,
+      "message": "I went for \"from_paths\" which seems to make a bit more sense. WDYT?",
+      "parentUuid": "d53d2d94_89fe14d9",
+      "revId": "72f25aa4d0ac2e8d25fbdcba0ff37e2d40b30a61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "6ec638c8_59bcb682",
         "filename": "rh/config.py",
         "patchSetId": 1
@@ -76,6 +94,30 @@
     },
     {
       "key": {
+        "uuid": "119c207a_44c84d92",
+        "filename": "rh/config.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 279,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2020-08-31T09:59:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6ec638c8_59bcb682",
+      "range": {
+        "startLine": 279,
+        "startChar": 19,
+        "endLine": 279,
+        "endChar": 34
+      },
+      "revId": "72f25aa4d0ac2e8d25fbdcba0ff37e2d40b30a61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1daeb4d0_267c5a13",
         "filename": "rh/config.py",
         "patchSetId": 1
@@ -90,6 +132,24 @@
       "revId": "72f25aa4d0ac2e8d25fbdcba0ff37e2d40b30a61",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "370916a2_73bb56f4",
+        "filename": "rh/config.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 284,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2020-08-31T09:59:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1daeb4d0_267c5a13",
+      "revId": "72f25aa4d0ac2e8d25fbdcba0ff37e2d40b30a61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -110,6 +170,24 @@
     },
     {
       "key": {
+        "uuid": "270d759b_62462458",
+        "filename": "rh/config.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 287,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2020-08-31T09:59:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3b28c3b1_c4016c99",
+      "revId": "72f25aa4d0ac2e8d25fbdcba0ff37e2d40b30a61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "25e9f84f_b94d9a7a",
         "filename": "rh/config.py",
         "patchSetId": 1
@@ -127,6 +205,24 @@
     },
     {
       "key": {
+        "uuid": "1d35a142_ee04ec39",
+        "filename": "rh/config.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 289,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2020-08-31T09:59:49Z",
+      "side": 1,
+      "message": "Done. I added the `path` attribute to this class specifically. I also reworded the comment on `source` to clarify the difference between them.",
+      "parentUuid": "25e9f84f_b94d9a7a",
+      "revId": "72f25aa4d0ac2e8d25fbdcba0ff37e2d40b30a61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "511a7ee8_dd314073",
         "filename": "rh/config.py",
         "patchSetId": 1
@@ -141,6 +237,24 @@
       "revId": "72f25aa4d0ac2e8d25fbdcba0ff37e2d40b30a61",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c4f54008_59a4315c",
+        "filename": "rh/config.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 292,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2020-08-31T09:59:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "511a7ee8_dd314073",
+      "revId": "72f25aa4d0ac2e8d25fbdcba0ff37e2d40b30a61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
