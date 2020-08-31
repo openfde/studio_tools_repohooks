@@ -36,6 +36,24 @@
     },
     {
       "key": {
+        "uuid": "c227e200_b64c9697",
+        "filename": "rh/config.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 312,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2020-08-31T09:59:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f7c41c85_d03c2737",
+      "revId": "17f789c253a9657af48b1ead06d8de110cbf67c9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4b8940ce_ca890ada",
         "filename": "rh/config_unittest.py",
         "patchSetId": 6
@@ -53,6 +71,24 @@
     },
     {
       "key": {
+        "uuid": "fda5f739_78b28c4e",
+        "filename": "rh/config_unittest.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 126,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2020-08-31T09:59:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4b8940ce_ca890ada",
+      "revId": "17f789c253a9657af48b1ead06d8de110cbf67c9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "16225203_d3e8bc63",
         "filename": "rh/hooks.py",
         "patchSetId": 6
@@ -67,6 +103,24 @@
       "revId": "17f789c253a9657af48b1ead06d8de110cbf67c9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f54a04f9_d8470414",
+        "filename": "rh/hooks.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 176,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2020-08-31T09:59:03Z",
+      "side": 1,
+      "message": "I wish, but Python2 has a different type here:\n\n$ python2 -c \"import re; print(type(re.compile(\u0027\u0027)))\"\n\u003ctype \u0027_sre.SRE_Pattern\u0027\u003e\n$ python3 -c \"import re; print(type(re.compile(\u0027\u0027)))\"\n\u003cclass \u0027re.Pattern\u0027\u003e",
+      "parentUuid": "16225203_d3e8bc63",
+      "revId": "17f789c253a9657af48b1ead06d8de110cbf67c9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
