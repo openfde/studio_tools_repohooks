@@ -121,6 +121,24 @@
       "revId": "17f789c253a9657af48b1ead06d8de110cbf67c9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ec365a4e_15a9b009",
+        "filename": "rh/hooks.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 176,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-31T18:52:23Z",
+      "side": 1,
+      "message": "i just updated repohooks to require Python 3, so you can use re.Pattern now",
+      "parentUuid": "f54a04f9_d8470414",
+      "revId": "17f789c253a9657af48b1ead06d8de110cbf67c9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
