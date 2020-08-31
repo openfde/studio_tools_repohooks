@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "bfddee1b_b7ef8a1f",
+        "filename": "rh/config.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 264,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-31T16:38:20Z",
+      "side": 1,
+      "message": "2 space indent",
+      "revId": "30fa66f9fda09c5e575e36ef8667700575e9f665",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b1a4ee13_b8a04282",
+        "filename": "rh/config.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 289,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-31T16:38:20Z",
+      "side": 1,
+      "message": "2 space indent",
+      "revId": "30fa66f9fda09c5e575e36ef8667700575e9f665",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fdb431a2_e39dfa76",
+        "filename": "rh/config.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 292,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-08-31T16:38:20Z",
+      "side": 1,
+      "message": "2 space indent",
+      "revId": "30fa66f9fda09c5e575e36ef8667700575e9f665",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
