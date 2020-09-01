@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "86cdf343_d3cd4339",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-09-01T20:47:40Z",
+      "side": 1,
+      "message": "i have a CL that does this (and more), but i\u0027m holding off on landing any of them until next week.  i want to give Android devs time to make sure it doesn\u0027t break anything important.",
+      "revId": "54f60b7e54343b1a70a5f29ad30565f9c8b8f55e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
