@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "25a4a7c4_5ac697aa",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-09-02T08:38:05Z",
+      "side": 1,
+      "message": "i realized we can land this now even if we restore Python 2 support (temporarily).  we can just let it slowly rot to get people off of it :).",
+      "revId": "ec4cdcbeeef38a2da66e60ad5eb50af95366c425",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
