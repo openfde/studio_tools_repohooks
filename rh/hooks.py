@@ -171,11 +171,14 @@ class ExclusionScope(object):
           proj_dir: The relative path of the project.
         """
         for exclusion_path in self._scope:
-            if isinstance(exclusion_path, re.Pattern):
-                if exclusion_path.match(proj_dir):
+            try:
+                match = exclusion_path.match
+            except AttributeError:
+                if fnmatch.fnmatch(proj_dir, exclusion_path):
                     return True
-            elif fnmatch.fnmatch(proj_dir, exclusion_path):
-                return True
+            else:
+                if match(proj_dir):
+                    return True
         return False
 
 
