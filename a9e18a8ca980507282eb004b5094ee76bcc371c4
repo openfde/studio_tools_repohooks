@@ -16,6 +16,24 @@
       "revId": "a9e18a8ca980507282eb004b5094ee76bcc371c4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a4871e1d_2c9f5872",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 175,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2020-09-16T13:56:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7f486562_a1b4ec43",
+      "revId": "a9e18a8ca980507282eb004b5094ee76bcc371c4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
