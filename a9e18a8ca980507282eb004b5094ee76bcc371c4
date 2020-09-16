@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7f486562_a1b4ec43",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 175,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2020-09-16T13:43:14Z",
+      "side": 1,
+      "message": "simply by doing the match call directly. i wouldn\u0027t about this error coming up otherwise.\n\nalternatively, use hasattr and avoid the try/except block entirely",
+      "revId": "a9e18a8ca980507282eb004b5094ee76bcc371c4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
