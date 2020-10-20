@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dbc8466d_3f69c277",
+        "filename": "rh/hooks.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 773,
+      "author": {
+        "id": 1099348
+      },
+      "writtenOn": "2020-10-20T16:42:35Z",
+      "side": 1,
+      "message": "should we log something to tell users that we are auto-fixing the files? \n\nAdditionally do we need to handle the case where some files can be automatically fixed and some can not?",
+      "range": {
+        "startLine": 773,
+        "startChar": 0,
+        "endLine": 773,
+        "endChar": 25
+      },
+      "revId": "239625cee5e913e15ea070862a7921759d27dca6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
