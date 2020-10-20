@@ -22,6 +22,30 @@
       },
       "revId": "239625cee5e913e15ea070862a7921759d27dca6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d0f3df46_0cf4b320",
+        "filename": "rh/hooks.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 773,
+      "author": {
+        "id": 1687194
+      },
+      "writtenOn": "2020-10-20T16:48:46Z",
+      "side": 1,
+      "message": "In https://cs.android.com/android/platform/superproject/+/master:tools/repohooks/pre-upload.py;l\u003d209-237, use of an automatic-fix is prompted to the user and only supported if a single file needs to be fixed.",
+      "parentUuid": "dbc8466d_3f69c277",
+      "range": {
+        "startLine": 773,
+        "startChar": 0,
+        "endLine": 773,
+        "endChar": 25
+      },
+      "revId": "239625cee5e913e15ea070862a7921759d27dca6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
