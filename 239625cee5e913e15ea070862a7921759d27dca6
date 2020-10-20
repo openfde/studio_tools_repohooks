@@ -1,0 +1,14 @@
+Autosubmit+1: Liz Kammer <eakammer@google.com>
+Code-Review+2: Sam Saccone <samccone@google.com>
+Build-Cop-Override+1: Sam Saccone <samccone@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Lint+1: Lint 🤖 <ayeaye-gerrit@google.com>
+Lint+1: Lint 🤖 <android-build-prod-ayeaye@system.gserviceaccount.com>
+Open-Source-Licensing+1: Lint 🤖 <ayeaye-gerrit@google.com>
+Open-Source-Licensing+1: Lint 🤖 <android-build-prod-ayeaye@system.gserviceaccount.com>
+Verified+1: Liz Kammer <eakammer@google.com>
+Submitted-by: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-at: Tue, 20 Oct 2020 16:56:11 +0000
+Reviewed-on: https://android-review.googlesource.com/c/platform/tools/repohooks/+/1408931
+Project: platform/tools/repohooks
+Branch: refs/heads/master
