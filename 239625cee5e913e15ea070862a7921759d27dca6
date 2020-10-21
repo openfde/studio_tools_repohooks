@@ -63,6 +63,29 @@
       },
       "revId": "239625cee5e913e15ea070862a7921759d27dca6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "eed8a174_a6407047",
+        "filename": "rh/hooks.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 774,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2020-10-21T00:04:23Z",
+      "side": 1,
+      "message": "should this add arguments as well, like L768? I don\u0027t think anyone in-tree is setting them currently, but maybe we still should.",
+      "range": {
+        "startLine": 774,
+        "startChar": 25,
+        "endLine": 774,
+        "endChar": 43
+      },
+      "revId": "239625cee5e913e15ea070862a7921759d27dca6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
