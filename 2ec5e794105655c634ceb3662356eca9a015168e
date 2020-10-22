@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b012d0a1_25b7b420",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2020-10-22T20:22:37Z",
+      "side": 1,
+      "message": "Thanks for writing this CL, but we\u0027re now managing this in a more centralized location in go/ayeaye, where we get the attention of both the author *and* any reviewers of the CL in Gerrit UI.\n\nHere\u0027s an example of this more-robust alternative approach: go/aosp-first-example",
+      "revId": "2ec5e794105655c634ceb3662356eca9a015168e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
