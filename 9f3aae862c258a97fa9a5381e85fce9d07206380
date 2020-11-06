@@ -1,0 +1,90 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000005987784",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1490697?revision\u003d1",
+      "fixSuggestions": [
+        {
+          "fixId": "5f2c1ebf_ed1716e0",
+          "description": "Change to \"rh/hooks.py\"",
+          "replacements": [
+            {
+              "path": "rh/hooks.py",
+              "range": {
+                "startLine": 719,
+                "startChar": 45,
+                "endLine": 719,
+                "endChar": 53
+              },
+              "replacement": "beginning"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "3051c38b_ec101135",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 719,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2020-11-06T18:21:26Z",
+      "side": 1,
+      "message": "Common typo found: \"begining\" -- should it be \"beginning\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line or include \u0027NO_TYPO_CHECK\u003d\u003creason\u003e\u0027in the commit message.",
+      "range": {
+        "startLine": 719,
+        "startChar": 45,
+        "endLine": 719,
+        "endChar": 53
+      },
+      "revId": "9f3aae862c258a97fa9a5381e85fce9d07206380",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000005987784",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1490697?revision\u003d1",
+      "fixSuggestions": [
+        {
+          "fixId": "f96aefac_f47c1748",
+          "description": "Change to \"rh/hooks.py\"",
+          "replacements": [
+            {
+              "path": "rh/hooks.py",
+              "range": {
+                "startLine": 723,
+                "startChar": 47,
+                "endLine": 723,
+                "endChar": 55
+              },
+              "replacement": "beginning"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "537d98c0_97a52a5b",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 723,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2020-11-06T18:21:26Z",
+      "side": 1,
+      "message": "Common typo found: \"begining\" -- should it be \"beginning\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line or include \u0027NO_TYPO_CHECK\u003d\u003creason\u003e\u0027in the commit message.",
+      "range": {
+        "startLine": 723,
+        "startChar": 47,
+        "endLine": 723,
+        "endChar": 55
+      },
+      "revId": "9f3aae862c258a97fa9a5381e85fce9d07206380",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
