@@ -48,6 +48,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5d824664_de80a31f",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 730,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2020-11-19T19:37:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "62d03bfb_1bc2fb9d",
+      "range": {
+        "startLine": 729,
+        "startChar": 0,
+        "endLine": 730,
+        "endChar": 47
+      },
+      "revId": "ed4cf6188691e5384647f3178e8108eae6c8cd26",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "78d734eb_1f5446e3",
@@ -132,6 +156,30 @@
       "side": 1,
       "message": "The following are valid cases, albeit, the logic here gets super tricky to enforce:\n\nRelnote: \"\"\"This is a \"valid\" use of quotes\"\"\"\nRelnote: \"This is an \"invalid\" use of quotes\"\n\nI\u0027ll try to provide some clarity by refactoring this flow.",
       "parentUuid": "e20f50af_8ce64d05",
+      "range": {
+        "startLine": 735,
+        "startChar": 0,
+        "endLine": 736,
+        "endChar": 25
+      },
+      "revId": "ed4cf6188691e5384647f3178e8108eae6c8cd26",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0c689ca0_074d22fd",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 736,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2020-11-19T19:37:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cf1ba98e_7f33db61",
       "range": {
         "startLine": 735,
         "startChar": 0,
