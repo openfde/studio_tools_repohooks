@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "50d7a84e_7485a34e",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 718,
+      "author": {
+        "id": 1137668
+      },
+      "writtenOn": "2020-11-19T17:57:25Z",
+      "side": 1,
+      "message": "triple",
+      "range": {
+        "startLine": 718,
+        "startChar": 33,
+        "endLine": 718,
+        "endChar": 38
+      },
+      "revId": "eaa1b86bff0794b9ff2617f3df5fe9a63346bf63",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0a3f17a9_30e3ebc0",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 719,
+      "author": {
+        "id": 1137668
+      },
+      "writtenOn": "2020-11-19T17:57:25Z",
+      "side": 1,
+      "message": "The reason we don\u0027t do additional checking for release notes starting with \u0027\"\"\"\u0027 is because we think it\u0027s unlikely that a user will accidentally try to put \u0027\"\"\"\u0027 in the middle of their release note, right?\n\nThat is, we think it\u0027s unlikely for someone to write this:\n\n  \"\"\"Some sample text\n  which contains these extra quotes \"\"\" and is not really valid but that\u0027s ok\"\"\"\n\nso we don\u0027t check for it,\nbut plausible for them to write this:\n\n  \"More sample text\n  which contains an extra quote \" that we want to disallow\"\n\nso we do check for that?\n\nIt seems to me that it would be clearer and slightly more consistent to identify what the delimiter is (\u0027\"\u0027 or \u0027\"\"\"\u0027) and then scan until we find a delimiter, and if we find a number of delimiters not equal to 0 or 2 then we consider that an error.\n\nAlternatively maybe we could update the comment to something like \"We don\u0027t think anyone will type \u0027\"\"\"\u0027 and then forget to escape it, so we\u0027re not checking for this",
+      "revId": "eaa1b86bff0794b9ff2617f3df5fe9a63346bf63",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
