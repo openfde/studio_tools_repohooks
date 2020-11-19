@@ -81,6 +81,24 @@
       "parentUuid": "0a3f17a9_30e3ebc0",
       "revId": "eaa1b86bff0794b9ff2617f3df5fe9a63346bf63",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8c8cda2f_93f19c91",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 719,
+      "author": {
+        "id": 1137668
+      },
+      "writtenOn": "2020-11-19T18:39:33Z",
+      "side": 1,
+      "message": "with the updated comment in patchset #3 that sounds reasonable to me",
+      "parentUuid": "4c96d451_b1e45ec8",
+      "revId": "eaa1b86bff0794b9ff2617f3df5fe9a63346bf63",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
