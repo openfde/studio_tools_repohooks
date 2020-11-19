@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "62d03bfb_1bc2fb9d",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 730,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2020-11-19T16:59:34Z",
+      "side": 1,
+      "message": "It handles the case of:\n\nRelnote: \"This kind of relnote is something we want to\n\"catch\" because it will be shortened unexpectedly.\"\n\nBut yes you are right.  Let me refactor these flows",
+      "parentUuid": "b3a528f9_92cac0d5",
+      "range": {
+        "startLine": 729,
+        "startChar": 0,
+        "endLine": 730,
+        "endChar": 47
+      },
+      "revId": "ed4cf6188691e5384647f3178e8108eae6c8cd26",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "78d734eb_1f5446e3",
         "filename": "rh/hooks.py",
         "patchSetId": 1
@@ -37,6 +61,30 @@
       "writtenOn": "2020-11-19T16:25:20Z",
       "side": 1,
       "message": "\"searching\"",
+      "range": {
+        "startLine": 733,
+        "startChar": 47,
+        "endLine": 733,
+        "endChar": 49
+      },
+      "revId": "ed4cf6188691e5384647f3178e8108eae6c8cd26",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9e20f8fd_1e4bc615",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 733,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2020-11-19T16:59:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "78d734eb_1f5446e3",
       "range": {
         "startLine": 733,
         "startChar": 47,
@@ -60,6 +108,30 @@
       "writtenOn": "2020-11-19T16:25:20Z",
       "side": 1,
       "message": "I think that this means that it\u0027s valid to have a release note bounded by \u0027\"\"\"\u0027 and to later have another line containing \u0027\"\u0027 in it, whereas line 743 is saying that it\u0027s not valid to have a release note bounded by \u0027\"\u0027 that is followed by a line containing \u0027\"\u0027.\n\nIs this intentional?",
+      "range": {
+        "startLine": 735,
+        "startChar": 0,
+        "endLine": 736,
+        "endChar": 25
+      },
+      "revId": "ed4cf6188691e5384647f3178e8108eae6c8cd26",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cf1ba98e_7f33db61",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 736,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2020-11-19T16:59:34Z",
+      "side": 1,
+      "message": "The following are valid cases, albeit, the logic here gets super tricky to enforce:\n\nRelnote: \"\"\"This is a \"valid\" use of quotes\"\"\"\nRelnote: \"This is an \"invalid\" use of quotes\"\n\nI\u0027ll try to provide some clarity by refactoring this flow.",
+      "parentUuid": "e20f50af_8ce64d05",
       "range": {
         "startLine": 735,
         "startChar": 0,
