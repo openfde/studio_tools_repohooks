@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b3a528f9_92cac0d5",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 730,
+      "author": {
+        "id": 1137668
+      },
+      "writtenOn": "2020-11-19T16:25:20Z",
+      "side": 1,
+      "message": "What\u0027s invalid about a quote at the beginning of a later line?\n\nif stripped_line \u003d\u003d \u0027\"\"\"\u0027, I think this would throw an error?",
+      "range": {
+        "startLine": 729,
+        "startChar": 0,
+        "endLine": 730,
+        "endChar": 47
+      },
+      "revId": "ed4cf6188691e5384647f3178e8108eae6c8cd26",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "78d734eb_1f5446e3",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 733,
+      "author": {
+        "id": 1137668
+      },
+      "writtenOn": "2020-11-19T16:25:20Z",
+      "side": 1,
+      "message": "\"searching\"",
+      "range": {
+        "startLine": 733,
+        "startChar": 47,
+        "endLine": 733,
+        "endChar": 49
+      },
+      "revId": "ed4cf6188691e5384647f3178e8108eae6c8cd26",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e20f50af_8ce64d05",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 736,
+      "author": {
+        "id": 1137668
+      },
+      "writtenOn": "2020-11-19T16:25:20Z",
+      "side": 1,
+      "message": "I think that this means that it\u0027s valid to have a release note bounded by \u0027\"\"\"\u0027 and to later have another line containing \u0027\"\u0027 in it, whereas line 743 is saying that it\u0027s not valid to have a release note bounded by \u0027\"\u0027 that is followed by a line containing \u0027\"\u0027.\n\nIs this intentional?",
+      "range": {
+        "startLine": 735,
+        "startChar": 0,
+        "endLine": 736,
+        "endChar": 25
+      },
+      "revId": "ed4cf6188691e5384647f3178e8108eae6c8cd26",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
