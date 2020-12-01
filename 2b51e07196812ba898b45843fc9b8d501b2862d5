@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "454567fc_dbfaf067",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1099348
+      },
+      "writtenOn": "2020-12-01T18:02:56Z",
+      "side": 1,
+      "message": "since this const is only used internally can you prefix it with _ to indicate that it is not part of the format Output interface",
+      "range": {
+        "startLine": 66,
+        "startChar": 4,
+        "endLine": 66,
+        "endChar": 22
+      },
+      "revId": "2b51e07196812ba898b45843fc9b8d501b2862d5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "86c44f8e_41305bd5",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 122,
+      "author": {
+        "id": 1099348
+      },
+      "writtenOn": "2020-12-01T18:02:56Z",
+      "side": 1,
+      "message": "is it internal that you made this into a list? \n\nI wonder if adding in None would make this more explicit if this needs to be a tuple",
+      "range": {
+        "startLine": 122,
+        "startChar": 48,
+        "endLine": 122,
+        "endChar": 50
+      },
+      "revId": "2b51e07196812ba898b45843fc9b8d501b2862d5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
