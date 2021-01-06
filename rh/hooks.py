@@ -907,8 +907,11 @@ def check_rustfmt(project, commit, _desc, diff, options=None):
         # TODO(b/164111102): rustfmt stable does not support --check on stdin.
         # If no error is reported, compare stdin with stdout.
         if data != result.stdout:
-            msg = ('To fix, please run: %s' %
-                   rh.shell.cmd_to_str(cmd + [d.file]))
+            msg = ('To fix, please run: (%s && %s)' % (
+                     'cd %s' % project.dir,
+                     rh.shell.cmd_to_str(cmd + [d.file])
+                  )
+            )
             ret.append(rh.results.HookResult(
                 'rustfmt', project, commit, error=msg,
                 files=(d.file,)))
