@@ -197,6 +197,7 @@ canned hooks already included geared towards AOSP style guidelines.
 * `xmllint`: Run XML code through `xmllint`.
 * `android_test_mapping_format`: Validate TEST_MAPPING files in Android source
   code. Refer to go/test-mapping for more details.
+* `aidl_format`: Run AIDL files (.aidl) through `aidl-format.sh`.
 
 Note: Builtin hooks tend to match specific filenames (e.g. `.json`).  If no
 files match in a specific commit, then the hook will be skipped for that commit.
@@ -274,6 +275,7 @@ distros/versions.  The following tools are recognized:
 * `rustfmt`: used for the `rustfmt` builtin hook.
 * `android-test-mapping-format`: used for the `android_test_mapping_format`
   builtin hook.
+* `aidl-format`: used for the `aidl_format` builtin hook.
 
 See [Placeholders](#Placeholders) for variables you can expand automatically.
 
