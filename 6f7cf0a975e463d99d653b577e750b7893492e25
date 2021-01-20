@@ -1,0 +1,146 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4b02d41f_88e79cd7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2021-01-20T16:21:26Z",
+      "side": 1,
+      "message": "just nits",
+      "revId": "6f7cf0a975e463d99d653b577e750b7893492e25",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a9d07c6d_38761ceb",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 200,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2021-01-20T16:21:26Z",
+      "side": 1,
+      "message": "drop the .sh here",
+      "range": {
+        "startLine": 200,
+        "startChar": 61,
+        "endLine": 200,
+        "endChar": 63
+      },
+      "revId": "6f7cf0a975e463d99d653b577e750b7893492e25",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0c55f347_e561c600",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 200,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2021-01-20T16:21:26Z",
+      "side": 1,
+      "message": "i realize that android_test_mapping_format broke the convention, but lets keep this list sorted",
+      "revId": "6f7cf0a975e463d99d653b577e750b7893492e25",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c4282b4a_63697fe7",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 278,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2021-01-20T16:21:26Z",
+      "side": 1,
+      "message": "same here -- sort it",
+      "revId": "6f7cf0a975e463d99d653b577e750b7893492e25",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4b05723b_158fb2cb",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 979,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2021-01-20T16:21:26Z",
+      "side": 1,
+      "message": "period at the end",
+      "revId": "6f7cf0a975e463d99d653b577e750b7893492e25",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0b72cd52_7b0c6d0b",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 980,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2021-01-20T16:21:26Z",
+      "side": 1,
+      "message": "do the / need to be escaped ?",
+      "revId": "6f7cf0a975e463d99d653b577e750b7893492e25",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4335d7d3_a7172624",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1020,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2021-01-20T16:21:26Z",
+      "side": 1,
+      "message": "sort it",
+      "revId": "6f7cf0a975e463d99d653b577e750b7893492e25",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3b5f3cf0_33f392e4",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1037,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2021-01-20T16:21:26Z",
+      "side": 1,
+      "message": "sort it",
+      "revId": "6f7cf0a975e463d99d653b577e750b7893492e25",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
