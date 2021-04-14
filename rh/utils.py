@@ -129,9 +129,9 @@ class CalledProcessError(subprocess.CalledProcessError):
             'return code: %s; command: %s' % (self.returncode, self.cmdstr),
         ]
         if stderr and self.stderr:
-            items.append(self.stderr)
+            items.append(self.stderr.decode())
         if stdout and self.stdout:
-            items.append(self.stdout)
+            items.append(self.stdout.decode())
         if self.msg:
             items.append(self.msg)
         return '\n'.join(items)
