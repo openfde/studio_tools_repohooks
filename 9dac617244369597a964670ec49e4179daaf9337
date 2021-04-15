@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "97f1d134_2d75f25e",
+        "filename": "rh/utils.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2021-04-15T00:24:01Z",
+      "side": 1,
+      "message": "Note: this (and stdout) is:\n\n\u003e A bytes sequence, or a string if run() was called with an encoding, errors, or text\u003dTrue.\n\naccording to https://docs.python.org/3/library/subprocess.html#subprocess.CompletedProcess.stdout. But I checked below and I don\u0027t see such arguments set. So I assume this is okay?",
+      "range": {
+        "startLine": 132,
+        "startChar": 25,
+        "endLine": 132,
+        "endChar": 45
+      },
+      "revId": "9dac617244369597a964670ec49e4179daaf9337",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
