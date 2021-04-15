@@ -56,6 +56,47 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "5407ce5e_3b431c62",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2021-04-15T01:15:01Z",
+      "side": 1,
+      "message": "According to L102, stdout / stderr will never be a string. See my other comment.",
+      "parentUuid": "fb2cd1ed_ba126e1d",
+      "revId": "9dac617244369597a964670ec49e4179daaf9337",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4304413d_ce38c925",
+        "filename": "rh/utils.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 102,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2021-04-15T01:15:01Z",
+      "side": 1,
+      "message": "this line",
+      "range": {
+        "startLine": 102,
+        "startChar": 0,
+        "endLine": 102,
+        "endChar": 73
+      },
+      "revId": "9dac617244369597a964670ec49e4179daaf9337",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "97f1d134_2d75f25e",
         "filename": "rh/utils.py",
         "patchSetId": 1
@@ -91,6 +132,30 @@
       "side": 1,
       "message": "Mike, any suggestions?",
       "parentUuid": "97f1d134_2d75f25e",
+      "range": {
+        "startLine": 132,
+        "startChar": 25,
+        "endLine": 132,
+        "endChar": 45
+      },
+      "revId": "9dac617244369597a964670ec49e4179daaf9337",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d177d97d_7d6585b8",
+        "filename": "rh/utils.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2021-04-15T01:15:01Z",
+      "side": 1,
+      "message": "this comment.\n\nYou call super __init__ without any of the arguments above, so it should always be a byte sequence. Is that correct?",
+      "parentUuid": "ac012d13_bf5d421e",
       "range": {
         "startLine": 132,
         "startChar": 25,
