@@ -90,6 +90,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "799f4ed5_2326b5c9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2021-04-15T01:27:37Z",
+      "side": 1,
+      "message": "I think I know what\u0027s going on.\n\nb/181138249 causes /usr/bin/python to be removed on Googler\u0027s machines, causing git-clang-format to break. As discussed in CL:1676785, it should be fixed by `sudo apt-get install python-is-python3`.\n\nHowever, without the fix, git-clang-format will emit some errors that also breaks this script.\n\nI\u0027ve uploaded a demo change to repro the error. With CL:1676056, upload any change with C++ changes, then you should see it.",
+      "parentUuid": "d165ac03_359312aa",
+      "revId": "9dac617244369597a964670ec49e4179daaf9337",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "4304413d_ce38c925",
