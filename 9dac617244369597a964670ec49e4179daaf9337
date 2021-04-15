@@ -20,6 +20,24 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "fb2cd1ed_ba126e1d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2021-04-15T01:09:32Z",
+      "side": 1,
+      "message": "Any change would do, e.g.\n\nhttps://android-review.googlesource.com/c/platform/frameworks/native/+/1676188\n\nI can check isinstance(str) here. Would that work?",
+      "parentUuid": "32e121ca_fd31f5a8",
+      "revId": "9dac617244369597a964670ec49e4179daaf9337",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "97f1d134_2d75f25e",
         "filename": "rh/utils.py",
         "patchSetId": 1
