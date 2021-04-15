@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "db8c7adf_029da590",
+        "filename": "rh/utils.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 377,
+      "author": {
+        "id": 1099348
+      },
+      "writtenOn": "2021-04-15T15:03:01Z",
+      "side": 1,
+      "message": "nit: typically I recommend using popen via a context manager using `with`\n\nhttps://docs.python.org/3/library/subprocess.html since it removed the burden of calling close.\n\nI agree this change is an improvement so I do not want to force a larger refactor in this case.",
+      "range": {
+        "startLine": 374,
+        "startChar": 6,
+        "endLine": 377,
+        "endChar": 0
+      },
+      "revId": "bfa656d5880fc887fd5eba0d2fbabb1bd8faceb8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
