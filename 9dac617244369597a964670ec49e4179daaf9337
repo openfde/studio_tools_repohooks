@@ -3,6 +3,23 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "32e121ca_fd31f5a8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2021-04-15T01:06:48Z",
+      "side": 1,
+      "message": "if self.stdout is a string (which is normal), this will break\n\ni asked the original reporter to link to a failing CL, but they still haven\u0027t.  so i don\u0027t have a way to reproduce to investigate further.",
+      "revId": "9dac617244369597a964670ec49e4179daaf9337",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "97f1d134_2d75f25e",
         "filename": "rh/utils.py",
         "patchSetId": 1
