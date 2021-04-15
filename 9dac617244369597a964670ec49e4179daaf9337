@@ -38,6 +38,24 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "5a6cad23_fed3bf52",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2021-04-15T01:13:08Z",
+      "side": 1,
+      "message": "sorry, but i strongly doubt that any change could do it.  if that were true, then a hell of a lot more people would have been reporting this.  repo has been using python3 for like 2 years now, and repohooks itself has been forcing it since Jul 2020.  instead, we have like 2 or 3 reports which is \u003c1 per quarter.\n\ni\u0027ll take a look at the reference CL, thanks.",
+      "parentUuid": "fb2cd1ed_ba126e1d",
+      "revId": "9dac617244369597a964670ec49e4179daaf9337",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "97f1d134_2d75f25e",
         "filename": "rh/utils.py",
         "patchSetId": 1
