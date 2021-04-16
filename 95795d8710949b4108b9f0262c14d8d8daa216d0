@@ -22,6 +22,30 @@
       },
       "revId": "95795d8710949b4108b9f0262c14d8d8daa216d0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "249e4361_22f9debf",
+        "filename": "rh/utils.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 434,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2021-04-16T00:53:29Z",
+      "side": 1,
+      "message": "linters aren\u0027t all bad ;)",
+      "parentUuid": "f9864a68_836395b2",
+      "range": {
+        "startLine": 434,
+        "startChar": 51,
+        "endLine": 434,
+        "endChar": 55
+      },
+      "revId": "95795d8710949b4108b9f0262c14d8d8daa216d0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
