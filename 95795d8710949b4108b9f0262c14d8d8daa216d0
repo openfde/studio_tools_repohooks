@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f9864a68_836395b2",
+        "filename": "rh/utils.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 434,
+      "author": {
+        "id": 1099348
+      },
+      "writtenOn": "2021-04-16T00:26:31Z",
+      "side": 1,
+      "message": "wow TIL https://legacy.python.org/dev/peps/pep-3134/",
+      "range": {
+        "startLine": 434,
+        "startChar": 51,
+        "endLine": 434,
+        "endChar": 55
+      },
+      "revId": "95795d8710949b4108b9f0262c14d8d8daa216d0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
