@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3b29c782_56b0c34e",
+        "filename": "rh/utils.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 420,
+      "author": {
+        "id": 1099348
+      },
+      "writtenOn": "2021-04-22T14:41:50Z",
+      "side": 1,
+      "message": "i might be missing something in reading this, but how is open_stdout | stderr getting set to an int?\n\nreading the docs I am not seeing this behavior spelled out \nhttps://docs.python.org/3/library/subprocess.html#subprocess.CompletedProcess.stderr",
+      "range": {
+        "startLine": 420,
+        "startChar": 55,
+        "endLine": 420,
+        "endChar": 73
+      },
+      "revId": "216334058f60313bb4603e54d9dfad688aad74e6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
