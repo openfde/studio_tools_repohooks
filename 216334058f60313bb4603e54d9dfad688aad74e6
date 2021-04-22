@@ -46,6 +46,30 @@
       },
       "revId": "216334058f60313bb4603e54d9dfad688aad74e6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "37164044_9f2cdc40",
+        "filename": "rh/utils.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 420,
+      "author": {
+        "id": 1099348
+      },
+      "writtenOn": "2021-04-22T16:15:10Z",
+      "side": 1,
+      "message": "Thanks for explaining!",
+      "parentUuid": "da49c78f_fb21b2cc",
+      "range": {
+        "startLine": 420,
+        "startChar": 55,
+        "endLine": 420,
+        "endChar": 73
+      },
+      "revId": "216334058f60313bb4603e54d9dfad688aad74e6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
