@@ -22,6 +22,30 @@
       },
       "revId": "216334058f60313bb4603e54d9dfad688aad74e6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "da49c78f_fb21b2cc",
+        "filename": "rh/utils.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 420,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2021-04-22T15:23:30Z",
+      "side": 1,
+      "message": "these are the inputs to Popen, not the outputs.  you\u0027re right that the outputs would never be ints.\n\nif you look at the run docs, it mentions these constants:\n\n* https://docs.python.org/3/library/subprocess.html#subprocess.run\n* https://docs.python.org/3/library/subprocess.html#subprocess.DEVNULL\n\nsubprocess.{DEVNULL,PIPE,STDOUT} are ints to align with being passed in a raw fd number",
+      "parentUuid": "3b29c782_56b0c34e",
+      "range": {
+        "startLine": 420,
+        "startChar": 55,
+        "endLine": 420,
+        "endChar": 73
+      },
+      "revId": "216334058f60313bb4603e54d9dfad688aad74e6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
