@@ -828,7 +828,8 @@ def check_gofmt(project, commit, _desc, diff, options=None):
         data = rh.git.get_file_content(commit, d.file)
         result = _run(cmd, input=data)
         if result.stdout:
-            fixup_func = _fixup_func_caller([gofmt, '-w', d.file])
+            fmt_args = options.args((), d.file)
+            fixup_func = _fixup_func_caller([gofmt, '-w'] + fmt_args)
             ret.append(rh.results.HookResult(
                 'gofmt', project, commit, error=result.stdout,
                 files=(d.file,), fixup_func=fixup_func))
