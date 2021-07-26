@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4af0381c_56fc05aa",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 831,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2021-07-26T14:51:11Z",
+      "side": 1,
+      "message": "i don\u0027t think this is correct, but i don\u0027t think the existing code is entirely correct either\n\nwe already expanded options.args above.  we shouldn\u0027t expand it again.\n\nthat arg expansion includes the list of files by default.  but then we loop over it here and run gofmt multiple times for each input.  i think we want to remove |filtered| from the call above, and keep d.file here.",
+      "revId": "76ff7ab5a36556ecdceb38193553ccc59797eb10",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
