@@ -16,6 +16,23 @@
       "message": "Python lint and coding style is slightly different from internal code. Logic is same as internal code. PTAL.",
       "revId": "20ff9462eaa72abffb5fd67a0e9fdd5037e48929",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "df850b48_4c381917",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1086523
+      },
+      "writtenOn": "2021-09-02T17:06:38Z",
+      "side": 1,
+      "message": "(Looks like Mike is currently OOO so voting Global-Approval for owner).",
+      "revId": "20ff9462eaa72abffb5fd67a0e9fdd5037e48929",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
