@@ -33,6 +33,40 @@
       "message": "(Looks like Mike is currently OOO so voting Global-Approval for owner).",
       "revId": "20ff9462eaa72abffb5fd67a0e9fdd5037e48929",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0409d3b9_359cbf93",
+        "filename": "tools/android_test_mapping_format.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2021-09-21T07:03:08Z",
+      "side": 1,
+      "message": "\"typing\" comes after \"sys\"",
+      "revId": "20ff9462eaa72abffb5fd67a0e9fdd5037e48929",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0190e7b5_0de0e15e",
+        "filename": "tools/android_test_mapping_format.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2021-09-21T07:03:08Z",
+      "side": 1,
+      "message": "\"void\" funcs don\u0027t need explicit -\u003eNone",
+      "revId": "20ff9462eaa72abffb5fd67a0e9fdd5037e48929",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
