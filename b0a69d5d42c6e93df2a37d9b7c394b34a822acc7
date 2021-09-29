@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "05463916_73fdae25",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2021-09-29T04:26:45Z",
+      "side": 1,
+      "message": "fwiw, this topic came up in CrOS, and we dived deeper into it.  the Google style guide seems to recommend explicit -\u003eNone, if only to help tools that will attempt to infer types whenever an explicit return value is missing.  so if you want to use it from now on, i\u0027m fine with it.\n\ni still hate it, but so it goes.\n\nnot that you have to revert or post another CL ... i think it\u0027s fine to leave it as-is for now since the code in question is fairly trivial.",
+      "revId": "b0a69d5d42c6e93df2a37d9b7c394b34a822acc7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
