@@ -103,6 +103,24 @@
       "parentUuid": "0190e7b5_0de0e15e",
       "revId": "20ff9462eaa72abffb5fd67a0e9fdd5037e48929",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "327c5c1a_cb0f1ca4",
+        "filename": "tools/android_test_mapping_format.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1402878
+      },
+      "writtenOn": "2021-10-04T15:31:05Z",
+      "side": 1,
+      "message": "For the record, I disagree with that. Not making the return type None, makes it prone to errors. Once you switch to return something, those are not checked anymore. In case you accidentally return something in a code path, that would also not be caught.\nAs can be seen in the PEP for type hints, www.python.org/dev/peps/pep-0484/, the examples are actually using the explicit notation.",
+      "parentUuid": "7e781fc9_f292d127",
+      "revId": "20ff9462eaa72abffb5fd67a0e9fdd5037e48929",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
