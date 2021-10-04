@@ -139,6 +139,24 @@
       "parentUuid": "327c5c1a_cb0f1ca4",
       "revId": "20ff9462eaa72abffb5fd67a0e9fdd5037e48929",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f3c14842_4837fea7",
+        "filename": "tools/android_test_mapping_format.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1338311
+      },
+      "writtenOn": "2021-10-04T17:36:33Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "ae1b7090_c7e1d27f",
+      "revId": "20ff9462eaa72abffb5fd67a0e9fdd5037e48929",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
