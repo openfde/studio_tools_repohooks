@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f332deb2_d1c5f55c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1338311
+      },
+      "writtenOn": "2022-02-25T18:10:40Z",
+      "side": 1,
+      "message": "This is same as ag/15774899 and has addressed all the comments.",
+      "revId": "a4464492bab60c3ff1752d02dbb26bd56e2045f1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
