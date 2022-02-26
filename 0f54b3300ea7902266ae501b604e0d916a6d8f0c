@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4391cb93_6cf52b91",
+        "filename": "rh/git.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 191,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-02-26T05:46:53Z",
+      "side": 0,
+      "message": "prefer a blank line between the new logic and this while loop",
+      "revId": "0f54b3300ea7902266ae501b604e0d916a6d8f0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

@@ -16,6 +16,74 @@
       "message": "This is same as ag/15774899 and has addressed all the comments.",
       "revId": "a4464492bab60c3ff1752d02dbb26bd56e2045f1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "685daf02_40e65f15",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 258,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-02-26T05:46:53Z",
+      "side": 1,
+      "message": "line is too long.  styleguide says to stick to 80 cols.  repo upload should have flagged this ...",
+      "revId": "a4464492bab60c3ff1752d02dbb26bd56e2045f1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "550ecc61_3b124b56",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 490,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-02-26T05:46:53Z",
+      "side": 1,
+      "message": "while \"origin\" is the most likely/common, it is not a requirement anywhere.  this is the point of git.get_upstream_remote() and such.",
+      "revId": "a4464492bab60c3ff1752d02dbb26bd56e2045f1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "714dbaa7_4ec3b803",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 491,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-02-26T05:46:53Z",
+      "side": 1,
+      "message": "line is way too long",
+      "revId": "a4464492bab60c3ff1752d02dbb26bd56e2045f1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b5953b44_5e35d80d",
+        "filename": "rh/git.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 195,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-02-26T05:46:53Z",
+      "side": 1,
+      "message": "nit: i think it\u0027s cleaner to pass cwd\u003dpath to the run() below rather than using git\u0027s -C option.  the logging at least will be easier to digest imo.",
+      "revId": "a4464492bab60c3ff1752d02dbb26bd56e2045f1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
