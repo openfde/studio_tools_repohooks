@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1de660b4_5cbfa879",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1112163
+      },
+      "writtenOn": "2022-03-25T19:07:22Z",
+      "side": 1,
+      "message": "GPLv2 License was already present before this change:\n\n```\nLicensed under the terms of the GNU GPL License version 2\n```\n\nGiven this is just updating a copy of upstream no reason to block based on licensing.",
+      "revId": "d9aa634e4ad2c096eaa4d65982efbc1bd6f2bd56",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
