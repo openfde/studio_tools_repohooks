@@ -16,6 +16,24 @@
       "message": "GPLv2 License was already present before this change:\n\n```\nLicensed under the terms of the GNU GPL License version 2\n```\n\nGiven this is just updating a copy of upstream no reason to block based on licensing.",
       "revId": "d9aa634e4ad2c096eaa4d65982efbc1bd6f2bd56",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3040c412_5e0dac67",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-03-25T19:14:01Z",
+      "side": 1,
+      "message": "yeah i don\u0027t know what it\u0027s chatty about.  bots bein\u0027 bots i guess.  it\u0027s fine.",
+      "parentUuid": "1de660b4_5cbfa879",
+      "revId": "d9aa634e4ad2c096eaa4d65982efbc1bd6f2bd56",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
