@@ -52,6 +52,23 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "0e4c600a_177d8dea",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1055888
+      },
+      "writtenOn": "2022-04-27T04:58:33Z",
+      "side": 1,
+      "message": "Thanks for the prompt and (hopefully) patient review. I\u0027ll address your feedback tomorrow (assuming I can get the pre-upload checks working properly). ",
+      "revId": "445dcf0f86e162441ebd8a3f8e5dfea672068bd2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e5749207_9b8114d5",
@@ -88,6 +105,24 @@
       "writtenOn": "2022-04-27T04:45:49Z",
       "side": 1,
       "message": "does this CL actually pass the linter ?  or did you disable/bypass that ?\n\ni see multiple errors that the linter should have caught.",
+      "revId": "445dcf0f86e162441ebd8a3f8e5dfea672068bd2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "10e20a96_a10467d0",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 403,
+      "author": {
+        "id": 1055888
+      },
+      "writtenOn": "2022-04-27T04:58:33Z",
+      "side": 1,
+      "message": "There was a pre-upload check that wasn\u0027t able to run, and I (obviously incorrectly) thought that it might not have been an important one. Sorry to have wasted your time on things that should have been caught by that--I\u0027ll see if I can get the checks working properly.",
+      "parentUuid": "9e33a4b5_7335edcf",
       "revId": "445dcf0f86e162441ebd8a3f8e5dfea672068bd2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
