@@ -397,6 +397,40 @@ def check_google_java_format(project, commit, _desc, _diff, options=None):
                       fixup_func=fixup_func)
 
 
+def check_ktfmt(project, commit, _desc, diff, options=None):
+    """Checks that kotlin files are formatted with ktfmt."""
+
+    include_dirs = next((x for x in options.args() if x.startswith("--include-dirs")), None)
+    patterns = [r'\.kt$']
+    if include_dirs:
+      patterns = [r'^%s/.*\.kt$' % (d) for d in include_dirs.removeprefix("--include-dirs=").split(",")]
+
+    filtered = _filter_diff(diff, patterns)
+
+    if not filtered:
+        return
+
+    args = options.args(('${PREUPLOAD_FILES}',), filtered)
+    if include_dirs:
+      args.remove(include_dirs)
+
+    ktfmt = options.tool_path('ktfmt')
+    cmd = [ktfmt, '--dry-run'] + args
+    result = _run(cmd)
+    if result.stdout:
+        paths = [os.path.join(project.dir, entry.file) for entry in filtered]
+        error = (
+            result.stdout +
+            "\nKotlin files need formatting." +
+            "\nTo reformat the kotlin files in this commit:" +
+            "\n\n" + ktfmt + " " + " ".join(paths) +
+            "\n\n"
+        )
+        fixup_func = _fixup_func_caller([ktfmt] + paths)
+        return [rh.results.HookResult(
+            'ktfmt', project, commit, error=error, fixup_func=fixup_func)]
+
+
 def check_commit_msg_bug_field(project, commit, desc, _diff, options=None):
     """Check the commit message for a 'Bug:' line."""
     field = 'Bug'
@@ -1012,6 +1046,7 @@ BUILTIN_HOOKS = {
     'cpplint': check_cpplint,
     'gofmt': check_gofmt,
     'google_java_format': check_google_java_format,
+    'ktfmt': check_ktfmt,
     'jsonlint': check_json,
     'pylint': check_pylint2,
     'pylint2': check_pylint2,
@@ -1033,6 +1068,7 @@ TOOL_PATHS = {
     'gofmt': 'gofmt',
     'google-java-format': 'google-java-format',
     'google-java-format-diff': 'google-java-format-diff.py',
+    'ktfmt': 'ktfmt',
     'pylint': 'pylint',
     'rustfmt': 'rustfmt',
 }

@@ -776,6 +776,15 @@ class BuiltinHooksTests(unittest.TestCase):
 
         # TODO: Actually pass some valid/invalid json data down.
 
+    def test_ktfmt(self, mock_check, _mock_run):
+        """Verify the ktfmt builtin hook."""
+        # First call should do nothing as there are no files to check.
+        ret = rh.hooks.check_json(
+            self.project, 'commit', 'desc', (), options=self.options)
+        self.assertIsNone(ret)
+        self.assertFalse(mock_check.called)
+        # TODO: Actually pass in some valid/invalid Kotlin
+
     def test_pylint(self, mock_check, _mock_run):
         """Verify the pylint builtin hook."""
         self._test_file_filter(mock_check, rh.hooks.check_pylint2,
