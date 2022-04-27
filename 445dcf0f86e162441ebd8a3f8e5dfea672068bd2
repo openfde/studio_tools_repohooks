@@ -1,6 +1,40 @@
 {
   "comments": [
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "c5dbbf9e_f7096e8e",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-04-27T04:45:49Z",
+      "side": 1,
+      "message": "not sure what you mean by \"not good shape\".  they all pass for me and catch obvious mistakes people make (and have made).",
+      "revId": "445dcf0f86e162441ebd8a3f8e5dfea672068bd2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7a15c680_3f3ddc1f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-04-27T04:45:49Z",
+      "side": 1,
+      "message": "if you mean actually running `ktfmt`, then no, don\u0027t do that.  ktfmt is not a standard tool (i certainly don\u0027t have it), and making it a requirement for tests is a non-starter.\n\nyou have access to run_mock already which means it\u0027s trivial to test the code -- gather example outputs from ktfmt and feed them through here.",
+      "revId": "445dcf0f86e162441ebd8a3f8e5dfea672068bd2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "ddbd2ab5_252a944d",
@@ -14,6 +48,114 @@
       "writtenOn": "2022-04-27T02:12:07Z",
       "side": 1,
       "message": "Hi, sorry, I don\u0027t know if there\u0027s a process for making changes like this or anything. I throw myself on the mercy of the court.",
+      "revId": "445dcf0f86e162441ebd8a3f8e5dfea672068bd2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e5749207_9b8114d5",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 196,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-04-27T04:45:49Z",
+      "side": 1,
+      "message": "use backticks around `ktfmt`",
+      "range": {
+        "startLine": 196,
+        "startChar": 35,
+        "endLine": 196,
+        "endChar": 40
+      },
+      "revId": "445dcf0f86e162441ebd8a3f8e5dfea672068bd2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9e33a4b5_7335edcf",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 403,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-04-27T04:45:49Z",
+      "side": 1,
+      "message": "does this CL actually pass the linter ?  or did you disable/bypass that ?\n\ni see multiple errors that the linter should have caught.",
+      "revId": "445dcf0f86e162441ebd8a3f8e5dfea672068bd2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a65f1fab_1f98e6ff",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 406,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-04-27T04:45:49Z",
+      "side": 1,
+      "message": "this looks for `--include-dirs\u003d` but the previous line only looks for `--include-dirs`.\n\nit also seems to only support one instance of this argument and ignore the rest.  seems like we should throw an error if it\u0027s specified more than once.",
+      "revId": "445dcf0f86e162441ebd8a3f8e5dfea672068bd2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b9fbc405_c7d6f9a4",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 424,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-04-27T04:45:49Z",
+      "side": 1,
+      "message": "`+` is unnecessary when concatenating string literals",
+      "revId": "445dcf0f86e162441ebd8a3f8e5dfea672068bd2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c49e860d_29f4bb6f",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 426,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-04-27T04:45:49Z",
+      "side": 1,
+      "message": "use f-strings",
+      "revId": "445dcf0f86e162441ebd8a3f8e5dfea672068bd2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "93914c1c_124bddb7",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 427,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-04-27T04:45:49Z",
+      "side": 1,
+      "message": "remove excessive newlines.  leave the overall management to the common code.",
       "revId": "445dcf0f86e162441ebd8a3f8e5dfea672068bd2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
