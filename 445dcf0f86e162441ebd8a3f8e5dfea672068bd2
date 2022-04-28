@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8f4c19f7_28c784e0",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1055888
+      },
+      "writtenOn": "2022-04-28T00:53:34Z",
+      "side": 1,
+      "message": "Sorry, I misunderstood the nature of the tests when I wrote this. Yes, they caught many mistakes I had made.",
+      "parentUuid": "c5dbbf9e_f7096e8e",
+      "revId": "445dcf0f86e162441ebd8a3f8e5dfea672068bd2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7a15c680_3f3ddc1f",
@@ -92,6 +110,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a6865d16_87c43528",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 196,
+      "author": {
+        "id": 1055888
+      },
+      "writtenOn": "2022-04-28T00:53:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e5749207_9b8114d5",
+      "range": {
+        "startLine": 196,
+        "startChar": 35,
+        "endLine": 196,
+        "endChar": 40
+      },
+      "revId": "445dcf0f86e162441ebd8a3f8e5dfea672068bd2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9e33a4b5_7335edcf",
@@ -129,6 +171,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "24342c32_a9273f4e",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 403,
+      "author": {
+        "id": 1055888
+      },
+      "writtenOn": "2022-04-28T00:53:34Z",
+      "side": 1,
+      "message": "I fixed the lint problems in the code I\u0027ve changed, but there are many problems (almost all C0209, but also one W1514) in existing code that I didn\u0027t touch.\nI guess if you want I could clean those up in a separate change before this one?",
+      "parentUuid": "10e20a96_a10467d0",
+      "revId": "445dcf0f86e162441ebd8a3f8e5dfea672068bd2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "a65f1fab_1f98e6ff",
         "filename": "rh/hooks.py",
         "patchSetId": 1
@@ -140,6 +200,24 @@
       "writtenOn": "2022-04-27T04:45:49Z",
       "side": 1,
       "message": "this looks for `--include-dirs\u003d` but the previous line only looks for `--include-dirs`.\n\nit also seems to only support one instance of this argument and ignore the rest.  seems like we should throw an error if it\u0027s specified more than once.",
+      "revId": "445dcf0f86e162441ebd8a3f8e5dfea672068bd2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "55b0a59f_92a2e70a",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 406,
+      "author": {
+        "id": 1055888
+      },
+      "writtenOn": "2022-04-28T00:53:34Z",
+      "side": 1,
+      "message": "Done, by making it read duplicate args if they exist.",
+      "parentUuid": "a65f1fab_1f98e6ff",
       "revId": "445dcf0f86e162441ebd8a3f8e5dfea672068bd2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -161,6 +239,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "78237825_a0339210",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 424,
+      "author": {
+        "id": 1055888
+      },
+      "writtenOn": "2022-04-28T00:53:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b9fbc405_c7d6f9a4",
+      "revId": "445dcf0f86e162441ebd8a3f8e5dfea672068bd2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c49e860d_29f4bb6f",
@@ -178,6 +274,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5d966c21_33d9fed1",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 426,
+      "author": {
+        "id": 1055888
+      },
+      "writtenOn": "2022-04-28T00:53:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c49e860d_29f4bb6f",
+      "revId": "445dcf0f86e162441ebd8a3f8e5dfea672068bd2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "93914c1c_124bddb7",
@@ -191,6 +305,24 @@
       "writtenOn": "2022-04-27T04:45:49Z",
       "side": 1,
       "message": "remove excessive newlines.  leave the overall management to the common code.",
+      "revId": "445dcf0f86e162441ebd8a3f8e5dfea672068bd2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "98dee9c3_7fb7f9b0",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 427,
+      "author": {
+        "id": 1055888
+      },
+      "writtenOn": "2022-04-28T00:53:34Z",
+      "side": 1,
+      "message": "All newlines, or just excessive ones?\nI removed some, since it seems like some are needed to be readable.",
+      "parentUuid": "93914c1c_124bddb7",
       "revId": "445dcf0f86e162441ebd8a3f8e5dfea672068bd2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
