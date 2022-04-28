@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e729ff45_3486cc39",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1055888
+      },
+      "writtenOn": "2022-04-28T22:02:18Z",
+      "side": 1,
+      "message": "I\u0027m not familiar with the policies and practices for checking in to master: do I need a clean presubmit run even for obviously (I think?) unrelated flakes?",
+      "revId": "76da9c905f811bf5f64ffdb0f0ff5a69f641554f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
