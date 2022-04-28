@@ -205,6 +205,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "abb7cd4f_e3203bd8",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 403,
+      "author": {
+        "id": 1055888
+      },
+      "writtenOn": "2022-04-28T17:59:11Z",
+      "side": 1,
+      "message": "Thanks! After rebasing on your changes this passes the checks cleanly.",
+      "parentUuid": "347609b9_6c88a3be",
+      "revId": "445dcf0f86e162441ebd8a3f8e5dfea672068bd2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a65f1fab_1f98e6ff",
