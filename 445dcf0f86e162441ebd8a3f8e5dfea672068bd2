@@ -189,6 +189,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "347609b9_6c88a3be",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 403,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-04-28T05:09:18Z",
+      "side": 1,
+      "message": "this is a common problem with pylint ... the codebase doesn\u0027t change, but newer pylint versions pulled in by distro updates trigger new warnings.  i can send you a CL.",
+      "parentUuid": "24342c32_a9273f4e",
+      "revId": "445dcf0f86e162441ebd8a3f8e5dfea672068bd2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "a65f1fab_1f98e6ff",
         "filename": "rh/hooks.py",
         "patchSetId": 1
