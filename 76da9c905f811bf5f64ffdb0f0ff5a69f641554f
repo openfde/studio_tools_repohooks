@@ -16,6 +16,98 @@
       "message": "I\u0027m not familiar with the policies and practices for checking in to master: do I need a clean presubmit run even for obviously (I think?) unrelated flakes?",
       "revId": "76da9c905f811bf5f64ffdb0f0ff5a69f641554f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f06cdb7b_683eb7ba",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-04-29T03:56:54Z",
+      "side": 1,
+      "message": "`repo upload` hooks should pass which means ./tools/pylint.py on the files you\u0027re changing should pass",
+      "parentUuid": "e729ff45_3486cc39",
+      "revId": "76da9c905f811bf5f64ffdb0f0ff5a69f641554f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "39674806_494a9324",
+        "filename": "rh/hooks.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 403,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-04-29T03:56:54Z",
+      "side": 1,
+      "message": "use `x` for the throw away iterator in list comprehensions",
+      "revId": "76da9c905f811bf5f64ffdb0f0ff5a69f641554f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "25f91a9d_793f8275",
+        "filename": "rh/hooks.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 404,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-04-29T03:56:54Z",
+      "side": 1,
+      "message": "this file uses single quotes for strings, not double quotes",
+      "revId": "76da9c905f811bf5f64ffdb0f0ff5a69f641554f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a7ea75af_5ba7c239",
+        "filename": "rh/hooks.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 405,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-04-29T03:56:54Z",
+      "side": 1,
+      "message": "when wrapping list comprehensions, break at logical points, not on arbitrary spaces.  that means the body should be together, the `for...in...` should be together, the `if...` should be together, etc...",
+      "revId": "76da9c905f811bf5f64ffdb0f0ff5a69f641554f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e0c20b8c_cae0dd0d",
+        "filename": "rh/hooks.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 407,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-04-29T03:56:54Z",
+      "side": 1,
+      "message": "pretty sure `dir` is a builtin so this triggers a pylint warning",
+      "range": {
+        "startLine": 407,
+        "startChar": 68,
+        "endLine": 407,
+        "endChar": 71
+      },
+      "revId": "76da9c905f811bf5f64ffdb0f0ff5a69f641554f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
