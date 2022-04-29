@@ -53,6 +53,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "104257c4_9099ea16",
+        "filename": "rh/hooks.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 403,
+      "author": {
+        "id": 1055888
+      },
+      "writtenOn": "2022-04-29T17:41:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "39674806_494a9324",
+      "revId": "76da9c905f811bf5f64ffdb0f0ff5a69f641554f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "25f91a9d_793f8275",
@@ -66,6 +84,24 @@
       "writtenOn": "2022-04-29T03:56:54Z",
       "side": 1,
       "message": "this file uses single quotes for strings, not double quotes",
+      "revId": "76da9c905f811bf5f64ffdb0f0ff5a69f641554f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c17ea464_e29239f0",
+        "filename": "rh/hooks.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 404,
+      "author": {
+        "id": 1055888
+      },
+      "writtenOn": "2022-04-29T17:41:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "25f91a9d_793f8275",
       "revId": "76da9c905f811bf5f64ffdb0f0ff5a69f641554f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -87,6 +123,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "69835b52_0e65f07f",
+        "filename": "rh/hooks.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 405,
+      "author": {
+        "id": 1055888
+      },
+      "writtenOn": "2022-04-29T17:41:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a7ea75af_5ba7c239",
+      "revId": "76da9c905f811bf5f64ffdb0f0ff5a69f641554f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e0c20b8c_cae0dd0d",
@@ -100,6 +154,30 @@
       "writtenOn": "2022-04-29T03:56:54Z",
       "side": 1,
       "message": "pretty sure `dir` is a builtin so this triggers a pylint warning",
+      "range": {
+        "startLine": 407,
+        "startChar": 68,
+        "endLine": 407,
+        "endChar": 71
+      },
+      "revId": "76da9c905f811bf5f64ffdb0f0ff5a69f641554f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c16e4ba5_5151982a",
+        "filename": "rh/hooks.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 407,
+      "author": {
+        "id": 1055888
+      },
+      "writtenOn": "2022-04-29T17:41:55Z",
+      "side": 1,
+      "message": "Huh, it didn\u0027t seem to trigger a warning for me...\nAnyway, changed to \"x\"",
+      "parentUuid": "e0c20b8c_cae0dd0d",
       "range": {
         "startLine": 407,
         "startChar": 68,
