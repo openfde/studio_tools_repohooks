@@ -186,6 +186,30 @@
       },
       "revId": "76da9c905f811bf5f64ffdb0f0ff5a69f641554f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "caa7e6c4_b30a9b28",
+        "filename": "rh/hooks.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 407,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-04-30T03:17:31Z",
+      "side": 1,
+      "message": "hmm, looks like pylint doesn\u0027t flag builtins when they\u0027re used as temporaries in list comprehension since the iterator no longer leaks (like it did in Python 2).  if you try to create a variable outside of the list comprehension named `dir`, then pylint catches it.\n\n     dir \u003d 1\n ...\n rh/hooks.py:418:4: W0622: Redefining built-in \u0027dir\u0027 (redefined-builtin)\n\nbest to avoid the builtin anyways i think to avoid confusion.",
+      "parentUuid": "c16e4ba5_5151982a",
+      "range": {
+        "startLine": 407,
+        "startChar": 68,
+        "endLine": 407,
+        "endChar": 71
+      },
+      "revId": "76da9c905f811bf5f64ffdb0f0ff5a69f641554f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
