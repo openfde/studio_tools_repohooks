@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8612b906_d0691a7f",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 405,
+      "author": {
+        "id": 1055888
+      },
+      "writtenOn": "2022-05-02T16:46:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5a84481c_24522fa1",
+      "revId": "cb0526766ca672343e4ac3c09d2e73f128b6081c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9d61e7fa_45a05c6a",
@@ -35,6 +53,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "aebdfbc2_80af1f4a",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 417,
+      "author": {
+        "id": 1055888
+      },
+      "writtenOn": "2022-05-02T16:46:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9d61e7fa_45a05c6a",
+      "revId": "cb0526766ca672343e4ac3c09d2e73f128b6081c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "567c2728_b9d9732e",
@@ -48,6 +84,24 @@
       "writtenOn": "2022-04-30T03:17:31Z",
       "side": 1,
       "message": "s/entry/x/",
+      "revId": "cb0526766ca672343e4ac3c09d2e73f128b6081c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "493eea77_69b51319",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 424,
+      "author": {
+        "id": 1055888
+      },
+      "writtenOn": "2022-05-02T16:46:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "567c2728_b9d9732e",
       "revId": "cb0526766ca672343e4ac3c09d2e73f128b6081c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
