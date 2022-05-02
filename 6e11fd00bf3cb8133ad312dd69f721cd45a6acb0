@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f61cb38f_0d23a9f7",
+        "filename": "rh/hooks_unittest.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 786,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-05-02T17:12:46Z",
+      "side": 1,
+      "message": "period at the end",
+      "revId": "6e11fd00bf3cb8133ad312dd69f721cd45a6acb0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "474e4535_546c5655",
+        "filename": "rh/hooks_unittest.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 792,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-05-02T17:12:46Z",
+      "side": 1,
+      "message": "single quotes.  comes up below too.",
+      "revId": "6e11fd00bf3cb8133ad312dd69f721cd45a6acb0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
