@@ -70,6 +70,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6f81cfe6_cfa9610f",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 490,
+      "author": {
+        "id": 1086523
+      },
+      "writtenOn": "2022-05-11T22:05:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "550ecc61_3b124b56",
+      "revId": "a4464492bab60c3ff1752d02dbb26bd56e2045f1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "714dbaa7_4ec3b803",
@@ -118,6 +136,24 @@
       "writtenOn": "2022-02-26T05:46:53Z",
       "side": 1,
       "message": "nit: i think it\u0027s cleaner to pass cwd\u003dpath to the run() below rather than using git\u0027s -C option.  the logging at least will be easier to digest imo.",
+      "revId": "a4464492bab60c3ff1752d02dbb26bd56e2045f1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6e2637f5_8c583d0b",
+        "filename": "rh/git.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 195,
+      "author": {
+        "id": 1086523
+      },
+      "writtenOn": "2022-05-11T22:05:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b5953b44_5e35d80d",
       "revId": "a4464492bab60c3ff1752d02dbb26bd56e2045f1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }

@@ -16,6 +16,24 @@
       "message": "prefer a blank line between the new logic and this while loop",
       "revId": "0f54b3300ea7902266ae501b604e0d916a6d8f0c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ecaf5d1b_659d4575",
+        "filename": "rh/git.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 191,
+      "author": {
+        "id": 1086523
+      },
+      "writtenOn": "2022-05-11T22:05:16Z",
+      "side": 0,
+      "message": "Done",
+      "parentUuid": "4391cb93_6cf52b91",
+      "revId": "0f54b3300ea7902266ae501b604e0d916a6d8f0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
