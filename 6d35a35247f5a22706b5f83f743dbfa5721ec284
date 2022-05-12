@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4e53f09f_dac3802d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1086523
+      },
+      "writtenOn": "2022-05-12T16:40:01Z",
+      "side": 1,
+      "message": "Retry presubmit (this doesn\u0027t appear to be related to my change)",
+      "revId": "6d35a35247f5a22706b5f83f743dbfa5721ec284",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
