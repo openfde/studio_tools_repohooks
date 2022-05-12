@@ -1,0 +1,124 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8b195fcb_abf4d7c1",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 439,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-05-12T00:16:39Z",
+      "side": 1,
+      "message": "missing space after `,`\n\ncomes up below too",
+      "range": {
+        "startLine": 439,
+        "startChar": 40,
+        "endLine": 439,
+        "endChar": 41
+      },
+      "revId": "42fe79cf6848a8c487e1b67aa57d7445bf1d33ac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "30ec5c66_d0816626",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 442,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-05-12T00:16:39Z",
+      "side": 1,
+      "message": "missing spaces around the `+`",
+      "revId": "42fe79cf6848a8c487e1b67aa57d7445bf1d33ac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d3b5d21a_33c32019",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 443,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-05-12T00:16:39Z",
+      "side": 1,
+      "message": "use cwd\u003dsuperproject_path with run() instead of passing -C to git",
+      "range": {
+        "startLine": 443,
+        "startChar": 22,
+        "endLine": 443,
+        "endChar": 45
+      },
+      "revId": "42fe79cf6848a8c487e1b67aa57d7445bf1d33ac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fd7cc2b4_4bb68f77",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 446,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-05-12T00:16:39Z",
+      "side": 1,
+      "message": "does this work with nested git submodules ?  afaik Android isn\u0027t allowing them, so more of a curiosity.",
+      "revId": "42fe79cf6848a8c487e1b67aa57d7445bf1d33ac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "db4fb1e1_12301fdb",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 447,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-05-12T00:16:39Z",
+      "side": 1,
+      "message": "parens around `len` here are unnecessary",
+      "range": {
+        "startLine": 447,
+        "startChar": 53,
+        "endLine": 447,
+        "endChar": 66
+      },
+      "revId": "42fe79cf6848a8c487e1b67aa57d7445bf1d33ac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9489a838_df7a62cd",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 448,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-05-12T00:16:39Z",
+      "side": 1,
+      "message": "rather than re-assign it on the previous line, just return it ?",
+      "revId": "42fe79cf6848a8c487e1b67aa57d7445bf1d33ac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
