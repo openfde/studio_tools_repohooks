@@ -181,8 +181,12 @@ def get_commit_desc(commit):
     return rh.utils.run(cmd, capture_output=True).stdout
 
 
-def find_repo_root(path=None):
-    """Locate the top level of this repo checkout starting at |path|."""
+def find_repo_root(path=None, outer=False):
+    """Locate the top level of this repo checkout starting at |path|.
+
+    Args:
+      outer: Whether to find the outermost manifest, or the sub-manifest.
+    """
     if path is None:
         path = os.getcwd()
     orig_path = path
@@ -192,6 +196,17 @@ def find_repo_root(path=None):
         path = os.path.dirname(path)
         if path == '/':
             raise ValueError(f'Could not locate .repo in {orig_path}')
+
+    root = path
+    if not outer and os.path.isdir(os.path.join(root, '.repo', 'submanifests')):
+        # If there are submanifests, walk backward from path until we find the
+        # corresponding submanifest root.
+        abs_orig_path = os.path.abspath(orig_path)
+        parts = os.path.relpath(abs_orig_path, root).split(os.path.sep)
+        while parts and not os.path.isdir(
+            os.path.join(root, '.repo', 'submanifests', *parts, 'manifests')):
+            parts = parts[:-1]
+        path = os.path.join(root, *parts)
 
     return path
 
