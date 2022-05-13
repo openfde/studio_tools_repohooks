@@ -1,0 +1,72 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6f473fc1_de935a1e",
+        "filename": "rh/git.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 208,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-05-13T05:30:29Z",
+      "side": 1,
+      "message": "just `parts.pop()` ?",
+      "revId": "7abb0be7f214560b5709df63eeabb8a5c4204fe6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c7df06c9_d9a79220",
+        "filename": "rh/hooks_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-05-13T05:30:29Z",
+      "side": 1,
+      "message": "give it a better name like mock_find_repo_root\n\nalso shouldn\u0027t this have the same signature as `find_repo_root` ?",
+      "revId": "7abb0be7f214560b5709df63eeabb8a5c4204fe6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "080f0cde_47597f3d",
+        "filename": "rh/hooks_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-05-13T05:30:29Z",
+      "side": 1,
+      "message": "shouldn\u0027t the sub manifest be under the root, not parallel to it ?\n\nit prob doesn\u0027t matter for the tests, but still looks wrong",
+      "revId": "7abb0be7f214560b5709df63eeabb8a5c4204fe6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "89a56c9f_f179f694",
+        "filename": "rh/hooks_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-05-13T05:30:29Z",
+      "side": 1,
+      "message": "2 blank lines",
+      "revId": "7abb0be7f214560b5709df63eeabb8a5c4204fe6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
