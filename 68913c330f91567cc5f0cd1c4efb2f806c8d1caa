@@ -16,6 +16,23 @@
       "message": "I patched the change and verified that the presubmit hooks no longer choke at the clang-format when there are no differences in the files.",
       "revId": "68913c330f91567cc5f0cd1c4efb2f806c8d1caa",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "646946c0_ba398ca4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2022-06-24T18:27:08Z",
+      "side": 1,
+      "message": "Thank you for picking this up. It\u0027s still not 100% clear to me that this is the right behavior upstream, but it will work for our projects right now.\n\nQuestion for Mike: Does this repository get shared with older branches somehow that might have different behavior from `clang-format`?",
+      "revId": "68913c330f91567cc5f0cd1c4efb2f806c8d1caa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
