@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a852b28d_d1e1afe1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1936454
+      },
+      "writtenOn": "2022-06-24T18:23:16Z",
+      "side": 1,
+      "message": "I patched the change and verified that the presubmit hooks no longer choke at the clang-format when there are no differences in the files.",
+      "revId": "68913c330f91567cc5f0cd1c4efb2f806c8d1caa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
