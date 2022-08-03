@@ -1,5 +1,75 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "505d2599_2ceafc45",
+        "filename": "tools/clang-format.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 89,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2022-08-03T22:58:04Z",
+      "side": 1,
+      "message": "The reason the fix isn\u0027t applied on L125 is because of this condition. Can we change the way the failed condition is applied, so that we don\u0027t have the fix code twice?",
+      "range": {
+        "startLine": 89,
+        "startChar": 7,
+        "endLine": 89,
+        "endChar": 45
+      },
+      "revId": "2bb4faf742e928ecd9c4a70cc389724643a79eb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a1948d6f_35a7ef96",
+        "filename": "tools/clang-format.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 106,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2022-08-03T22:58:04Z",
+      "side": 1,
+      "message": "this log is still shown with the updated clang-format",
+      "range": {
+        "startLine": 106,
+        "startChar": 0,
+        "endLine": 106,
+        "endChar": 66
+      },
+      "revId": "2bb4faf742e928ecd9c4a70cc389724643a79eb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "519cf4cd_6c7182bf",
+        "filename": "tools/clang-format.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 123,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2022-08-03T22:58:04Z",
+      "side": 1,
+      "message": "there is an existing error in this code - if the output is malformed, and \u0027opts.fix\u0027 is set, we might not apply the output. This is why the added testcase here works, but if you switch it to \u0027exit 0\u0027 then it will fail.",
+      "range": {
+        "startLine": 123,
+        "startChar": 0,
+        "endLine": 123,
+        "endChar": 22
+      },
+      "revId": "2bb4faf742e928ecd9c4a70cc389724643a79eb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
