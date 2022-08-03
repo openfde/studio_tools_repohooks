@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "376761b1_93bc292e",
+        "filename": "tools/clang-format.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 89,
+      "author": {
+        "id": 1956590
+      },
+      "writtenOn": "2022-08-03T23:10:25Z",
+      "side": 1,
+      "message": "Once the upstream `git-clang-format` script is fixed (not exit 1 when `--diff` is specified), this who block of code (L88-110) should go away and L125 should be the right path. Right now the logic is too complex to maintain properly but it will unblock everyone.",
+      "parentUuid": "505d2599_2ceafc45",
+      "range": {
+        "startLine": 89,
+        "startChar": 7,
+        "endLine": 89,
+        "endChar": 45
+      },
+      "revId": "2bb4faf742e928ecd9c4a70cc389724643a79eb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a1948d6f_35a7ef96",
@@ -37,6 +61,30 @@
       "writtenOn": "2022-08-03T22:58:04Z",
       "side": 1,
       "message": "this log is still shown with the updated clang-format",
+      "range": {
+        "startLine": 106,
+        "startChar": 0,
+        "endLine": 106,
+        "endChar": 66
+      },
+      "revId": "2bb4faf742e928ecd9c4a70cc389724643a79eb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b72f7428_3197602d",
+        "filename": "tools/clang-format.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 106,
+      "author": {
+        "id": 1956590
+      },
+      "writtenOn": "2022-08-03T23:10:25Z",
+      "side": 1,
+      "message": "hmm... That means `git-clang-format` has stderr output. what\u0027s the message you see?",
+      "parentUuid": "a1948d6f_35a7ef96",
       "range": {
         "startLine": 106,
         "startChar": 0,
@@ -70,6 +118,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "82c11ae4_5772a49b",
+        "filename": "tools/clang-format.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 123,
+      "author": {
+        "id": 1956590
+      },
+      "writtenOn": "2022-08-03T23:10:25Z",
+      "side": 1,
+      "message": "Understood. Feel free to apply addition fix and extend the test coverage. I am not the maintainer of this codebase, only trying to unblock others by upstreaming my local changes.",
+      "parentUuid": "519cf4cd_6c7182bf",
+      "range": {
+        "startLine": 123,
+        "startChar": 0,
+        "endLine": 123,
+        "endChar": 22
+      },
+      "revId": "2bb4faf742e928ecd9c4a70cc389724643a79eb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0a673ee3_83fac9c6",
@@ -83,6 +155,30 @@
       "writtenOn": "2022-08-03T22:59:08Z",
       "side": 1,
       "message": "btw - one thing I didn\u0027t get, is this because the code is broken, or did the old version of clang-format return 1 in this case as well (the behavior is switched?)",
+      "range": {
+        "startLine": 71,
+        "startChar": 0,
+        "endLine": 75,
+        "endChar": 47
+      },
+      "revId": "2bb4faf742e928ecd9c4a70cc389724643a79eb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "860cac02_e2f667b5",
+        "filename": "tools/clang-format_unittest.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 1956590
+      },
+      "writtenOn": "2022-08-03T23:10:25Z",
+      "side": 1,
+      "message": "The git-clang-format behavior was changed in Jan. 2022.\n\nhttps://github.com/llvm/llvm-project/issues/53220.\nhttps://reviews.llvm.org/D117414",
+      "parentUuid": "0a673ee3_83fac9c6",
       "range": {
         "startLine": 71,
         "startChar": 0,
