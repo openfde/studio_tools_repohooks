@@ -68,6 +68,29 @@
       },
       "revId": "2bb4faf742e928ecd9c4a70cc389724643a79eb5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0a673ee3_83fac9c6",
+        "filename": "tools/clang-format_unittest.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2022-08-03T22:59:08Z",
+      "side": 1,
+      "message": "btw - one thing I didn\u0027t get, is this because the code is broken, or did the old version of clang-format return 1 in this case as well (the behavior is switched?)",
+      "range": {
+        "startLine": 71,
+        "startChar": 0,
+        "endLine": 75,
+        "endChar": 47
+      },
+      "revId": "2bb4faf742e928ecd9c4a70cc389724643a79eb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
