@@ -68,15 +68,32 @@ class GitClangFormatExit(unittest.TestCase):
                 run_clang_format(script, ['--working-tree'])
             self.assertIn('clang-format failed', e.exception.stderr)
 
+    def test_diff_exit_0_output(self):
+        """Test exit 1 with output (old versions of clang-format)."""
+        with git_clang_format('echo +++ b/Foo; exit 0') as script:
+            with self.assertRaises(rh.utils.CalledProcessError) as e:
+                run_clang_format(script, ['--working-tree'])
+            self.assertIn('The following files have formatting errors',
+                e.exception.stdout)
+
     def test_diff_exit_1_no_output(self):
         """Test exit 1 w/no output."""
         with git_clang_format('exit 1') as script:
-            result = run_clang_format(script, ['--working-tree'])
-            self.assertEqual(result.stdout, '')
+            with self.assertRaises(rh.utils.CalledProcessError) as e:
+                run_clang_format(script, ['--working-tree'])
+            self.assertIn('Bad clang-format output.', e.exception.stderr)
 
     def test_diff_exit_1_output(self):
-        """Test exit 1 with output."""
-        with git_clang_format('echo bad; exit 1') as script:
+        """Test exit 1 with output (see b/229737306)."""
+        with git_clang_format('echo +++ b/Foo; exit 1') as script:
+            with self.assertRaises(rh.utils.CalledProcessError) as e:
+                run_clang_format(script, ['--working-tree'])
+            self.assertIn('The following files have formatting errors',
+                e.exception.stdout)
+
+    def test_diff_exit_2_output(self):
+        """Test exit 2 with output (see b/229737306)."""
+        with git_clang_format('echo bad; exit 2') as script:
             with self.assertRaises(rh.utils.CalledProcessError) as e:
                 run_clang_format(script, ['--working-tree'])
             self.assertIn('clang-format failed', e.exception.stderr)
