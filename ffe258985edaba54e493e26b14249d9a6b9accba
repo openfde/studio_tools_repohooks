@@ -73,6 +73,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "2ea00bd5_8ec393db",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2022-08-23T23:58:21Z",
+      "side": 1,
+      "message": "I think you will find if you read this CL, it also fixes problems that we had, even with the original behavior of the tool - and it works with both revisions of the tool, which is great! 😊\n\nWhat I find most disheartening is this perspective that the tool is \"broken\". Whether it has one behavior or another, there is no ultimate statement that it is broken. If we deny developers a working environment because we disagree how something else is done? What good is this!? If we know what makes a good tool or bad tool, we should add a test for this and prevent the broken tool from getting merged in the first place. Otherwise, we can ensure that we use the tool as it is given. Who cares whatever we say here? Meanwhile, nothing works... That\u0027s not cool.\n\nAnd the things that are broken right now, without this patch, beyond code quality, even if the tool is updated is:\n- the output includes errors which aren\u0027t relevant/real in certain cases\n- we try to fix the patch even when clang-format returns a real error\n- if the clang-format output is misprinted in certain ways, we will silently ignore this error",
+      "parentUuid": "997a169b_90ce5657",
+      "revId": "ffe258985edaba54e493e26b14249d9a6b9accba",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "9041445a_e1b34054",
         "filename": "tools/clang-format_unittest.py",
         "patchSetId": 1
