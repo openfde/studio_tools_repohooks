@@ -53,6 +53,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "997a169b_90ce5657",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-08-23T23:36:35Z",
+      "side": 1,
+      "message": "i don\u0027t have interest in supporting band aids on broken tools.  it sounds like the tools are no longer broken, so we can drop the hacks we had in place.  if you want to move us in that direction, i\u0027m happy to review now.",
+      "parentUuid": "30564443_75a287be",
+      "revId": "ffe258985edaba54e493e26b14249d9a6b9accba",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9041445a_e1b34054",
