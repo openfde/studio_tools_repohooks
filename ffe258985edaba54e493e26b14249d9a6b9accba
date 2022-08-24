@@ -91,6 +91,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "bcf9c8fe_fa51a3c1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-08-24T00:07:09Z",
+      "side": 1,
+      "message": "the CL was authored \u0026 uploaded before LLVM upstream fixed their tools.  hence this is building off of \u0026 extending existing hacks, hence i washed my hands of it.\n\ni don\u0027t disagree with the ecosystem being bad for Android devs.  it\u0027s why i didn\u0027t block Sam from moving forward with the hacks.  but the fix should have landed in the thing that was broken in the first place so we didn\u0027t need any of this.\n\nif the tool returns non-zero, then that\u0027s a failure.  if we swallow that failure, we\u0027re working around the broken tool still, and can hide real bugs.",
+      "parentUuid": "2ea00bd5_8ec393db",
+      "revId": "ffe258985edaba54e493e26b14249d9a6b9accba",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "9041445a_e1b34054",
         "filename": "tools/clang-format_unittest.py",
         "patchSetId": 1
