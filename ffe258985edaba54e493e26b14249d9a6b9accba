@@ -109,6 +109,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "ffe45907_d3b1d49b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2022-08-24T00:28:25Z",
+      "side": 1,
+      "message": "Can you add a test that clang-format works? I have no disagreement wrt this specific behavior and what it \u0027should\u0027 be. Only that the platform should have a guarantee that git-clang-format works.\n\n\u003e result.returncode \u003e 1\n\nbtw this is the part of the change which is related to the hack. If we remove this \u0027\u003e 1\u0027 and fix the tests, this CL would be a revert of the hack + fixing other bugs here. If the tool is really fixed, we could avoid handling it. Though, I just as well assume fix all the obvious bugs here and allow both versions of the tool to work while reducing the total number of cases we allow errors through. If the broken version of the tool is floating around, we still want it to work, no?\n\n\u003e can hide real bugs.\n\nPlease look at test_diff_exit_1_no_output on ToT and see how it is changed in this CL. The current behavior of this script, regardless of the upstream git-clang-format stuff, is broken and allows bugs through.",
+      "parentUuid": "bcf9c8fe_fa51a3c1",
+      "revId": "ffe258985edaba54e493e26b14249d9a6b9accba",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "9041445a_e1b34054",
         "filename": "tools/clang-format_unittest.py",
         "patchSetId": 1
