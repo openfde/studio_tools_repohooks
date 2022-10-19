@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fc1be08f_674a8c9c",
+        "filename": "tools/google-java-format.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1944372
+      },
+      "writtenOn": "2022-10-19T20:45:20Z",
+      "side": 1,
+      "message": "not sure why the pylint caught these when I tried to upload, but I figured disabling the import errors made sense given the comment above",
+      "range": {
+        "startLine": 37,
+        "startChar": 0,
+        "endLine": 38,
+        "endChar": 46
+      },
+      "revId": "ce948c89b1eb44bb26b593f95f25019a2adacf82",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
