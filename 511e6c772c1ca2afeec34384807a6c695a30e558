@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d97213e7_4b516265",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1944372
+      },
+      "writtenOn": "2022-10-20T21:28:49Z",
+      "side": 1,
+      "message": "Adding the file owner for review",
+      "revId": "511e6c772c1ca2afeec34384807a6c695a30e558",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
