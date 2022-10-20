@@ -1023,13 +1023,15 @@ def check_aidl_format(project, commit, _desc, diff, options=None):
     if not filtered:
         return None
     aidl_format = options.tool_path('aidl-format')
+    env={'CLANG_FORMAT_PATH': options.tool_path('clang-format')}
     cmd = [aidl_format, '-d'] + options.args((), filtered)
     ret = []
     for d in filtered:
         data = rh.git.get_file_content(commit, d.file)
-        result = _run(cmd, input=data)
+        result = _run(cmd, input=data, env=env)
         if result.stdout:
-            fixup_func = _fixup_func_caller([aidl_format, '-w', d.file])
+            fixup_func = _fixup_func_caller([aidl_format, '-w', d.file],
+                                            env=env)
             ret.append(rh.results.HookResult(
                 'aidl-format', project, commit, error=result.stdout,
                 files=(d.file,), fixup_func=fixup_func))
