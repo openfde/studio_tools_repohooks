@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f7974d8b_ff238b46",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1944372
+      },
+      "writtenOn": "2022-10-25T21:24:09Z",
+      "side": 1,
+      "message": "requesting @ngeoffray@google.com for owners-override since the owner is OOO til mid-November",
+      "revId": "3f7deee5b180403bc01dc66d57c64eb570643213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
