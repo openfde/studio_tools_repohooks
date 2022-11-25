@@ -1,5 +1,23 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "52e86510_df9439d1",
+        "filename": "rh/git.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 196,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-11-25T09:20:44Z",
+      "side": 1,
+      "message": "line doesn\u0027t pass linting -- it\u0027s too lone",
+      "revId": "90280f4fc2c1f3890b4b54ce7c13829d16e94e3b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
