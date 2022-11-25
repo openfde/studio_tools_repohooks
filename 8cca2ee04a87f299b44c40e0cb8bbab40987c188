@@ -1,5 +1,23 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "04c5154e_f73f0d08",
+        "filename": "tools/google-java-format.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-11-25T13:22:25Z",
+      "side": 1,
+      "message": "imports are supposed to be sorted (yes, the previous code was broken)\n\nalso, we don\u0027t import methods, we import modules (yes, the previous code was broken)",
+      "revId": "8cca2ee04a87f299b44c40e0cb8bbab40987c188",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
