@@ -1,6 +1,46 @@
 {
   "comments": [
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "b7601b8f_c5bc7878",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-11-25T04:41:24Z",
+      "side": 1,
+      "message": "\"relying\"",
+      "range": {
+        "startLine": 9,
+        "startChar": 62,
+        "endLine": 9,
+        "endChar": 66
+      },
+      "revId": "139ce5829c5cb3b8ff4acb46792c87b4d81bd953",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "59f5f4e9_3b95e437",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-11-25T04:41:24Z",
+      "side": 1,
+      "message": "you say \"new environment variable\".  does that mean aidl-format doesn\u0027t understand the variable and you\u0027re adding support to it ?  or that it already supports it, but you\u0027re adding the logic to repohooks ?\n\nif it\u0027s the former (aidl-format doesn\u0027t check such a variable today), then i don\u0027t think using env vars is the right approach.  make it into a command line option like `--clang-format` so we can set that when running aidl-format.\n\nusing an env var also makes the fixup function more painful, while a command line option is a non-issue.",
+      "revId": "139ce5829c5cb3b8ff4acb46792c87b4d81bd953",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "c34e420d_8c915b9a",
@@ -31,6 +71,75 @@
       "writtenOn": "2022-11-25T01:02:12Z",
       "side": 1,
       "message": "Hi Mike, \n\nThis CL is over 1 month old. Could you review?",
+      "revId": "139ce5829c5cb3b8ff4acb46792c87b4d81bd953",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "50ebef8e_f2097328",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-11-25T04:41:24Z",
+      "side": 1,
+      "message": "i\u0027ve been OOO for longer than that, so doesn\u0027t sound surprising to me",
+      "parentUuid": "803e629b_5192eab4",
+      "revId": "139ce5829c5cb3b8ff4acb46792c87b4d81bd953",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "743d841c_be100a3d",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1026,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-11-25T04:41:24Z",
+      "side": 1,
+      "message": "bad style: missing spaces around `\u003d`",
+      "revId": "139ce5829c5cb3b8ff4acb46792c87b4d81bd953",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "606b1541_a2181080",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1031,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-11-25T04:41:24Z",
+      "side": 1,
+      "message": "this needs to be extra_env because you only want to add a variable, not replace the entire environment",
+      "revId": "139ce5829c5cb3b8ff4acb46792c87b4d81bd953",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "08cb9c03_ccc53df6",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1034,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-11-25T04:41:24Z",
+      "side": 1,
+      "message": "same here",
       "revId": "139ce5829c5cb3b8ff4acb46792c87b4d81bd953",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
