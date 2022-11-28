@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "b3e1811a_a33cdcdd",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-11-28T06:09:47Z",
+      "side": 1,
+      "message": "this lines are much too long.  please wrap at normal lengths.",
+      "revId": "3f7deee5b180403bc01dc66d57c64eb570643213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "f7974d8b_ff238b46",
@@ -14,6 +31,199 @@
       "writtenOn": "2022-10-25T21:24:09Z",
       "side": 1,
       "message": "requesting @ngeoffray@google.com for owners-override since the owner is OOO til mid-November",
+      "revId": "3f7deee5b180403bc01dc66d57c64eb570643213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "10e7a72e_380ebad8",
+        "filename": "tools/google-java-format.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-11-28T06:09:47Z",
+      "side": 1,
+      "message": "afaict, there\u0027s no need to rename this from `cmd` to `format_cmd`.  please avoid mixing style \u0026 functional changes in a single commit.  doing so has added a lot of noise in this CL.",
+      "revId": "3f7deee5b180403bc01dc66d57c64eb570643213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8742f79e_a1973de6",
+        "filename": "tools/google-java-format.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-11-28T06:09:47Z",
+      "side": 1,
+      "message": "never use tabs in Python indentation",
+      "revId": "3f7deee5b180403bc01dc66d57c64eb570643213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "58a9206f_7fa96ff1",
+        "filename": "tools/google-java-format.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 91,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-11-28T06:09:47Z",
+      "side": 1,
+      "message": "just call it `result` as there\u0027s no other result in this context",
+      "revId": "3f7deee5b180403bc01dc66d57c64eb570643213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9fdb33e9_3e6cc60b",
+        "filename": "tools/google-java-format.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 94,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-11-28T06:09:47Z",
+      "side": 1,
+      "message": "does this actually work ?  `rh.utils.run` defaults to `check\u003dTrue` which means failures throw exceptions when returncode!\u003d0.  so this code path never executes.",
+      "revId": "3f7deee5b180403bc01dc66d57c64eb570643213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "72094ab3_975b77b5",
+        "filename": "tools/google-java-format.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 95,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-11-28T06:09:47Z",
+      "side": 1,
+      "message": "this codebase uses single quotes, not double quotes",
+      "revId": "3f7deee5b180403bc01dc66d57c64eb570643213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "929099b6_b68fbc84",
+        "filename": "tools/google-java-format.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-11-28T06:09:47Z",
+      "side": 1,
+      "message": "comments are full sentences which means `Print` and period at the end",
+      "revId": "3f7deee5b180403bc01dc66d57c64eb570643213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e0f7ba01_51ec0722",
+        "filename": "tools/google-java-format.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 99,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-11-28T06:09:47Z",
+      "side": 1,
+      "message": "never format argvs yourself ... we have `rh.shell.cmd_to_str` for this",
+      "revId": "3f7deee5b180403bc01dc66d57c64eb570643213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "edcbc924_3010e226",
+        "filename": "tools/google-java-format.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 102,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-11-28T06:09:47Z",
+      "side": 1,
+      "message": "just output it in a block rather than prefixing it",
+      "range": {
+        "startLine": 101,
+        "startChar": 0,
+        "endLine": 102,
+        "endChar": 48
+      },
+      "revId": "3f7deee5b180403bc01dc66d57c64eb570643213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bd88cf67_7318022c",
+        "filename": "tools/google-java-format.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 106,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-11-28T06:09:47Z",
+      "side": 1,
+      "message": "put blank lines before this to help break up chunks of logic",
+      "revId": "3f7deee5b180403bc01dc66d57c64eb570643213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9c60c3c2_f5f76614",
+        "filename": "tools/google-java-format.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 114,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-11-28T06:09:47Z",
+      "side": 1,
+      "message": "error messages should be sent to stderr, not stdout",
+      "revId": "3f7deee5b180403bc01dc66d57c64eb570643213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9dbcb7fb_05c880a0",
+        "filename": "tools/google-java-format.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 118,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-11-28T06:09:47Z",
+      "side": 1,
+      "message": "keep the blank line above this",
       "revId": "3f7deee5b180403bc01dc66d57c64eb570643213",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
