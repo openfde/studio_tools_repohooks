@@ -105,6 +105,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "0136ddad_a0c65de5",
+        "filename": "tools/google-java-format.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 94,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2022-12-10T00:53:54Z",
+      "side": 1,
+      "message": "since, afaict, this CL doesn\u0027t work, i\u0027ll roll it back if there isn\u0027t interest in fixing its issues",
+      "parentUuid": "9fdb33e9_3e6cc60b",
+      "revId": "3f7deee5b180403bc01dc66d57c64eb570643213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "72094ab3_975b77b5",
         "filename": "tools/google-java-format.py",
         "patchSetId": 2
