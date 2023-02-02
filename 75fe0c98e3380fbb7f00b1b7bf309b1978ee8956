@@ -33,6 +33,24 @@
       "message": "Hi Mike, please approve this.",
       "revId": "75fe0c98e3380fbb7f00b1b7bf309b1978ee8956",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c8c64331_94e70a12",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2023-02-02T05:42:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "68839cf5_e5068ab3",
+      "revId": "75fe0c98e3380fbb7f00b1b7bf309b1978ee8956",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
