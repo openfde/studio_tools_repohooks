@@ -44,11 +44,6 @@ def get_parser():
                         help='Fix any formatting errors automatically.')
     parser.add_argument('--commit', type=str, default='HEAD',
                         help='Specify the commit to validate.')
-    # While the formatter defaults to sorting imports, in the Android codebase,
-    # the standard import order doesn't match the formatter's, so flip the
-    # default to not sort imports, while letting callers override as desired.
-    parser.add_argument('--sort-imports', action='store_true',
-                        help='If true, imports will be sorted.')
     parser.add_argument('files', nargs='*',
                         help='If specified, only consider differences in '
                              'these files.')
@@ -85,8 +80,6 @@ def main(argv):
     ]
     if opts.fix:
         format_cmd.extend(['-i'])
-    if not opts.sort_imports:
-        format_cmd.extend(['--skip-sorting-imports'])
 
     format_cmd_result = rh.utils.run(
     	format_cmd, input=diff, capture_output=True)
