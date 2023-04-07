@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ffe9ddfd_46f08188",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 2001322
+      },
+      "writtenOn": "2023-04-07T19:05:13Z",
+      "side": 1,
+      "message": "This functionality would be useful for my team so I have restored this CL and made the changes requested.",
+      "revId": "d3e5ee5f1d853e4d36853899c573a8136c2c50d2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
