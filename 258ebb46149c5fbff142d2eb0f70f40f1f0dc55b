@@ -299,6 +299,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "baaf0542_eddb0217",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 559,
+      "author": {
+        "id": 2001322
+      },
+      "writtenOn": "2023-04-11T14:32:08Z",
+      "side": 1,
+      "message": "Good call, done!",
+      "parentUuid": "7c51f5b5_fa326262",
+      "revId": "258ebb46149c5fbff142d2eb0f70f40f1f0dc55b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0fccefd0_4c2d8572",

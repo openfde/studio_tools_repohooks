@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "246ab5b6_351646b4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 2001322
+      },
+      "writtenOn": "2023-04-11T14:32:08Z",
+      "side": 1,
+      "message": "Thanks for the review Mike!",
+      "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "138822dc_ea24283b",
@@ -14,6 +31,24 @@
       "writtenOn": "2023-04-11T05:02:35Z",
       "side": 1,
       "message": "keep it sorted",
+      "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "74251069_ce25c605",
+        "filename": "README.md",
+        "patchSetId": 4
+      },
+      "lineNbr": 208,
+      "author": {
+        "id": 2001322
+      },
+      "writtenOn": "2023-04-11T14:32:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "138822dc_ea24283b",
       "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -37,6 +72,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "84801d80_dc2335ae",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 1056,
+      "author": {
+        "id": 2001322
+      },
+      "writtenOn": "2023-04-11T14:32:08Z",
+      "side": 1,
+      "message": "Are you asking me to fill in the `Args`, `Returns` and `Raises` section of the docstring even though no other function in this file does that?",
+      "parentUuid": "cec747f1_10879d93",
+      "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "ffe21dcd_906a5f59",
         "filename": "rh/hooks.py",
         "patchSetId": 4
@@ -48,6 +101,24 @@
       "writtenOn": "2023-04-11T05:02:35Z",
       "side": 1,
       "message": "bulletpoints inconsistently end with periods",
+      "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ad31c47c_d222772b",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 1058,
+      "author": {
+        "id": 2001322
+      },
+      "writtenOn": "2023-04-11T14:32:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ffe21dcd_906a5f59",
       "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -71,6 +142,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "c7fd02d8_5f7fbe48",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 1059,
+      "author": {
+        "id": 2001322
+      },
+      "writtenOn": "2023-04-11T14:32:08Z",
+      "side": 1,
+      "message": "I\u0027m not as convinced that text files that begin with newlines should be flagged by this hook. So for now I decided to leave that out. We can add it in later if we want.",
+      "parentUuid": "e4a49d47_391749c2",
+      "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "272404ed_8aa0a35c",
         "filename": "rh/hooks.py",
         "patchSetId": 4
@@ -82,6 +171,24 @@
       "writtenOn": "2023-04-11T05:02:35Z",
       "side": 1,
       "message": "use _filter_diff instead of doing the matching yourself",
+      "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cbdbe0ba_e84b7c97",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 1063,
+      "author": {
+        "id": 2001322
+      },
+      "writtenOn": "2023-04-11T14:32:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "272404ed_8aa0a35c",
       "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -99,6 +206,24 @@
       "writtenOn": "2023-04-11T05:02:35Z",
       "side": 1,
       "message": "don\u0027t use inline contents",
+      "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f5b99536_37c21d32",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 1064,
+      "author": {
+        "id": 2001322
+      },
+      "writtenOn": "2023-04-11T14:32:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a0d2a4b3_3907b816",
       "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -122,6 +247,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "414b384b_8c723bc6",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 1067,
+      "author": {
+        "id": 2001322
+      },
+      "writtenOn": "2023-04-11T14:32:08Z",
+      "side": 1,
+      "message": "This is a pretty common heuristic to detect binary files. For example, this is how git detects binary files.\n\nhttps://github.com/git/git/blob/f285f68a132109c234d93490671c00218066ace9/xdiff-interface.c#L194\n\n\u003e feels messy, but preferable to enforcing on file types we don\u0027t care about ?\n\nIt\u0027s not perfect, but that was my thought as well. If we don\u0027t filter out binary files they are for sure going to get flagged.",
+      "parentUuid": "f22569a5_54451691",
+      "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "32dfb7e8_8a202382",
         "filename": "rh/hooks.py",
         "patchSetId": 4
@@ -133,6 +276,24 @@
       "writtenOn": "2023-04-11T05:02:35Z",
       "side": 1,
       "message": "this comment doesn\u0027t match reality.  `\u0027\\n\\n\\n\u0027.splitlines()` produces `[\u0027\u0027, \u0027\u0027, \u0027\u0027]` which fails `not lines` checking.",
+      "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b9e66075_9023b71f",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 1072,
+      "author": {
+        "id": 2001322
+      },
+      "writtenOn": "2023-04-11T14:32:08Z",
+      "side": 1,
+      "message": "My (incorrect) assumpetion on how splitlines works was wrong. I didn\u0027t realize it would output empty string for `\u0027\\n\\n\u0027`. Thanks!",
+      "parentUuid": "32dfb7e8_8a202382",
       "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -154,6 +315,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e262ee21_2974d20e",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 1074,
+      "author": {
+        "id": 2001322
+      },
+      "writtenOn": "2023-04-11T14:32:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "59b5dadd_0f6ed262",
+      "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "59a05f6b_e8930744",
@@ -167,6 +346,24 @@
       "writtenOn": "2023-04-11T05:02:35Z",
       "side": 1,
       "message": "use f-strings in new code",
+      "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d12e29dc_3e0f0dad",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 1079,
+      "author": {
+        "id": 2001322
+      },
+      "writtenOn": "2023-04-11T14:32:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "59a05f6b_e8930744",
       "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -188,6 +385,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b133bdec_bda08a9b",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 1086,
+      "author": {
+        "id": 2001322
+      },
+      "writtenOn": "2023-04-11T14:32:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a49f4543_40efe894",
+      "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f1b6f92e_c433a881",
@@ -201,6 +416,24 @@
       "writtenOn": "2023-04-11T05:02:35Z",
       "side": 1,
       "message": "docstring is too specific",
+      "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "28b669b8_35ee9628",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 1094,
+      "author": {
+        "id": 2001322
+      },
+      "writtenOn": "2023-04-11T14:32:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f1b6f92e_c433a881",
       "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -224,6 +457,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "f7fc5cc3_bad7798b",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 1097,
+      "author": {
+        "id": 2001322
+      },
+      "writtenOn": "2023-04-11T14:32:08Z",
+      "side": 1,
+      "message": "I removed the use of `yield` and just used as `ret` array like the rest of the functions in this file. Is that what you were referring too by \"bad python style\" or did you have something else in mind?",
+      "parentUuid": "d012ee68_3e4ff806",
+      "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "9a6c6493_4f856026",
         "filename": "rh/hooks_unittest.py",
         "patchSetId": 4
@@ -235,6 +486,24 @@
       "writtenOn": "2023-04-11T05:02:35Z",
       "side": 1,
       "message": "line is too long",
+      "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a71c3d02_c1893c1f",
+        "filename": "rh/hooks_unittest.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 933,
+      "author": {
+        "id": 2001322
+      },
+      "writtenOn": "2023-04-11T14:32:08Z",
+      "side": 1,
+      "message": "I tried running pylint this time on the changed files to enforce these style guidelines!",
+      "parentUuid": "9a6c6493_4f856026",
       "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
