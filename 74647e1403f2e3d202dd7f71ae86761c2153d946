@@ -1,0 +1,242 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "138822dc_ea24283b",
+        "filename": "README.md",
+        "patchSetId": 4
+      },
+      "lineNbr": 208,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-04-11T05:02:35Z",
+      "side": 1,
+      "message": "keep it sorted",
+      "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cec747f1_10879d93",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 1056,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-04-11T05:02:35Z",
+      "side": 1,
+      "message": "docstring does not follow standards.  see this file for many examples, or the docs:\nhttps://chromium.googlesource.com/chromiumos/docs/+/HEAD/styleguide/python.md#Describing-arguments-in-docstrings",
+      "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ffe21dcd_906a5f59",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 1058,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-04-11T05:02:35Z",
+      "side": 1,
+      "message": "bulletpoints inconsistently end with periods",
+      "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e4a49d47_391749c2",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 1059,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-04-11T05:02:35Z",
+      "side": 1,
+      "message": "what about file begins with newlines ?",
+      "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "272404ed_8aa0a35c",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 1063,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-04-11T05:02:35Z",
+      "side": 1,
+      "message": "use _filter_diff instead of doing the matching yourself",
+      "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a0d2a4b3_3907b816",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 1064,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-04-11T05:02:35Z",
+      "side": 1,
+      "message": "don\u0027t use inline contents",
+      "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f22569a5_54451691",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 1067,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-04-11T05:02:35Z",
+      "side": 1,
+      "message": "this feels a little over eager.  i wonder if we should only match known file extensions ?  feels messy, but preferable to enforcing on file types we don\u0027t care about ?",
+      "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "32dfb7e8_8a202382",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 1072,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-04-11T05:02:35Z",
+      "side": 1,
+      "message": "this comment doesn\u0027t match reality.  `\u0027\\n\\n\\n\u0027.splitlines()` produces `[\u0027\u0027, \u0027\u0027, \u0027\u0027]` which fails `not lines` checking.",
+      "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "59b5dadd_0f6ed262",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 1074,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-04-11T05:02:35Z",
+      "side": 1,
+      "message": "comments are full sentences, and full sentences end in periods",
+      "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "59a05f6b_e8930744",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 1079,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-04-11T05:02:35Z",
+      "side": 1,
+      "message": "use f-strings in new code",
+      "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a49f4543_40efe894",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 1086,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-04-11T05:02:35Z",
+      "side": 1,
+      "message": "prefer blank line above this",
+      "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f1b6f92e_c433a881",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 1094,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-04-11T05:02:35Z",
+      "side": 1,
+      "message": "docstring is too specific",
+      "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d012ee68_3e4ff806",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 1097,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-04-11T05:02:35Z",
+      "side": 1,
+      "message": "this func has bad python style and doesn\u0027t match the rest of the codebase",
+      "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9a6c6493_4f856026",
+        "filename": "rh/hooks_unittest.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 933,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-04-11T05:02:35Z",
+      "side": 1,
+      "message": "line is too long",
+      "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
