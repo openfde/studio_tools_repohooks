@@ -265,6 +265,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "bf901234_a0f408cb",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 1067,
+      "author": {
+        "id": 2001322
+      },
+      "writtenOn": "2023-04-11T14:45:17Z",
+      "side": 1,
+      "message": "\u003e i wonder if we should only match known file extensions ?\n\nI think this should work as a better default than known file extensions. That feels like a maintenance problem I don\u0027t want to have. For example, ELF files generally have no extension, but so to documentation files such as README, COPYRIGHT, ...\n\nThis PIP seems to have a more robust check, I can update our checks to use this?\n\nhttps://github.com/audreyfeldroy/binaryornot/blob/master/binaryornot/helpers.py#L51",
+      "parentUuid": "414b384b_8c723bc6",
+      "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "32dfb7e8_8a202382",
         "filename": "rh/hooks.py",
         "patchSetId": 4
