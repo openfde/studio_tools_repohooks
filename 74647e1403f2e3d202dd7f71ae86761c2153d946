@@ -90,6 +90,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "7f982064_14cc7678",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 1056,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-04-12T21:30:56Z",
+      "side": 1,
+      "message": "the first line is always a single line.  the 2nd line, if it exists, is always blank.",
+      "parentUuid": "84801d80_dc2335ae",
+      "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "ffe21dcd_906a5f59",
         "filename": "rh/hooks.py",
         "patchSetId": 4
@@ -154,6 +172,24 @@
       "side": 1,
       "message": "I\u0027m not as convinced that text files that begin with newlines should be flagged by this hook. So for now I decided to leave that out. We can add it in later if we want.",
       "parentUuid": "e4a49d47_391749c2",
+      "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "24241ee2_2250bca3",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 1059,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-04-12T21:30:56Z",
+      "side": 1,
+      "message": "plain files that shouldn\u0027t have trailing whitespace shouldn\u0027t have leading whitespace.  there really isn\u0027t a situation where only one should apply.\n\nCrOS has had this policy forever and hasn\u0027t yet run into a problem.",
+      "parentUuid": "c7fd02d8_5f7fbe48",
       "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -277,6 +313,24 @@
       "side": 1,
       "message": "\u003e i wonder if we should only match known file extensions ?\n\nI think this should work as a better default than known file extensions. That feels like a maintenance problem I don\u0027t want to have. For example, ELF files generally have no extension, but so to documentation files such as README, COPYRIGHT, ...\n\nThis PIP seems to have a more robust check, I can update our checks to use this?\n\nhttps://github.com/audreyfeldroy/binaryornot/blob/master/binaryornot/helpers.py#L51",
       "parentUuid": "414b384b_8c723bc6",
+      "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cbcf305b_1976cf85",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 1067,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-04-12T21:30:56Z",
+      "side": 1,
+      "message": "i don\u0027t think ELF is a good example as those have extremely well defined \u0026 documented headers with magic constants/strings for detection\n\ni guess really it comes down to false positives.  atm, there is no escape short of disabling it completely.  we have this problem in general, it\u0027s just that other hooks have pretty good filters (largely based on extension), so it hasn\u0027t come up as much.",
+      "parentUuid": "bf901234_a0f408cb",
       "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -487,6 +541,24 @@
       "side": 1,
       "message": "I removed the use of `yield` and just used as `ret` array like the rest of the functions in this file. Is that what you were referring too by \"bad python style\" or did you have something else in mind?",
       "parentUuid": "d012ee68_3e4ff806",
+      "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8890ffb5_e83c2e6a",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 1097,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-04-12T21:30:56Z",
+      "side": 1,
+      "message": "yield is fine.  the indentation was wrong.",
+      "parentUuid": "f7fc5cc3_bad7798b",
       "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
