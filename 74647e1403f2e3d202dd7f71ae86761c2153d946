@@ -106,6 +106,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "785798f4_d273c7e3",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 1056,
+      "author": {
+        "id": 2001322
+      },
+      "writtenOn": "2023-04-13T17:15:44Z",
+      "side": 1,
+      "message": "Gotcha, that was already fixed!",
+      "parentUuid": "7f982064_14cc7678",
+      "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ffe21dcd_906a5f59",
@@ -190,6 +208,24 @@
       "side": 1,
       "message": "plain files that shouldn\u0027t have trailing whitespace shouldn\u0027t have leading whitespace.  there really isn\u0027t a situation where only one should apply.\n\nCrOS has had this policy forever and hasn\u0027t yet run into a problem.",
       "parentUuid": "c7fd02d8_5f7fbe48",
+      "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "710cc54f_ca9c5e2e",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 1059,
+      "author": {
+        "id": 2001322
+      },
+      "writtenOn": "2023-04-13T17:15:44Z",
+      "side": 1,
+      "message": "\u003e there really isn\u0027t a situation where only one should apply.\n\nI would say there isn\u0027t a situation that we can think of. There is no way we can enumerate all the ways developers use plain files.\n\nThat being said, since I can\u0027t think of a reason not to do it, I have added in the check.",
+      "parentUuid": "24241ee2_2250bca3",
       "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -337,6 +373,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "903360a6_0bc14a38",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 1067,
+      "author": {
+        "id": 2001322
+      },
+      "writtenOn": "2023-04-13T17:15:44Z",
+      "side": 1,
+      "message": "\u003e i guess really it comes down to false positives. atm, there is no escape short of disabling it\n\nMy vote would be to release this check as is and start to get some real world use cases. If this binary file check is not working well we can revisit a better design for it.\n\nMaybe we add `--include` and ``--exclude` args to the \"args\" for the whitespace hook.",
+      "parentUuid": "cbcf305b_1976cf85",
+      "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "32dfb7e8_8a202382",
         "filename": "rh/hooks.py",
         "patchSetId": 4
@@ -366,6 +420,24 @@
       "side": 1,
       "message": "My (incorrect) assumpetion on how splitlines works was wrong. I didn\u0027t realize it would output empty string for `\u0027\\n\\n\u0027`. Thanks!",
       "parentUuid": "32dfb7e8_8a202382",
+      "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d5734341_b51152a4",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 1072,
+      "author": {
+        "id": 2001322
+      },
+      "writtenOn": "2023-04-13T17:15:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b9e66075_9023b71f",
       "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -563,6 +635,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "323e2a05_c8d0ca9a",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 1097,
+      "author": {
+        "id": 2001322
+      },
+      "writtenOn": "2023-04-13T17:15:44Z",
+      "side": 1,
+      "message": "Gotcha, that should already be fixed as well.",
+      "parentUuid": "8890ffb5_e83c2e6a",
+      "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9a6c6493_4f856026",
@@ -594,6 +684,24 @@
       "side": 1,
       "message": "I tried running pylint this time on the changed files to enforce these style guidelines!",
       "parentUuid": "9a6c6493_4f856026",
+      "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ef274096_e0667938",
+        "filename": "rh/hooks_unittest.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 933,
+      "author": {
+        "id": 2001322
+      },
+      "writtenOn": "2023-04-13T17:15:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a71c3d02_c1893c1f",
       "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
