@@ -82,14 +82,22 @@ def main(argv):
     diff_cmd.extend(['--'] + opts.files)
     diff = rh.utils.run(diff_cmd, capture_output=True).stdout
 
+<<<<<<< HEAD   (e2b086 Snap for 7413806 from 216334058f60313bb4603e54d9dfad688aad74)
     cmd = [opts.google_java_format_diff, '-p1', '--aosp']
+=======
+    cmd = [opts.google_java_format_diff, '-p1', '--aosp', '-b', format_path]
+>>>>>>> BRANCH (203262 Merge "Revert "Propagate google-java-format-diff.py's failur)
     if opts.fix:
         cmd.extend(['-i'])
     if not opts.sort_imports:
         cmd.extend(['--skip-sorting-imports'])
 
+<<<<<<< HEAD   (e2b086 Snap for 7413806 from 216334058f60313bb4603e54d9dfad688aad74)
     stdout = rh.utils.run(cmd, input=diff, capture_output=True,
                           extra_env=extra_env).stdout
+=======
+    stdout = rh.utils.run(cmd, input=diff, capture_output=True).stdout
+>>>>>>> BRANCH (203262 Merge "Revert "Propagate google-java-format-diff.py's failur)
     if stdout:
         print('One or more files in your commit have Java formatting errors.')
         print('You can run `%s --fix %s` to fix this' %
