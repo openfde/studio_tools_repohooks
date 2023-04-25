@@ -16,6 +16,40 @@
       "message": "Test locally. Works fine ✔",
       "revId": "3c4e1b2aeaff2a4627a459a72bb3dcb3aa663389",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "847081fd_6477bc4a",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 445,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-04-25T04:37:55Z",
+      "side": 1,
+      "message": "never join args yourself.  arguably this was already broken.  use shell.cmd_to_str to construct the display instead.",
+      "revId": "3c4e1b2aeaff2a4627a459a72bb3dcb3aa663389",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5526ad1c_5a1b71c8",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 447,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-04-25T04:37:55Z",
+      "side": 1,
+      "message": "this list is constructed twice -- once above in the error, and now here.  do it once instead.",
+      "revId": "3c4e1b2aeaff2a4627a459a72bb3dcb3aa663389",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
