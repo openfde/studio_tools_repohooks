@@ -35,6 +35,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "bc1a42c6_35445950",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 445,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2023-05-01T23:00:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "847081fd_6477bc4a",
+      "revId": "3c4e1b2aeaff2a4627a459a72bb3dcb3aa663389",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5526ad1c_5a1b71c8",
@@ -48,6 +66,24 @@
       "writtenOn": "2023-04-25T04:37:55Z",
       "side": 1,
       "message": "this list is constructed twice -- once above in the error, and now here.  do it once instead.",
+      "revId": "3c4e1b2aeaff2a4627a459a72bb3dcb3aa663389",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "248d8eb7_a66fe76f",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 447,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2023-05-01T23:00:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5526ad1c_5a1b71c8",
       "revId": "3c4e1b2aeaff2a4627a459a72bb3dcb3aa663389",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
