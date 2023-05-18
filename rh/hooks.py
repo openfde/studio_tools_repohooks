@@ -359,21 +359,24 @@ def check_bpfmt(project, commit, _desc, diff, options=None):
     bpfmt = options.tool_path('bpfmt')
     bpfmt_options = options.args((), filtered)
     cmd = [bpfmt, '-l'] + bpfmt_options
-    ret = []
+    files = []
     for d in filtered:
         data = rh.git.get_file_content(commit, d.file)
         result = _run(cmd, input=data)
         if result.stdout:
-            fixup_cmd = [bpfmt, '-w']
-            if '-s' in bpfmt_options:
-                fixup_cmd.append('-s')
-            fixup_cmd.append(os.path.join(project.dir, d.file))
-            ret.append(rh.results.HookResult(
-                'bpfmt', project, commit,
-                error=result.stdout,
-                files=(d.file,),
-                fixup_func=_fixup_func_caller(fixup_cmd)))
-    return ret
+            files.append(d.file)
+    if len(files) > 0:
+        paths = [os.path.join(project.dir, x) for x in files]
+        fixup_cmd = [bpfmt, '-w'] + bpfmt_options + paths
+        error = (
+            '\nBpfmt files in commit "' + commit + '" need formatting.\n' +
+            'To reformat the Blueprint files:\n' +
+            rh.shell.cmd_to_str(fixup_cmd)
+        )
+        fixup_func = _fixup_func_caller(fixup_cmd)
+        return [rh.results.HookResult('bpfmt', project, commit, error=error,
+                                      files=files, fixup_func=fixup_func)]
+    return None
 
 
 def check_checkpatch(project, commit, _desc, diff, options=None):
