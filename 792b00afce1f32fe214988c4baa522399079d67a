@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9bfe59e2_e5b4235c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2023-05-24T18:11:21Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "816fb273_c0df1da1",
+      "revId": "792b00afce1f32fe214988c4baa522399079d67a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "065d0fcb_1e1830a5",
@@ -37,6 +55,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "363502fd_cdab712f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2023-05-24T18:11:21Z",
+      "side": 1,
+      "message": "You right, this can be applied to other fixup func that are checking the file one by one. I think the full list of these are: `gofmt` | `rustfmt` | `json` | `aidl`\n\nBut that would require more work and I do not plan to do it now.\n\nLooking at the Cl you mention, there is no activity since 2019.\n\nI think it\u0027s reasonable to only fix bpfmt for now.\nI will eventually do the same stuff for rust in a few weeks/months and will try to do some common code for both if possible.\n\nWhat do you think ?",
+      "parentUuid": "065d0fcb_1e1830a5",
+      "revId": "792b00afce1f32fe214988c4baa522399079d67a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "05d514dd_e4a2864c",
         "filename": "rh/hooks.py",
         "patchSetId": 2
@@ -48,6 +84,24 @@
       "writtenOn": "2023-05-24T08:46:39Z",
       "side": 1,
       "message": "pythonic style is `if files:`",
+      "revId": "792b00afce1f32fe214988c4baa522399079d67a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "17e30dcf_bcf110ea",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 368,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2023-05-24T18:11:21Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "05d514dd_e4a2864c",
       "revId": "792b00afce1f32fe214988c4baa522399079d67a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
