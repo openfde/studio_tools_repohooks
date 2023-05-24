@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "816fb273_c0df1da1",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-05-24T08:46:39Z",
+      "side": 1,
+      "message": "we don\u0027t use `[TAG]` style, we use `tag:`",
+      "revId": "792b00afce1f32fe214988c4baa522399079d67a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "065d0fcb_1e1830a5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-05-24T08:46:39Z",
+      "side": 1,
+      "message": "this seems to be retreading territory discussed in https://r.android.com/295131.  see my last comments there.\n\nbasically, you\u0027re writing something specific to bpfmt that all fixup funcs could benefit from, and so we should fix it in a common way.",
+      "revId": "792b00afce1f32fe214988c4baa522399079d67a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "05d514dd_e4a2864c",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 368,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-05-24T08:46:39Z",
+      "side": 1,
+      "message": "pythonic style is `if files:`",
+      "revId": "792b00afce1f32fe214988c4baa522399079d67a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
