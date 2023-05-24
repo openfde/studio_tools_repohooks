@@ -73,6 +73,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "fef77b61_b3383b5e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-05-24T18:16:36Z",
+      "side": 1,
+      "message": "i\u0027m not interested in accepting more tech debt that we know needs to be cleaned up later.  this isn\u0027t really a situation of \"we\u0027re not sure the right way to do this\".  i grok that you might not have time or inclination to implement it, but that doesn\u0027t mean we have to accept the debt.\n\nthat other CL hasn\u0027t seen activity because other people also only want to do one-offs and not fundamentally fix the issue for everyone.",
+      "parentUuid": "363502fd_cdab712f",
+      "revId": "792b00afce1f32fe214988c4baa522399079d67a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "05d514dd_e4a2864c",
         "filename": "rh/hooks.py",
         "patchSetId": 2
