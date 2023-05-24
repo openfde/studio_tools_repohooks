@@ -343,6 +343,27 @@ def get_helper_path(tool):
     """Return the full path to the helper |tool|."""
     return os.path.join(TOOLS_DIR, tool)
 
+def _run_check_on_each_file(project, commit, fmt, filtered_files,
+        diff_cmd, fix_cmd):
+    files = []
+    for d in filtered_files:
+        data = rh.git.get_file_content(commit, d.file)
+        result = _run(diff_cmd, input=data)
+        if result.stdout:
+            files.append(d.file)
+    if files:
+        paths = [os.path.join(project.dir, x) for x in files]
+        fixup_cmd = fix_cmd + paths
+        error = (
+            '\nFiles in commit "' + commit + '" have formatting errors.\n' +
+            'You can run the following command to fix them:\n' +
+            rh.shell.cmd_to_str(fixup_cmd)
+        )
+        fixup_func = _fixup_func_caller(fixup_cmd)
+        return [rh.results.HookResult(fmt, project, commit, error=error,
+                                      files=files, fixup_func=fixup_func)]
+    return None
+
 
 def check_custom(project, commit, _desc, diff, options=None, **kwargs):
     """Run a custom hook."""
@@ -358,23 +379,10 @@ def check_bpfmt(project, commit, _desc, diff, options=None):
 
     bpfmt = options.tool_path('bpfmt')
     bpfmt_options = options.args((), filtered)
-    cmd = [bpfmt, '-l'] + bpfmt_options
-    ret = []
-    for d in filtered:
-        data = rh.git.get_file_content(commit, d.file)
-        result = _run(cmd, input=data)
-        if result.stdout:
-            fixup_cmd = [bpfmt, '-w']
-            if '-s' in bpfmt_options:
-                fixup_cmd.append('-s')
-            fixup_cmd.append(os.path.join(project.dir, d.file))
-            ret.append(rh.results.HookResult(
-                'bpfmt', project, commit,
-                error=result.stdout,
-                files=(d.file,),
-                fixup_func=_fixup_func_caller(fixup_cmd)))
-    return ret
-
+    diff_cmd = [bpfmt, '-l'] + bpfmt_options
+    fix_cmd = [bpfmt, '-w'] + bpfmt_options
+    return _run_check_on_each_file(project, commit, 'bpfmt', filtered,
+            diff_cmd, fix_cmd)
 
 def check_checkpatch(project, commit, _desc, diff, options=None):
     """Run |diff| through the kernel's checkpatch.pl tool."""
@@ -877,17 +885,10 @@ def check_gofmt(project, commit, _desc, diff, options=None):
         return None
 
     gofmt = options.tool_path('gofmt')
-    cmd = [gofmt, '-l'] + options.args((), filtered)
-    ret = []
-    for d in filtered:
-        data = rh.git.get_file_content(commit, d.file)
-        result = _run(cmd, input=data)
-        if result.stdout:
-            fixup_func = _fixup_func_caller([gofmt, '-w', d.file])
-            ret.append(rh.results.HookResult(
-                'gofmt', project, commit, error=result.stdout,
-                files=(d.file,), fixup_func=fixup_func))
-    return ret
+    diff_cmd = [gofmt, '-l'] + options.args((), filtered)
+    fix_cmd = [gofmt, '-w']
+    return _run_check_on_each_file(project, commit, 'gofmt', filtered,
+            diff_cmd, fix_cmd)
 
 
 def check_json(project, commit, _desc, diff, options=None):
@@ -947,27 +948,10 @@ def check_rustfmt(project, commit, _desc, diff, options=None):
         return None
 
     rustfmt = options.tool_path('rustfmt')
-    cmd = [rustfmt] + options.args((), filtered)
-    ret = []
-    for d in filtered:
-        data = rh.git.get_file_content(commit, d.file)
-        result = _run(cmd, input=data)
-        # If the parsing failed, stdout will contain enough details on the
-        # location of the error.
-        if result.returncode:
-            ret.append(rh.results.HookResult(
-                'rustfmt', project, commit, error=result.stdout,
-                files=(d.file,)))
-            continue
-        # TODO(b/164111102): rustfmt stable does not support --check on stdin.
-        # If no error is reported, compare stdin with stdout.
-        if data != result.stdout:
-            msg = ('To fix, please run: ' +
-                   rh.shell.cmd_to_str(cmd + [d.file]))
-            ret.append(rh.results.HookResult(
-                'rustfmt', project, commit, error=msg,
-                files=(d.file,)))
-    return ret
+    diff_cmd = [rustfmt, '--check'] + options.args((), filtered)
+    fix_cmd = [rustfmt]
+    return _run_check_on_each_file(project, commit, 'rustfmt', filtered,
+            diff_cmd, fix_cmd)
 
 
 def check_xmllint(project, commit, _desc, diff, options=None):
@@ -1039,18 +1023,9 @@ def check_aidl_format(project, commit, _desc, diff, options=None):
     clang_format = options.tool_path('clang-format')
     diff_cmd = [aidl_format, '-d', '--clang-format-path', clang_format] + \
             options.args((), filtered)
-    ret = []
-    for d in filtered:
-        data = rh.git.get_file_content(commit, d.file)
-        result = _run(diff_cmd, input=data)
-        if result.stdout:
-            fix_cmd = [aidl_format, '-w', '--clang-format-path', clang_format,
-                       d.file]
-            fixup_func = _fixup_func_caller(fix_cmd)
-            ret.append(rh.results.HookResult(
-                'aidl-format', project, commit, error=result.stdout,
-                files=(d.file,), fixup_func=fixup_func))
-    return ret
+    fix_cmd = [aidl_format, '-w', '--clang-format-path', clang_format]
+    return _run_check_on_each_file(project, commit, 'aidl-format', filtered,
+            diff_cmd, fix_cmd)
 
 
 # Hooks that projects can opt into.
