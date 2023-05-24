@@ -83,7 +83,7 @@ def main(argv):
     stdout = rh.utils.run(cmd, input=diff, capture_output=True).stdout
     if stdout:
         print('One or more files in your commit have Java formatting errors.')
-        print(f'You can run: {sys.argv[0]} --fix {rh.shell.cmd_to_str(argv)}')
+        print(f'You can run:\n{sys.argv[0]} --fix {rh.shell.cmd_to_str(argv)}')
         return 1
 
     return 0
