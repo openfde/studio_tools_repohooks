@@ -84,14 +84,13 @@ class CalledProcessError(subprocess.CalledProcessError):
     """
 
     def __init__(self, returncode, cmd, stdout=None, stderr=None, msg=None):
-        super().__init__(returncode, cmd, stdout)
-        # The parent class will set |output|, so delete it.
+        super().__init__(returncode, cmd, stdout, stderr=stderr)
+
+        # The parent class will set |output|, so delete it. If Python ever drops
+        # this output/stdout compat logic, we can drop this to match.
         del self.output
-        # TODO(vapier): When we're Python 3-only, delete this assignment as the
-        # parent handles it for us.
         self.stdout = stdout
-        # TODO(vapier): When we're Python 3-only, move stderr to the init above.
-        self.stderr = stderr
+
         self.msg = msg
 
     @property
