@@ -16,6 +16,23 @@
       "message": "it seems you didn\u0027t run the unittests, and skipped the repo upload failures ?  can you please fix this ?\n\n    FAIL: testTheTester (__main__.PlaceholderTests)\n    Make sure we have a test for every variable.\n    ----------------------------------------------------------------------\n    Traceback (most recent call last):\n      File \"/usr/local/src/android/aosp/tools/repohooks/./rh/hooks_unittest.py\", line 161, in testTheTester\n        self.assertIn(f\u0027test{var}\u0027, dir(self),\n    AssertionError: \u0027testREPO_PATH\u0027 not found in ...",
       "revId": "ffb3d1c1972a116e651a1da0ecc88155daecdfe4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1ac12e45_65687ac1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 2010397
+      },
+      "writtenOn": "2023-05-27T03:11:05Z",
+      "side": 1,
+      "message": "yes",
+      "revId": "ffb3d1c1972a116e651a1da0ecc88155daecdfe4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
