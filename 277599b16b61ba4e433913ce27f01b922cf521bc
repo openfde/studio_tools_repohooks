@@ -1,0 +1,129 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "61867e1a_dee2d1b9",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 345,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-05-30T15:20:45Z",
+      "side": 1,
+      "message": "2 blank lines",
+      "revId": "277599b16b61ba4e433913ce27f01b922cf521bc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "af3bd491_df89671e",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 346,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-05-30T15:20:45Z",
+      "side": 1,
+      "message": "all funcs need at least a one-line docstring",
+      "revId": "277599b16b61ba4e433913ce27f01b922cf521bc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "705b97f7_04f07316",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 347,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-05-30T15:20:45Z",
+      "side": 1,
+      "message": "indent is off",
+      "revId": "277599b16b61ba4e433913ce27f01b922cf521bc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "73549de1_7fd5b5b5",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 358,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-05-30T15:20:45Z",
+      "side": 1,
+      "message": "```suggestion\n            f\u0027\\nFiles in commit \"{commit}\" have formatting errors.\\n\u0027\n```",
+      "range": {
+        "startLine": 358,
+        "startChar": 75,
+        "endLine": 358,
+        "endChar": 76
+      },
+      "revId": "277599b16b61ba4e433913ce27f01b922cf521bc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ecc31d12_952e7cfa",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 385,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-05-30T15:20:45Z",
+      "side": 1,
+      "message": "indent is incorrect\n\ncomes up below many times",
+      "revId": "277599b16b61ba4e433913ce27f01b922cf521bc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5ff43bcd_996ed85e",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 386,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-05-30T15:20:45Z",
+      "side": 1,
+      "message": "2 blank lines",
+      "revId": "277599b16b61ba4e433913ce27f01b922cf521bc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4b1cb94e_fafc6902",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 452,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-05-30T15:20:45Z",
+      "side": 1,
+      "message": "this should get ported too",
+      "revId": "277599b16b61ba4e433913ce27f01b922cf521bc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
