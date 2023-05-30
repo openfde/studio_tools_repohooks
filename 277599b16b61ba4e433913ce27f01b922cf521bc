@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "02ff941d_534644ed",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 345,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2023-05-30T17:59:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "61867e1a_dee2d1b9",
+      "revId": "277599b16b61ba4e433913ce27f01b922cf521bc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "af3bd491_df89671e",
@@ -35,6 +53,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9e20a68f_f2de4a55",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 346,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2023-05-30T17:59:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "af3bd491_df89671e",
+      "revId": "277599b16b61ba4e433913ce27f01b922cf521bc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "705b97f7_04f07316",
@@ -48,6 +84,24 @@
       "writtenOn": "2023-05-30T15:20:45Z",
       "side": 1,
       "message": "indent is off",
+      "revId": "277599b16b61ba4e433913ce27f01b922cf521bc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8b2a3510_ef1fd08d",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 347,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2023-05-30T17:59:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "705b97f7_04f07316",
       "revId": "277599b16b61ba4e433913ce27f01b922cf521bc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -75,6 +129,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "bbb674ac_469467d5",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 358,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2023-05-30T17:59:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "73549de1_7fd5b5b5",
+      "range": {
+        "startLine": 358,
+        "startChar": 75,
+        "endLine": 358,
+        "endChar": 76
+      },
+      "revId": "277599b16b61ba4e433913ce27f01b922cf521bc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ecc31d12_952e7cfa",
@@ -88,6 +166,24 @@
       "writtenOn": "2023-05-30T15:20:45Z",
       "side": 1,
       "message": "indent is incorrect\n\ncomes up below many times",
+      "revId": "277599b16b61ba4e433913ce27f01b922cf521bc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e0b97249_5484f757",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 385,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2023-05-30T17:59:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ecc31d12_952e7cfa",
       "revId": "277599b16b61ba4e433913ce27f01b922cf521bc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -109,6 +205,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d2570cdf_9094e952",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 386,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2023-05-30T17:59:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5ff43bcd_996ed85e",
+      "revId": "277599b16b61ba4e433913ce27f01b922cf521bc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4b1cb94e_fafc6902",
@@ -122,6 +236,24 @@
       "writtenOn": "2023-05-30T15:20:45Z",
       "side": 1,
       "message": "this should get ported too",
+      "revId": "277599b16b61ba4e433913ce27f01b922cf521bc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fe9f65d6_4652fb2f",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 452,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2023-05-30T17:59:22Z",
+      "side": 1,
+      "message": "I didn\u0027t modify ktfmt because I don\u0027t understand why this fonction is doing:\n```\nHookOptions.expand_vars((\u0027${PREUPLOAD_FILES}\u0027,), filtered)\n```\n\n`filtered` is already a list of filtered files.\nShould this be done for every format ? for none ?\n\nAlso, it looks like ktfmt is taking all argument at once, while the other are taking it one by one which mean they need to be in a loop.\nDo you want `ktfmt` to be applied only one file at a time ?",
+      "parentUuid": "4b1cb94e_fafc6902",
       "revId": "277599b16b61ba4e433913ce27f01b922cf521bc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
