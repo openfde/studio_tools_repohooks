@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e33fbffc_e4ee60f7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-06-09T15:28:31Z",
+      "side": 1,
+      "message": "i\u0027ve posted a set of CLs that refactors \u0026 unifies the fixup UX, and will switch bpfmt over to displaying the diff for each failure rather than just listing the unformatted filenames (since we already have that with the FILES line)",
+      "revId": "66292e355412420edc06b4421b8a4335023fa31e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
