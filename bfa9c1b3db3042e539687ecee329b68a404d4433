@@ -22,6 +22,30 @@
       },
       "revId": "bfa9c1b3db3042e539687ecee329b68a404d4433",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6996f1b0_3ce51788",
+        "filename": "rh/terminal.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-06-09T12:38:14Z",
+      "side": 1,
+      "message": "it is both correct \u0026 portable.  if you want, i can quote the spec (ANSI iirc), but it\u0027ll take a little time to dig up.\n\nall unspecified arguments in a CSI sequence default to 0.  so `\\e[m` is equiv to `\\e[0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0m` (to infinity based on the spec iirc, but in practice based on how long before a terminal gives up waiting for an escape sequence to finish).",
+      "parentUuid": "61262b04_5e8b6d6a",
+      "range": {
+        "startLine": 45,
+        "startChar": 18,
+        "endLine": 45,
+        "endChar": 19
+      },
+      "revId": "bfa9c1b3db3042e539687ecee329b68a404d4433",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
