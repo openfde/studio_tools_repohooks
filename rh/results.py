@@ -16,7 +16,7 @@
 
 import os
 import sys
-from typing import List, Optional
+from typing import List, NamedTuple, Optional
 
 _path = os.path.realpath(__file__ + '/../..')
 if sys.path[0] != _path:
@@ -50,6 +50,7 @@ class HookResult(object):
         self.fixup_cmd = fixup_cmd
 
     def __bool__(self):
+        """Whether this result is an error."""
         return bool(self.error)
 
     def is_warning(self):
@@ -71,3 +72,26 @@ class HookCommandResult(HookResult):
 
     def is_warning(self):
         return self.result.returncode == 77
+
+
+class ProjectResults(NamedTuple):
+    """All hook results for a single project."""
+
+    project: str
+    workdir: str
+    results: List[HookResult] = []
+    internal_failure: bool = False
+
+    def add_results(self, results: Optional[List[HookResult]]) -> None:
+        """Add |results| to our results."""
+        if results:
+            self.results.extend(results)
+
+    @property
+    def fixups(self):
+        """Yield results that have a fixup available."""
+        yield from (x for x in self.results if x and x.fixup_cmd)
+
+    def __bool__(self):
+        """Whether there are any errors in this set of results."""
+        return self.internal_failure or any(self.results)
