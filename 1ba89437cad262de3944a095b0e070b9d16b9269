@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1008e226_8cb45a51",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2023-06-09T07:04:50Z",
+      "side": 1,
+      "message": "Thanks for that, it was sad to bypass the repo hook for uploading to repohook ^^",
+      "revId": "1ba89437cad262de3944a095b0e070b9d16b9269",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
