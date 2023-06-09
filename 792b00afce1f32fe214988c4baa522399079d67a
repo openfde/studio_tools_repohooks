@@ -145,6 +145,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "9fb435b3_67c8b18a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-06-09T03:18:34Z",
+      "side": 1,
+      "message": "let\u0027s wait until things settle to reeval where this CL ends up\n\ni\u0027m more letting you know that i haven\u0027t forgotten you, and the random CLs i\u0027m sending over do have a finish line that aligns with what you want",
+      "parentUuid": "77914ff2_fc07d77a",
+      "revId": "792b00afce1f32fe214988c4baa522399079d67a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "05d514dd_e4a2864c",
         "filename": "rh/hooks.py",
         "patchSetId": 2
