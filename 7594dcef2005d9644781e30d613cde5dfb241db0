@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "235e6225_bedbdfc0",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 434,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2023-06-09T17:51:55Z",
+      "side": 1,
+      "message": "Should this type of error be created in the HookResult ?",
+      "range": {
+        "startLine": 430,
+        "startChar": 8,
+        "endLine": 434,
+        "endChar": 9
+      },
+      "revId": "7594dcef2005d9644781e30d613cde5dfb241db0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e72baef0_0bdf5959",
+        "filename": "rh/results.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2023-06-09T17:51:55Z",
+      "side": 1,
+      "message": "I am not native english speaker but this sound weird.\nWdyt about:\n```\nfixup_cmd: A command that can automatically fix errors found in the hook\u0027s execution.\nIf the hook does not support automatically fixing errors, this can be set to None.\n```",
+      "range": {
+        "startLine": 41,
+        "startChar": 10,
+        "endLine": 43,
+        "endChar": 28
+      },
+      "revId": "7594dcef2005d9644781e30d613cde5dfb241db0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
