@@ -64,6 +64,7 @@ class Output(object):
     PASSED = COLOR.color(COLOR.GREEN, 'PASSED')
     FAILED = COLOR.color(COLOR.RED, 'FAILED')
     WARNING = COLOR.color(COLOR.YELLOW, 'WARNING')
+    FIXUP = COLOR.color(COLOR.MAGENTA, 'FIXUP')
 
     # How long a hook is allowed to run before we warn that it is "too slow".
     _SLOW_HOOK_DURATION = datetime.timedelta(seconds=30)
@@ -174,6 +175,17 @@ class Output(object):
         rh.terminal.print_status_line(status_line, print_newline=True)
         print(error, file=sys.stderr)
         self.success = False
+
+    def show_fixups(self, results: rh.results.ProjectResults) -> None:
+        """Display summary of possible fixups."""
+        for result in results.fixups:
+            cmd = result.fixup_cmd + list(result.files)
+            for line in (
+                f'[{self.FIXUP}] {result.hook} has automated fixups available',
+                f'  cd {rh.shell.quote(results.workdir)} && \\',
+                f'    {rh.shell.cmd_to_str(cmd)}',
+            ):
+                rh.terminal.print_status_line(line, print_newline=True)
 
     def finish(self):
         """Print summary for all the hooks."""
@@ -394,6 +406,8 @@ def _run_project_hooks_in_cwd(
                 output.hook_finish(hook, duration)
 
     _attempt_fixes(ret, commit_list)
+    if ret:
+        output.show_fixups(ret)
 
     return ret
 
