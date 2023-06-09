@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "61262b04_5e8b6d6a",
+        "filename": "rh/terminal.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2023-06-09T07:09:03Z",
+      "side": 1,
+      "message": "I always used and encounter this with a 0.\nI tested it and it is true it worked on my terminal. Are you sure it it portable ?",
+      "range": {
+        "startLine": 45,
+        "startChar": 18,
+        "endLine": 45,
+        "endChar": 19
+      },
+      "revId": "bfa9c1b3db3042e539687ecee329b68a404d4433",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
