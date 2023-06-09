@@ -163,6 +163,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "b75482b0_26192042",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2023-06-09T06:57:43Z",
+      "side": 1,
+      "message": "Thank for the heads up I was starting to gave up.\n\nI am not sure I understand how you are dealing with contribution but you know your area better.",
+      "parentUuid": "9fb435b3_67c8b18a",
+      "revId": "792b00afce1f32fe214988c4baa522399079d67a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "05d514dd_e4a2864c",
         "filename": "rh/hooks.py",
         "patchSetId": 2
