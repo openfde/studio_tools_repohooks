@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ccf2ce82_2da2a6dd",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 434,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-06-09T19:18:20Z",
+      "side": 1,
+      "message": "i have a followup CL that rewrites ktfmt specifically.  i\u0027m keeping the CLs a bit logically independent to avoid creep and make it easier to review, and in case something goes wrong, easier to figure out where/revert.",
+      "parentUuid": "235e6225_bedbdfc0",
+      "range": {
+        "startLine": 430,
+        "startChar": 8,
+        "endLine": 434,
+        "endChar": 9
+      },
+      "revId": "7594dcef2005d9644781e30d613cde5dfb241db0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e72baef0_0bdf5959",
@@ -37,6 +61,30 @@
       "writtenOn": "2023-06-09T17:51:55Z",
       "side": 1,
       "message": "I am not native english speaker but this sound weird.\nWdyt about:\n```\nfixup_cmd: A command that can automatically fix errors found in the hook\u0027s execution.\nIf the hook does not support automatically fixing errors, this can be set to None.\n```",
+      "range": {
+        "startLine": 41,
+        "startChar": 10,
+        "endLine": 43,
+        "endChar": 28
+      },
+      "revId": "7594dcef2005d9644781e30d613cde5dfb241db0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "248f720a_78576b17",
+        "filename": "rh/results.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-06-09T19:18:20Z",
+      "side": 1,
+      "message": "yes, the grammar is bad.  i rewrote this CL/logic a few times as i tried out different approaches, and looks like i left it broken in the final pass.",
+      "parentUuid": "e72baef0_0bdf5959",
       "range": {
         "startLine": 41,
         "startChar": 10,
