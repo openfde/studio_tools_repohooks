@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "14b1c22f_9b6412b3",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 430,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-06-10T01:37:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ee8487d2_287cde85",
+      "range": {
+        "startLine": 430,
+        "startChar": 45,
+        "endLine": 430,
+        "endChar": 46
+      },
+      "revId": "4f7ff41931676f9de99a5f3a63504ca5d4267e18",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3a743018_247ce3c8",
@@ -37,6 +61,30 @@
       "writtenOn": "2023-06-09T23:45:06Z",
       "side": 1,
       "message": "This will displays all the files and not only the files that are not correctly formatted",
+      "range": {
+        "startLine": 431,
+        "startChar": 11,
+        "endLine": 431,
+        "endChar": 44
+      },
+      "revId": "4f7ff41931676f9de99a5f3a63504ca5d4267e18",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c686b697_bfd0aacf",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 431,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-06-10T01:37:27Z",
+      "side": 1,
+      "message": "this is true, but this is not a regression, this is how the ktfmt hook is already behaving.  this hook needs some more love in general before this can be addressed.  i\u0027ll keep this CL focused on moving to the common fixup framework and not fixing all of its problems in one go.",
+      "parentUuid": "3a743018_247ce3c8",
       "range": {
         "startLine": 431,
         "startChar": 11,
