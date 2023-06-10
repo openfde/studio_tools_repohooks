@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "064c0d82_82a09c11",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2023-06-10T19:04:12Z",
+      "side": 1,
+      "message": "I tried to test this by doing a repo upload then a Ctrl+c and got the message\n`aborted by user` instead.\n\nAm I missing something ?",
+      "revId": "ceef73343083e44e94081079fb1a8ea69c1c8e35",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
