@@ -34,6 +34,24 @@
       "parentUuid": "064c0d82_82a09c11",
       "revId": "ceef73343083e44e94081079fb1a8ea69c1c8e35",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5e4694ae_2828135e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-06-10T23:30:29Z",
+      "side": 1,
+      "message": "this check only works when you run `../repohooks/pre-upload.py` directly.  it isn\u0027t use when you `repo upload`.",
+      "parentUuid": "270df08e_7c4d9e74",
+      "revId": "ceef73343083e44e94081079fb1a8ea69c1c8e35",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
