@@ -37,6 +37,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "90af9680_13423c8f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1881539
+      },
+      "writtenOn": "2023-06-15T17:25:06Z",
+      "side": 1,
+      "message": "Interesting, for me `Fix` is allowed globally in Android go/commit-change#footers-and-machine-parsable-text (Also it seems that I forgot `Fixes:`).\n\nI\u0027m fine doing a separate hook for it, or even a config option, but I think it would be a better default to accept `Fix` and `Fixes` by default.",
+      "parentUuid": "c8cf1421_fc345793",
+      "revId": "40ad2ea447b2582dab728d829939694dd0d938bb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "0bc70715_6a7e8755",
         "filename": "rh/hooks.py",
         "patchSetId": 2
@@ -48,6 +66,24 @@
       "writtenOn": "2023-06-15T16:27:35Z",
       "side": 1,
       "message": "it should consistently use \"Bug\" \u0026 \"Fix\" in messages",
+      "revId": "40ad2ea447b2582dab728d829939694dd0d938bb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3acfd906_f19067bc",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 441,
+      "author": {
+        "id": 1881539
+      },
+      "writtenOn": "2023-06-15T17:25:06Z",
+      "side": 1,
+      "message": "I wasn\u0027t sure about that, seeing that I forgot `Fixes` as well do we want to say `Bug`, `Fix` \u0026 `Fixes` or this is too much ?",
+      "parentUuid": "0bc70715_6a7e8755",
       "revId": "40ad2ea447b2582dab728d829939694dd0d938bb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
