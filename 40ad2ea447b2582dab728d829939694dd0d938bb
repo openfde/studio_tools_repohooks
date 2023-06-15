@@ -55,6 +55,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "b6fd9ee0_1fce33fe",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-06-15T17:28:10Z",
+      "side": 1,
+      "message": "i\u0027d be fine with an option.  something like `--tag-format\u003dBug|Fix|Fixes` with the default being `Bug`.\n\ni\u0027m on the fence about changing.  repohooks is used beyond Android, so i avoid making Android-specific changes in here.",
+      "parentUuid": "90af9680_13423c8f",
+      "revId": "40ad2ea447b2582dab728d829939694dd0d938bb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "0bc70715_6a7e8755",
         "filename": "rh/hooks.py",
         "patchSetId": 2
