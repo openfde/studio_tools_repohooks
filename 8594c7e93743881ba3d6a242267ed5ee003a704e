@@ -46,6 +46,30 @@
       },
       "revId": "8594c7e93743881ba3d6a242267ed5ee003a704e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a9a47980_f5e116d1",
+        "filename": "rh/results.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-06-15T19:21:21Z",
+      "side": 1,
+      "message": "i added some more docstrings \u0026 comments in the file.  lemme know if that helps.",
+      "parentUuid": "bf9dfa7a_8666cb50",
+      "range": {
+        "startLine": 96,
+        "startChar": 8,
+        "endLine": 97,
+        "endChar": 57
+      },
+      "revId": "8594c7e93743881ba3d6a242267ed5ee003a704e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
