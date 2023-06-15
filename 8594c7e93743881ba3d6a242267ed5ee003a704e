@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "834d56c3_ebdbe783",
+        "filename": "rh/results.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1099348
+      },
+      "writtenOn": "2023-06-15T17:06:52Z",
+      "side": 1,
+      "message": "the comment says this is checking for internal_failures ... but it looks like you are also looking for results - i am wondering if results should perhaps be renamed to something closer to findings?",
+      "range": {
+        "startLine": 96,
+        "startChar": 8,
+        "endLine": 97,
+        "endChar": 57
+      },
+      "revId": "8594c7e93743881ba3d6a242267ed5ee003a704e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
