@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "670a062c_86ff30f2",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-06-15T16:27:35Z",
+      "side": 1,
+      "message": "please scope like:\n\n`hooks: commit_msg_bug_field: allow Fix tag in place of Bug tag`",
+      "revId": "40ad2ea447b2582dab728d829939694dd0d938bb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c8cf1421_fc345793",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-06-15T16:27:35Z",
+      "side": 1,
+      "message": "this affects all projects that use this setting.  i don\u0027t know that they\u0027re globally allowing Fix in place of Bug.  prob better to split the setting by copying check_commit_msg_bug_field to check_commit_msg_bug_or_fix_field so projects can choose the style they want.",
+      "revId": "40ad2ea447b2582dab728d829939694dd0d938bb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0bc70715_6a7e8755",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 441,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-06-15T16:27:35Z",
+      "side": 1,
+      "message": "it should consistently use \"Bug\" \u0026 \"Fix\" in messages",
+      "revId": "40ad2ea447b2582dab728d829939694dd0d938bb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
