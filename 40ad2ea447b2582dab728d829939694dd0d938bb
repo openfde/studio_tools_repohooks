@@ -73,6 +73,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "671a90f9_be44b6b0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1881539
+      },
+      "writtenOn": "2023-06-15T18:29:34Z",
+      "side": 1,
+      "message": "Oh I wasn\u0027t aware it was used beyond Android, sg then, I\u0027ll make it an option !",
+      "parentUuid": "b6fd9ee0_1fce33fe",
+      "revId": "40ad2ea447b2582dab728d829939694dd0d938bb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "0bc70715_6a7e8755",
         "filename": "rh/hooks.py",
         "patchSetId": 2
