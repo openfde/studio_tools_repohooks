@@ -70,6 +70,30 @@
       },
       "revId": "8594c7e93743881ba3d6a242267ed5ee003a704e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "21dcaf7b_dc709e5d",
+        "filename": "rh/results.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1099348
+      },
+      "writtenOn": "2023-06-18T19:45:27Z",
+      "side": 1,
+      "message": "yes totally this helps.",
+      "parentUuid": "a9a47980_f5e116d1",
+      "range": {
+        "startLine": 96,
+        "startChar": 8,
+        "endLine": 97,
+        "endChar": 57
+      },
+      "revId": "8594c7e93743881ba3d6a242267ed5ee003a704e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
