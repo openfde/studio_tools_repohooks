@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "14a3d3fe_3a6b059d",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 350,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2023-06-22T19:58:51Z",
+      "side": 1,
+      "message": "Why not directly:\n`[bpfmt, \u0027-w\u0027] + bpfmt_options` ?",
+      "range": {
+        "startLine": 350,
+        "startChar": 0,
+        "endLine": 350,
+        "endChar": 29
+      },
+      "revId": "c59cf43b555de108984d2288c3f8c2d3ecda4b45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
