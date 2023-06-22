@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "05e20f34_f686401a",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-06-22T20:28:25Z",
+      "side": 1,
+      "message": "as i mentioned, you\u0027re not wrong, but this is how other tools (e.g. clang-format) are working, and i want consistency first.  it also helps a bit if you have multiple CLs touching a single file, but the error only exists earlier in the stack as running the fix/formatter on HEAD wouldn\u0027t help.\n\nso it\u0027s a debate we can have, but it\u0027s not a blocker for this change, and prob would be better to have with the wider android team to see what people prefer.",
+      "parentUuid": "5ec46bcd_ae2db2a1",
+      "range": {
+        "startLine": 10,
+        "startChar": 36,
+        "endLine": 10,
+        "endChar": 73
+      },
+      "revId": "c59cf43b555de108984d2288c3f8c2d3ecda4b45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "14a3d3fe_3a6b059d",
@@ -37,6 +61,30 @@
       "writtenOn": "2023-06-22T19:58:51Z",
       "side": 1,
       "message": "Why not directly:\n`[bpfmt, \u0027-w\u0027] + bpfmt_options` ?",
+      "range": {
+        "startLine": 350,
+        "startChar": 0,
+        "endLine": 350,
+        "endChar": 29
+      },
+      "revId": "c59cf43b555de108984d2288c3f8c2d3ecda4b45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3478ace9_6d7b9f17",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 350,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-06-22T20:28:25Z",
+      "side": 1,
+      "message": "the only option i can see in `bpfmt --help` that seems relevant to passing on is `-s` which is what the next line does.  what else are you concerned about keeping here ?",
+      "parentUuid": "14a3d3fe_3a6b059d",
       "range": {
         "startLine": 350,
         "startChar": 0,
