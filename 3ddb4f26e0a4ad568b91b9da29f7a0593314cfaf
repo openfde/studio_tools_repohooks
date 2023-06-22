@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e415b88b_a826c833",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-06-22T18:30:19Z",
+      "side": 1,
+      "message": "please scope commit messages.  this would be `google-java-format:`.",
+      "revId": "3ddb4f26e0a4ad568b91b9da29f7a0593314cfaf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cbf02436_6e8d3fc7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-06-22T18:30:19Z",
+      "side": 1,
+      "message": "as we unify/fix the core fixup logic, i wonder if we need this message at all.  `tools/google-java-format.py` only exists for repohooks and not really for anyone else to run directly (since it\u0027s a wrapper around the real `google-java-format` tool).  so how about we delete this line entirely ?",
+      "revId": "3ddb4f26e0a4ad568b91b9da29f7a0593314cfaf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
