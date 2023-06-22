@@ -3,6 +3,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "5ec46bcd_ae2db2a1",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2023-06-22T20:01:45Z",
+      "side": 1,
+      "message": "As said offline, I am not a big fan of showing the full diff in the terminal for formatting hook, as this can quickly became very verbose and swarm the terminal output.\n\nHaving a message saying format is wrong + the files + the fixupcommand to run it (and in bonus a prompt that ask if we want to run the fix) could be considered enough.",
+      "range": {
+        "startLine": 10,
+        "startChar": 36,
+        "endLine": 10,
+        "endChar": 73
+      },
+      "revId": "c59cf43b555de108984d2288c3f8c2d3ecda4b45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "14a3d3fe_3a6b059d",
         "filename": "rh/hooks.py",
         "patchSetId": 4
