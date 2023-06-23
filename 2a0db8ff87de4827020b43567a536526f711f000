@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c87c0e70_73c3127b",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 141,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2023-06-23T01:52:45Z",
+      "side": 1,
+      "message": "```suggestion\n        if self.hooks:        \n            self.hook_banner()\n```\nThis would prevent having an empty additional banner at the end like this:\n```\n[RUNNING 11/11] \n```\n\nThis can also be achieve by moving the self.hook_banner from here and from the \u0027commit start\u0027 to be in the loop in _run_project_hooks_in_cwd (and have only one place printing the banner)",
+      "range": {
+        "startLine": 141,
+        "startChar": 0,
+        "endLine": 141,
+        "endChar": 26
+      },
+      "revId": "2a0db8ff87de4827020b43567a536526f711f000",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b038e727_cf662430",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 377,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2023-06-23T01:52:45Z",
+      "side": 1,
+      "message": "```suggestion\n        for hook in hooks:\n            start \u003d datetime.datetime.now()\n            hook_results \u003d hook.hook(project, commit, desc, diff)\n            duration \u003d datetime.datetime.now() - start\n            ret.add_results(hook_results)\n            (error, warning) \u003d _process_hook_results(hook_results)\n            if error is not None or warning is not None:\n                if warning is not None:\n                    output.hook_warning(hook, warning)\n                if error is not None:\n                    output.hook_error(hook, error)\n            output.hook_finish(hook, duration)\n```\n\nI think  `output.hook_finish(hook, duration)` should move after the `if error`.\n\nYour version is doing this:\n```\n[RUNNING 5/11] clang_format, rustfmt, bpfmt, commit_msg_bug_field, google_java_format, ktfmt\n[RUNNING 6/11] clang_format, rustfmt, bpfmt, google_java_format, ktfmt\n[FAILED] commit_msg_bug_field hook\n   /** redacted hook output **/\n```\n\nif moving the finish after it is doing this:\n```\n[RUNNING 5/11] clang_format, rustfmt, bpfmt, commit_msg_bug_field, google_java_format, ktfmt\n[FAILED] commit_msg_bug_field hook\n   /** redacted hook output **/\n[RUNNING 6/11] clang_format, rustfmt, bpfmt, google_java_format, ktfmt\n```",
+      "range": {
+        "startLine": 366,
+        "startChar": 8,
+        "endLine": 377,
+        "endChar": 50
+      },
+      "revId": "2a0db8ff87de4827020b43567a536526f711f000",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
