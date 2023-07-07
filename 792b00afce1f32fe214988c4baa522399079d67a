@@ -199,6 +199,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "9d3f0836_cd9e2f72",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2023-07-07T16:57:50Z",
+      "side": 1,
+      "message": "I will abandon this CL.\n\nOne thing I noticed yesterday while having 2 kotlin files with only one had format error, is that the output was listing all the files and not just the wrongly formatted one.\n\nBut this is nit picking and maybe not the desired behaviour",
+      "parentUuid": "4dad9c58_2545b47b",
+      "revId": "792b00afce1f32fe214988c4baa522399079d67a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "05d514dd_e4a2864c",
         "filename": "rh/hooks.py",
         "patchSetId": 2
