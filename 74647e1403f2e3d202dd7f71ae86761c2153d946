@@ -391,6 +391,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "109b6f2d_2e470e4a",
+        "filename": "rh/hooks.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 1067,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-07-07T05:25:54Z",
+      "side": 1,
+      "message": "i like the idea of filters, but it seems like we should do it for all hooks.  but i\u0027d be fine doing that after this CL.\n\nmaybe we create a new `[Files Filters]` \u0026 `[Builtin Hooks Files Filters]` with the hook names as keys, and a set of --include/--exclude options.  basic rules:\n\n\u003e Filter file paths based on PATTERN (see man 3 fnmatch). If multiple --exclude and --include rules are specified, the first that matches takes effect. If no rules are matched, the path is included by default. PATTERNS apply to the full path of the file. For example --exclude\u003d\u0027*.py\u0027 matches a/foo.py and bar.py; --exclude\u003dBUILD matches BUILD but not a/BUILD.",
+      "parentUuid": "903360a6_0bc14a38",
+      "revId": "74647e1403f2e3d202dd7f71ae86761c2153d946",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "32dfb7e8_8a202382",
         "filename": "rh/hooks.py",
         "patchSetId": 4
