@@ -181,6 +181,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "4dad9c58_2545b47b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-07-07T05:11:36Z",
+      "side": 1,
+      "message": "i think the latest version obsoletes this CL entirely ?  is there something we\u0027d want to keep/rebase ?",
+      "parentUuid": "b75482b0_26192042",
+      "revId": "792b00afce1f32fe214988c4baa522399079d67a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "05d514dd_e4a2864c",
         "filename": "rh/hooks.py",
         "patchSetId": 2
