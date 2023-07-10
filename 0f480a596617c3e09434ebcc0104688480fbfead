@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dea62537_4776b678",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-07-10T22:49:18Z",
+      "side": 1,
+      "message": "invert the ordering so the commit is tagged\n\n`check_commit_msg_relnote_field_format: update example indent`\n\nplease trim trailing whitespace",
+      "revId": "0f480a596617c3e09434ebcc0104688480fbfead",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "af60dd73_39efc910",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-07-10T22:49:18Z",
+      "side": 1,
+      "message": "what is \"step2\" ?  there\u0027s no context here that i can see.",
+      "revId": "0f480a596617c3e09434ebcc0104688480fbfead",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2e1b7a2e_6c7153d7",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-07-10T22:49:18Z",
+      "side": 1,
+      "message": "line is too long",
+      "revId": "0f480a596617c3e09434ebcc0104688480fbfead",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
