@@ -3,6 +3,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "de1410ba_d45931d6",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2023-07-11T21:21:16Z",
+      "side": 1,
+      "message": "can you test to make sure it gets hit on CLs with changes elsewhere as well?",
+      "range": {
+        "startLine": 11,
+        "startChar": 0,
+        "endLine": 11,
+        "endChar": 25
+      },
+      "revId": "b39caf2fd77c8cb6d5adf48a28bc9e42056eac45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "8a726e41_fe7d3817",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 1
