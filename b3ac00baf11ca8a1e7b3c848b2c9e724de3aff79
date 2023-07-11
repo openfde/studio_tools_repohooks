@@ -46,6 +46,30 @@
       },
       "revId": "b3ac00baf11ca8a1e7b3c848b2c9e724de3aff79",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "482d1a56_976d81aa",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1015,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2023-07-11T22:14:48Z",
+      "side": 1,
+      "message": "\u0027\\b\u0027 is word boundary, so if someone has their code in a file called \"future aidl_api\" (path with space), then this would accidentally disable formatting. Though, we shouldn\u0027t use spaces in paths, and it\u0027s probably more likely (than this \u003cspace\u003eaidl_api thing) someone would use \u0027aidl_api\u0027 when they shouldn\u0027t, \u0027aidl_api\u0027 would be under AIDL-API-Review here, so we would catch it.",
+      "parentUuid": "e868a166_2c3dca94",
+      "range": {
+        "startLine": 1015,
+        "startChar": 51,
+        "endLine": 1015,
+        "endChar": 52
+      },
+      "revId": "b3ac00baf11ca8a1e7b3c848b2c9e724de3aff79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
