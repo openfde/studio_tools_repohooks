@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "93605fcf_be77f101",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1015,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2023-07-11T21:27:18Z",
+      "side": 1,
+      "message": "also, I guess this could be off if there was a space in the file name. I know I suggested it. Maybe it should be even r\u0027(^|/)aidl_api\u0027, though I\u0027m not sure if the string really begins with \u0027aidl_api\u0027 or not.",
+      "range": {
+        "startLine": 1015,
+        "startChar": 51,
+        "endLine": 1015,
+        "endChar": 52
+      },
+      "revId": "b3ac00baf11ca8a1e7b3c848b2c9e724de3aff79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
