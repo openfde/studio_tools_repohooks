@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c8ec29d2_48c250e7",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1950620
+      },
+      "writtenOn": "2023-07-11T14:29:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "dea62537_4776b678",
+      "revId": "0f480a596617c3e09434ebcc0104688480fbfead",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "af60dd73_39efc910",
@@ -66,6 +84,24 @@
       "side": 1,
       "message": "Currently, a quote is required to capture the entire multiline comment. The idea for step2 is for the hook to recognize that there is a multiline comment if the consequent lines are indented (even if there are no quotes surrounding it)",
       "parentUuid": "af60dd73_39efc910",
+      "revId": "0f480a596617c3e09434ebcc0104688480fbfead",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "be9fc4bf_557c4598",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1950620
+      },
+      "writtenOn": "2023-07-11T14:29:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2e1b7a2e_6c7153d7",
       "revId": "0f480a596617c3e09434ebcc0104688480fbfead",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
