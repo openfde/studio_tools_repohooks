@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "455687aa_0584c3d6",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1644679
+      },
+      "writtenOn": "2023-07-11T21:24:34Z",
+      "side": 1,
+      "message": "Done!\n```\n[FAILED] aidl_format hook\n  FILES: tests/versioned/android/aidl/versioned/tests/IFooInterface.aidl\n    8c8\n    \u003c          void originalApi();\n    ---\n    \u003e     void originalApi();\n    You can try to fix this by running:\n```",
+      "parentUuid": "de1410ba_d45931d6",
+      "range": {
+        "startLine": 11,
+        "startChar": 0,
+        "endLine": 11,
+        "endChar": 25
+      },
+      "revId": "b39caf2fd77c8cb6d5adf48a28bc9e42056eac45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8a726e41_fe7d3817",
