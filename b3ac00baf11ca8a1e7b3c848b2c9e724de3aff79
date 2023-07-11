@@ -22,6 +22,30 @@
       },
       "revId": "b3ac00baf11ca8a1e7b3c848b2c9e724de3aff79",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e868a166_2c3dca94",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1015,
+      "author": {
+        "id": 1644679
+      },
+      "writtenOn": "2023-07-11T21:47:49Z",
+      "side": 1,
+      "message": "I think it\u0027s either going to begin with aidl_api or will have the `/`. Just checked in a couple places in hardware/interfaces with different file names.\n\n`\\b` also worked in all the things I tried though.",
+      "parentUuid": "93605fcf_be77f101",
+      "range": {
+        "startLine": 1015,
+        "startChar": 51,
+        "endLine": 1015,
+        "endChar": 52
+      },
+      "revId": "b3ac00baf11ca8a1e7b3c848b2c9e724de3aff79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
