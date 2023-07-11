@@ -70,6 +70,30 @@
       },
       "revId": "b3ac00baf11ca8a1e7b3c848b2c9e724de3aff79",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "76a4e93a_080a1d6b",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1015,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2023-07-11T22:26:12Z",
+      "side": 1,
+      "message": "I also just checked, aidl_interface dies if you do use a space in a path, but other characters e.g. (\"$aidl_api\" etc..) would also get hit",
+      "parentUuid": "482d1a56_976d81aa",
+      "range": {
+        "startLine": 1015,
+        "startChar": 51,
+        "endLine": 1015,
+        "endChar": 52
+      },
+      "revId": "b3ac00baf11ca8a1e7b3c848b2c9e724de3aff79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
