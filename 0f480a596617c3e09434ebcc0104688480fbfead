@@ -50,6 +50,24 @@
       "message": "line is too long",
       "revId": "0f480a596617c3e09434ebcc0104688480fbfead",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a552e759_a2fdaeac",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1950620
+      },
+      "writtenOn": "2023-07-11T14:25:58Z",
+      "side": 1,
+      "message": "Currently, a quote is required to capture the entire multiline comment. The idea for step2 is for the hook to recognize that there is a multiline comment if the consequent lines are indented (even if there are no quotes surrounding it)",
+      "parentUuid": "af60dd73_39efc910",
+      "revId": "0f480a596617c3e09434ebcc0104688480fbfead",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
