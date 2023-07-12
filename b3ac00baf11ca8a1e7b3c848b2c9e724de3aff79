@@ -94,6 +94,30 @@
       },
       "revId": "b3ac00baf11ca8a1e7b3c848b2c9e724de3aff79",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a73feced_d4437fea",
+        "filename": "rh/hooks.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1015,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-07-12T03:52:48Z",
+      "side": 1,
+      "message": "`-` is also a word boundary",
+      "parentUuid": "76a4e93a_080a1d6b",
+      "range": {
+        "startLine": 1015,
+        "startChar": 51,
+        "endLine": 1015,
+        "endChar": 52
+      },
+      "revId": "b3ac00baf11ca8a1e7b3c848b2c9e724de3aff79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }

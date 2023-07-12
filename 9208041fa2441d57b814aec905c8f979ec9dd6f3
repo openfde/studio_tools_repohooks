@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0b0175d4_69ac7efe",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-07-12T03:52:48Z",
+      "side": 1,
+      "message": "put `aidl_format:` at the start to tag it",
+      "revId": "9208041fa2441d57b814aec905c8f979ec9dd6f3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "08d02285_b8a09eb1",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-07-12T03:52:48Z",
+      "side": 1,
+      "message": "it wasn\u0027t matching correctly how ?  please provide an example.",
+      "revId": "9208041fa2441d57b814aec905c8f979ec9dd6f3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
