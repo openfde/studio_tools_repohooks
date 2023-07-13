@@ -46,6 +46,30 @@
       },
       "revId": "c65e1b457b6f6859d05917ecd4e9619aedfcd88b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a53629f9_665fb8f7",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2023-07-13T18:43:50Z",
+      "side": 1,
+      "message": "the problem isn\u0027t level detail, it\u0027s that you aren\u0027t properly wrapping it.  please follow standard git conventions.\n\nhttps://chromium.googlesource.com/chromiumos/docs/+/HEAD/contributing.md#Commit-messages\n\nthe referenced CL also had a bad commit message but i missed it during review.",
+      "parentUuid": "9097e56c_79d6e104",
+      "range": {
+        "startLine": 9,
+        "startChar": 36,
+        "endLine": 9,
+        "endChar": 39
+      },
+      "revId": "c65e1b457b6f6859d05917ecd4e9619aedfcd88b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
