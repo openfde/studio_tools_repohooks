@@ -22,6 +22,30 @@
       },
       "revId": "c65e1b457b6f6859d05917ecd4e9619aedfcd88b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9097e56c_79d6e104",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1950620
+      },
+      "writtenOn": "2023-07-13T18:39:15Z",
+      "side": 1,
+      "message": "Removed the relnote. Is there a specific format you like me to follow for the commit message? I was adding more details on the second line, which I typically do in my CL. Seems like it is also common in past submissions: https://cs.android.com/android/_/android/platform/tools/repohooks/+/c13f6bfa45790548c43314db6e51ecc2b5999219",
+      "parentUuid": "96503ce5_a54fa4ab",
+      "range": {
+        "startLine": 9,
+        "startChar": 36,
+        "endLine": 9,
+        "endChar": 39
+      },
+      "revId": "c65e1b457b6f6859d05917ecd4e9619aedfcd88b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
