@@ -1,4 +1,3 @@
-# -*- coding:utf-8 -*-
 # Copyright 2016 The Android Open Source Project
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
@@ -15,9 +14,8 @@
 
 """Functions for working with shell code."""
 
-from __future__ import print_function
-
 import os
+import pathlib
 import sys
 
 _path = os.path.realpath(__file__ + '/../..')
@@ -41,7 +39,7 @@ _SHELL_QUOTABLE_CHARS = frozenset('[|&;()<> \t!{}[]=*?~$"\'\\#^')
 _SHELL_ESCAPE_CHARS = r'\"`$'
 
 
-def shell_quote(s):
+def quote(s):
     """Quote |s| in a way that is safe for use in a shell.
 
     We aim to be safe, but also to produce "nice" output.  That means we don't
@@ -68,31 +66,54 @@ def shell_quote(s):
     Returns:
       A safely (possibly quoted) string.
     """
+<<<<<<< HEAD   (d92f71 Snap for 5754798 from 7eb84db2dfe76643baa4723e1c9f76b89b0013)
     s = s.encode('utf-8')
+=======
+    # If callers pass down bad types, don't blow up.
+    if isinstance(s, bytes):
+        s = s.encode('utf-8')
+    elif isinstance(s, pathlib.PurePath):
+        return str(s)
+    elif not isinstance(s, str):
+        return repr(s)
+>>>>>>> BRANCH (99cf37 pre-upload: fix internal_failure setting)
 
     # See if no quoting is needed so we can return the string as-is.
     for c in s:
         if c in _SHELL_QUOTABLE_CHARS:
             break
     else:
+<<<<<<< HEAD   (d92f71 Snap for 5754798 from 7eb84db2dfe76643baa4723e1c9f76b89b0013)
         if not s:
             return "''"
         else:
             return s
+=======
+        return s if s else "''"
+>>>>>>> BRANCH (99cf37 pre-upload: fix internal_failure setting)
 
     # See if we can use single quotes first.  Output is nicer.
     if "'" not in s:
+<<<<<<< HEAD   (d92f71 Snap for 5754798 from 7eb84db2dfe76643baa4723e1c9f76b89b0013)
         return "'%s'" % s
+=======
+        return f"'{s}'"
+>>>>>>> BRANCH (99cf37 pre-upload: fix internal_failure setting)
 
     # Have to use double quotes.  Escape the few chars that still expand when
     # used inside of double quotes.
     for c in _SHELL_ESCAPE_CHARS:
         if c in s:
+<<<<<<< HEAD   (d92f71 Snap for 5754798 from 7eb84db2dfe76643baa4723e1c9f76b89b0013)
             s = s.replace(c, r'\%s' % c)
     return '"%s"' % s
+=======
+            s = s.replace(c, fr'\{c}')
+    return f'"{s}"'
+>>>>>>> BRANCH (99cf37 pre-upload: fix internal_failure setting)
 
 
-def shell_unquote(s):
+def unquote(s):
     """Do the opposite of ShellQuote.
 
     This function assumes that the input is a valid escaped string.
@@ -147,7 +168,7 @@ def cmd_to_str(cmd):
       String representing full command.
     """
     # Use str before repr to translate unicode strings to regular strings.
-    return ' '.join(shell_quote(arg) for arg in cmd)
+    return ' '.join(quote(arg) for arg in cmd)
 
 
 def boolean_shell_value(sval, default):
@@ -155,11 +176,15 @@ def boolean_shell_value(sval, default):
     if sval is None:
         return default
 
+<<<<<<< HEAD   (d92f71 Snap for 5754798 from 7eb84db2dfe76643baa4723e1c9f76b89b0013)
     if isinstance(sval, basestring):
+=======
+    if isinstance(sval, str):
+>>>>>>> BRANCH (99cf37 pre-upload: fix internal_failure setting)
         s = sval.lower()
         if s in ('yes', 'y', '1', 'true'):
             return True
         elif s in ('no', 'n', '0', 'false'):
             return False
 
-    raise ValueError('Could not decode as a boolean value: %r' % (sval,))
+    raise ValueError(f'Could not decode as a boolean value: {sval!r}')

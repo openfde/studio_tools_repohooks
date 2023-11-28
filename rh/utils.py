@@ -1,4 +1,3 @@
-# -*- coding:utf-8 -*-
 # Copyright 2016 The Android Open Source Project
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
@@ -14,8 +13,6 @@
 # limitations under the License.
 
 """Various utility functions."""
-
-from __future__ import print_function
 
 import errno
 import functools
@@ -39,11 +36,42 @@ import rh.signals
 class CommandResult(object):
     """An object to store various attributes of a child process."""
 
+<<<<<<< HEAD   (d92f71 Snap for 5754798 from 7eb84db2dfe76643baa4723e1c9f76b89b0013)
     def __init__(self, cmd=None, error=None, output=None, returncode=None):
         self.cmd = cmd
         self.error = error
         self.output = output
         self.returncode = returncode
+=======
+    The default timedelta stringification contains a lot of leading zeros and
+    uses microsecond resolution.  This makes for noisy output.
+    """
+    total = delta.total_seconds()
+    hours, rem = divmod(total, 3600)
+    mins, secs = divmod(rem, 60)
+    ret = f'{int(secs)}.{delta.microseconds // 1000:03}s'
+    if mins:
+        ret = f'{int(mins)}m{ret}'
+    if hours:
+        ret = f'{int(hours)}h{ret}'
+    return ret
+
+
+class CompletedProcess(subprocess.CompletedProcess):
+    """An object to store various attributes of a child process.
+
+    This is akin to subprocess.CompletedProcess.
+    """
+
+    def __init__(self, args=None, returncode=None, stdout=None, stderr=None):
+        super().__init__(
+            args=args, returncode=returncode, stdout=stdout, stderr=stderr)
+
+    @property
+    def cmd(self):
+        """Alias to self.args to better match other subprocess APIs."""
+        return self.args
+>>>>>>> BRANCH (99cf37 pre-upload: fix internal_failure setting)
 
     @property
     def cmdstr(self):
@@ -54,6 +82,7 @@ class CommandResult(object):
 class RunCommandError(Exception):
     """Error caught in RunCommand() method."""
 
+<<<<<<< HEAD   (d92f71 Snap for 5754798 from 7eb84db2dfe76643baa4723e1c9f76b89b0013)
     def __init__(self, msg, result, exception=None):
         self.msg, self.result, self.exception = msg, result, exception
         if exception is not None and not isinstance(exception, Exception):
@@ -61,8 +90,47 @@ class RunCommandError(Exception):
                              % (exception,))
         Exception.__init__(self, msg)
         self.args = (msg, result, exception)
+=======
+    This is akin to subprocess.CalledProcessError.  We do not support |output|,
+    only |stdout|.
 
+    Attributes:
+      returncode: The exit code of the process.
+      cmd: The command that triggered this exception.
+      msg: Short explanation of the error.
+    """
+
+    def __init__(self, returncode, cmd, stdout=None, stderr=None, msg=None):
+        super().__init__(returncode, cmd, stdout, stderr=stderr)
+>>>>>>> BRANCH (99cf37 pre-upload: fix internal_failure setting)
+
+<<<<<<< HEAD   (d92f71 Snap for 5754798 from 7eb84db2dfe76643baa4723e1c9f76b89b0013)
     def stringify(self, error=True, output=True):
+=======
+        # The parent class will set |output|, so delete it. If Python ever drops
+        # this output/stdout compat logic, we can drop this to match.
+        del self.output
+        self._stdout = stdout
+
+        self.msg = msg
+
+    @property
+    def stdout(self):
+        """Override parent's usage of .output"""
+        return self._stdout
+
+    @stdout.setter
+    def stdout(self, value):
+        """Override parent's usage of .output"""
+        self._stdout = value
+
+    @property
+    def cmdstr(self):
+        """Return self.cmd as a well shell-quoted string for debugging."""
+        return '' if self.cmd is None else rh.shell.cmd_to_str(self.cmd)
+
+    def stringify(self, stdout=True, stderr=True):
+>>>>>>> BRANCH (99cf37 pre-upload: fix internal_failure setting)
         """Custom method for controlling what is included in stringifying this.
 
         Each individual argument is the literal name of an attribute
@@ -74,8 +142,12 @@ class RunCommandError(Exception):
           output: See comment about individual arguments above.
         """
         items = [
+<<<<<<< HEAD   (d92f71 Snap for 5754798 from 7eb84db2dfe76643baa4723e1c9f76b89b0013)
             'return code: %s; command: %s' % (
                 self.result.returncode, self.result.cmdstr),
+=======
+            f'return code: {self.returncode}; command: {self.cmdstr}',
+>>>>>>> BRANCH (99cf37 pre-upload: fix internal_failure setting)
         ]
         if error and self.result.error:
             items.append(self.result.error)
@@ -106,6 +178,7 @@ class TerminateRunCommandError(RunCommandError):
     """
 
 
+<<<<<<< HEAD   (d92f71 Snap for 5754798 from 7eb84db2dfe76643baa4723e1c9f76b89b0013)
 def sudo_run_command(cmd, user='root', **kwargs):
     """Run a command via sudo.
 
@@ -163,6 +236,8 @@ def sudo_run_command(cmd, user='root', **kwargs):
     return run_command(sudo_cmd, **kwargs)
 
 
+=======
+>>>>>>> BRANCH (99cf37 pre-upload: fix internal_failure setting)
 def _kill_child_process(proc, int_timeout, kill_timeout, cmd, original_handler,
                         signum, frame):
     """Used as a signal handler by RunCommand.
@@ -195,17 +270,27 @@ def _kill_child_process(proc, int_timeout, kill_timeout, cmd, original_handler,
                 # Still doesn't want to die.  Too bad, so sad, time to die.
                 proc.kill()
         except EnvironmentError as e:
-            print('Ignoring unhandled exception in _kill_child_process: %s' % e,
+            print(f'Ignoring unhandled exception in _kill_child_process: {e}',
                   file=sys.stderr)
 
+<<<<<<< HEAD   (d92f71 Snap for 5754798 from 7eb84db2dfe76643baa4723e1c9f76b89b0013)
         # Ensure our child process has been reaped.
         proc.wait()
+=======
+        # Ensure our child process has been reaped, but don't wait forever.
+        proc.wait_lock_breaker(timeout=60)
+>>>>>>> BRANCH (99cf37 pre-upload: fix internal_failure setting)
 
     if not rh.signals.relay_signal(original_handler, signum, frame):
         # Mock up our own, matching exit code for signaling.
+<<<<<<< HEAD   (d92f71 Snap for 5754798 from 7eb84db2dfe76643baa4723e1c9f76b89b0013)
         cmd_result = CommandResult(cmd=cmd, returncode=signum << 8)
         raise TerminateRunCommandError('Received signal %i' % signum,
                                        cmd_result)
+=======
+        raise TerminateCalledProcessError(
+            signum << 8, cmd, msg=f'Received signal {signum}')
+>>>>>>> BRANCH (99cf37 pre-upload: fix internal_failure setting)
 
 
 class _Popen(subprocess.Popen):
@@ -221,6 +306,10 @@ class _Popen(subprocess.Popen):
     process has knowingly been waitpid'd already.
     """
 
+<<<<<<< HEAD   (d92f71 Snap for 5754798 from 7eb84db2dfe76643baa4723e1c9f76b89b0013)
+=======
+    # pylint: disable=arguments-differ,arguments-renamed
+>>>>>>> BRANCH (99cf37 pre-upload: fix internal_failure setting)
     def send_signal(self, signum):
         if self.returncode is not None:
             # The original implementation in Popen allows signaling whatever
@@ -233,6 +322,7 @@ class _Popen(subprocess.Popen):
         try:
             os.kill(self.pid, signum)
         except EnvironmentError as e:
+<<<<<<< HEAD   (d92f71 Snap for 5754798 from 7eb84db2dfe76643baa4723e1c9f76b89b0013)
             if e.errno == errno.EPERM:
                 # Kill returns either 0 (signal delivered), or 1 (signal wasn't
                 # delivered).  This isn't particularly informative, but we still
@@ -248,6 +338,9 @@ class _Popen(subprocess.Popen):
                     # try to reap it.
                     self.poll()
             elif e.errno == errno.ESRCH:
+=======
+            if e.errno == errno.ESRCH:
+>>>>>>> BRANCH (99cf37 pre-upload: fix internal_failure setting)
                 # Since we know the process is dead, reap it now.
                 # Normally Popen would throw this error- we suppress it since
                 # frankly that's a misfeature and we're already overriding
@@ -257,6 +350,7 @@ class _Popen(subprocess.Popen):
                 raise
 
 
+<<<<<<< HEAD   (d92f71 Snap for 5754798 from 7eb84db2dfe76643baa4723e1c9f76b89b0013)
 # pylint: disable=redefined-builtin
 def run_command(cmd, error_message=None, redirect_stdout=False,
                 redirect_stderr=False, cwd=None, input=None,
@@ -265,6 +359,36 @@ def run_command(cmd, error_message=None, redirect_stdout=False,
                 error_code_ok=False, int_timeout=1, kill_timeout=1,
                 stdout_to_pipe=False, capture_output=False,
                 quiet=False, close_fds=True):
+=======
+        Workaround https://bugs.python.org/issue25960.
+        """
+        # If the lock doesn't exist, or is not locked, call the func directly.
+        lock = getattr(self, '_waitpid_lock', None)
+        if lock is not None and lock.locked():
+            try:
+                lock.release()
+                return func(*args, **kwargs)
+            finally:
+                if not lock.locked():
+                    lock.acquire()
+        else:
+            return func(*args, **kwargs)
+
+    def poll_lock_breaker(self, *args, **kwargs):
+        """Wrapper around poll() to break locks if needed."""
+        return self._lock_breaker(self.poll, *args, **kwargs)
+
+    def wait_lock_breaker(self, *args, **kwargs):
+        """Wrapper around wait() to break locks if needed."""
+        return self._lock_breaker(self.wait, *args, **kwargs)
+
+
+# We use the keyword arg |input| which trips up pylint checks.
+# pylint: disable=redefined-builtin
+def run(cmd, redirect_stdout=False, redirect_stderr=False, cwd=None, input=None,
+        shell=False, env=None, extra_env=None, combine_stdout_stderr=False,
+        check=True, int_timeout=1, kill_timeout=1, capture_output=False):
+>>>>>>> BRANCH (99cf37 pre-upload: fix internal_failure setting)
     """Runs a command.
 
     Args:
@@ -299,8 +423,11 @@ def run_command(cmd, error_message=None, redirect_stdout=False,
           the invoked process to shutdown from a SIGTERM before we SIGKILL it.
       stdout_to_pipe: Redirect stdout to pipe.
       capture_output: Set |redirect_stdout| and |redirect_stderr| to True.
+<<<<<<< HEAD   (d92f71 Snap for 5754798 from 7eb84db2dfe76643baa4723e1c9f76b89b0013)
       quiet: Set |stdout_to_pipe| and |combine_stdout_stderr| to True.
       close_fds: Whether to close all fds before running |cmd|.
+=======
+>>>>>>> BRANCH (99cf37 pre-upload: fix internal_failure setting)
 
     Returns:
       A CommandResult object.
@@ -315,8 +442,8 @@ def run_command(cmd, error_message=None, redirect_stdout=False,
         stdout_to_pipe, combine_stdout_stderr = True, True
 
     # Set default for variables.
-    stdout = None
-    stderr = None
+    popen_stdout = None
+    popen_stderr = None
     stdin = None
     cmd_result = CommandResult()
 
@@ -326,7 +453,11 @@ def run_command(cmd, error_message=None, redirect_stdout=False,
 
     def _get_tempfile():
         try:
+<<<<<<< HEAD   (d92f71 Snap for 5754798 from 7eb84db2dfe76643baa4723e1c9f76b89b0013)
             return tempfile.TemporaryFile(bufsize=0)
+=======
+            return tempfile.TemporaryFile(buffering=0)
+>>>>>>> BRANCH (99cf37 pre-upload: fix internal_failure setting)
         except EnvironmentError as e:
             if e.errno != errno.ENOENT:
                 raise
@@ -335,7 +466,11 @@ def run_command(cmd, error_message=None, redirect_stdout=False,
             # issue in this particular case since our usage gurantees deletion,
             # and since this is primarily triggered during hard cgroups
             # shutdown.
+<<<<<<< HEAD   (d92f71 Snap for 5754798 from 7eb84db2dfe76643baa4723e1c9f76b89b0013)
             return tempfile.TemporaryFile(bufsize=0, dir='/tmp')
+=======
+            return tempfile.TemporaryFile(dir='/tmp', buffering=0)
+>>>>>>> BRANCH (99cf37 pre-upload: fix internal_failure setting)
 
     # Modify defaults based on parameters.
     # Note that tempfiles must be unbuffered else attempts to read
@@ -343,34 +478,47 @@ def run_command(cmd, error_message=None, redirect_stdout=False,
     # view of the file.
     # The Popen API accepts either an int or a file handle for stdout/stderr.
     # pylint: disable=redefined-variable-type
+<<<<<<< HEAD   (d92f71 Snap for 5754798 from 7eb84db2dfe76643baa4723e1c9f76b89b0013)
     if log_stdout_to_file:
         stdout = open(log_stdout_to_file, 'w+')
     elif stdout_to_pipe:
         stdout = subprocess.PIPE
     elif redirect_stdout:
         stdout = _get_tempfile()
+=======
+    if redirect_stdout:
+        popen_stdout = _get_tempfile()
+>>>>>>> BRANCH (99cf37 pre-upload: fix internal_failure setting)
 
     if combine_stdout_stderr:
-        stderr = subprocess.STDOUT
+        popen_stderr = subprocess.STDOUT
     elif redirect_stderr:
-        stderr = _get_tempfile()
+        popen_stderr = _get_tempfile()
     # pylint: enable=redefined-variable-type
 
     # If subprocesses have direct access to stdout or stderr, they can bypass
     # our buffers, so we need to flush to ensure that output is not interleaved.
-    if stdout is None or stderr is None:
+    if popen_stdout is None or popen_stderr is None:
         sys.stdout.flush()
         sys.stderr.flush()
 
     # If input is a string, we'll create a pipe and send it through that.
     # Otherwise we assume it's a file object that can be read from directly.
+<<<<<<< HEAD   (d92f71 Snap for 5754798 from 7eb84db2dfe76643baa4723e1c9f76b89b0013)
     if isinstance(input, basestring):
+=======
+    if isinstance(input, str):
+>>>>>>> BRANCH (99cf37 pre-upload: fix internal_failure setting)
         stdin = subprocess.PIPE
     elif input is not None:
         stdin = input
         input = None
 
+<<<<<<< HEAD   (d92f71 Snap for 5754798 from 7eb84db2dfe76643baa4723e1c9f76b89b0013)
     if isinstance(cmd, basestring):
+=======
+    if isinstance(cmd, str):
+>>>>>>> BRANCH (99cf37 pre-upload: fix internal_failure setting)
         if not shell:
             raise Exception('Cannot run a string command without a shell')
         cmd = ['/bin/bash', '-c', cmd]
@@ -383,7 +531,17 @@ def run_command(cmd, error_message=None, redirect_stdout=False,
     env = env.copy() if env is not None else os.environ.copy()
     env.update(extra_env if extra_env else {})
 
+<<<<<<< HEAD   (d92f71 Snap for 5754798 from 7eb84db2dfe76643baa4723e1c9f76b89b0013)
     cmd_result.cmd = cmd
+=======
+    def ensure_text(s):
+        """Make sure |s| is a string if it's bytes."""
+        if isinstance(s, bytes):
+            s = s.decode('utf-8', 'replace')
+        return s
+
+    result.args = cmd
+>>>>>>> BRANCH (99cf37 pre-upload: fix internal_failure setting)
 
     proc = None
     # Verify that the signals modules is actually usable, and won't segfault
@@ -391,10 +549,11 @@ def run_command(cmd, error_message=None, redirect_stdout=False,
     # details and upstream python bug.
     use_signals = rh.signals.signal_module_usable()
     try:
-        proc = _Popen(cmd, cwd=cwd, stdin=stdin, stdout=stdout,
-                      stderr=stderr, shell=False, env=env,
-                      close_fds=close_fds)
+        proc = _Popen(cmd, cwd=cwd, stdin=stdin, stdout=popen_stdout,
+                      stderr=popen_stderr, shell=False, env=env,
+                      close_fds=True)
 
+<<<<<<< HEAD   (d92f71 Snap for 5754798 from 7eb84db2dfe76643baa4723e1c9f76b89b0013)
         if use_signals:
             old_sigint = signal.getsignal(signal.SIGINT)
             if ignore_sigint:
@@ -404,59 +563,134 @@ def run_command(cmd, error_message=None, redirect_stdout=False,
                     _kill_child_process, proc, int_timeout, kill_timeout, cmd,
                     old_sigint)
             signal.signal(signal.SIGINT, handler)
+=======
+        old_sigint = signal.getsignal(signal.SIGINT)
+        handler = functools.partial(_kill_child_process, proc, int_timeout,
+                                    kill_timeout, cmd, old_sigint)
+        # We have to ignore ValueError in case we're run from a thread.
+        try:
+            signal.signal(signal.SIGINT, handler)
+        except ValueError:
+            old_sigint = None
+>>>>>>> BRANCH (99cf37 pre-upload: fix internal_failure setting)
 
+<<<<<<< HEAD   (d92f71 Snap for 5754798 from 7eb84db2dfe76643baa4723e1c9f76b89b0013)
             old_sigterm = signal.getsignal(signal.SIGTERM)
             handler = functools.partial(_kill_child_process, proc, int_timeout,
                                         kill_timeout, cmd, old_sigterm)
             signal.signal(signal.SIGTERM, handler)
+=======
+        old_sigterm = signal.getsignal(signal.SIGTERM)
+        handler = functools.partial(_kill_child_process, proc, int_timeout,
+                                    kill_timeout, cmd, old_sigterm)
+        try:
+            signal.signal(signal.SIGTERM, handler)
+        except ValueError:
+            old_sigterm = None
+>>>>>>> BRANCH (99cf37 pre-upload: fix internal_failure setting)
 
         try:
             (cmd_result.output, cmd_result.error) = proc.communicate(input)
         finally:
+<<<<<<< HEAD   (d92f71 Snap for 5754798 from 7eb84db2dfe76643baa4723e1c9f76b89b0013)
             if use_signals:
                 signal.signal(signal.SIGINT, old_sigint)
+=======
+            if old_sigint is not None:
+                signal.signal(signal.SIGINT, old_sigint)
+            if old_sigterm is not None:
+>>>>>>> BRANCH (99cf37 pre-upload: fix internal_failure setting)
                 signal.signal(signal.SIGTERM, old_sigterm)
 
+<<<<<<< HEAD   (d92f71 Snap for 5754798 from 7eb84db2dfe76643baa4723e1c9f76b89b0013)
             if stdout and not log_stdout_to_file and not stdout_to_pipe:
+=======
+            if popen_stdout:
+>>>>>>> BRANCH (99cf37 pre-upload: fix internal_failure setting)
                 # The linter is confused by how stdout is a file & an int.
                 # pylint: disable=maybe-no-member,no-member
+<<<<<<< HEAD   (d92f71 Snap for 5754798 from 7eb84db2dfe76643baa4723e1c9f76b89b0013)
                 stdout.seek(0)
                 cmd_result.output = stdout.read()
                 stdout.close()
+=======
+                popen_stdout.seek(0)
+                result.stdout = popen_stdout.read()
+                popen_stdout.close()
+>>>>>>> BRANCH (99cf37 pre-upload: fix internal_failure setting)
 
-            if stderr and stderr != subprocess.STDOUT:
+            if popen_stderr and popen_stderr != subprocess.STDOUT:
                 # The linter is confused by how stderr is a file & an int.
                 # pylint: disable=maybe-no-member,no-member
+<<<<<<< HEAD   (d92f71 Snap for 5754798 from 7eb84db2dfe76643baa4723e1c9f76b89b0013)
                 stderr.seek(0)
                 cmd_result.error = stderr.read()
                 stderr.close()
+=======
+                popen_stderr.seek(0)
+                result.stderr = popen_stderr.read()
+                popen_stderr.close()
+>>>>>>> BRANCH (99cf37 pre-upload: fix internal_failure setting)
 
         cmd_result.returncode = proc.returncode
 
+<<<<<<< HEAD   (d92f71 Snap for 5754798 from 7eb84db2dfe76643baa4723e1c9f76b89b0013)
         if not error_code_ok and proc.returncode:
             msg = 'cwd=%s' % cwd
+=======
+        if check and proc.returncode:
+            msg = f'cwd={cwd}'
+>>>>>>> BRANCH (99cf37 pre-upload: fix internal_failure setting)
             if extra_env:
+<<<<<<< HEAD   (d92f71 Snap for 5754798 from 7eb84db2dfe76643baa4723e1c9f76b89b0013)
                 msg += ', extra env=%s' % extra_env
             if error_message:
                 msg += '\n%s' % error_message
             raise RunCommandError(msg, cmd_result)
+=======
+                msg += f', extra env={extra_env}'
+            raise CalledProcessError(
+                result.returncode, result.cmd, msg=msg,
+                stdout=ensure_text(result.stdout),
+                stderr=ensure_text(result.stderr))
+>>>>>>> BRANCH (99cf37 pre-upload: fix internal_failure setting)
     except OSError as e:
+        # Avoid leaking tempfiles.
+        if popen_stdout is not None and not isinstance(popen_stdout, int):
+            popen_stdout.close()
+        if popen_stderr is not None and not isinstance(popen_stderr, int):
+            popen_stderr.close()
+
         estr = str(e)
         if e.errno == errno.EACCES:
             estr += '; does the program need `chmod a+x`?'
         if error_code_ok:
             cmd_result = CommandResult(cmd=cmd, error=estr, returncode=255)
         else:
+<<<<<<< HEAD   (d92f71 Snap for 5754798 from 7eb84db2dfe76643baa4723e1c9f76b89b0013)
             raise RunCommandError(estr, CommandResult(cmd=cmd), exception=e)
+=======
+            raise CalledProcessError(
+                result.returncode, result.cmd, msg=estr,
+                stdout=ensure_text(result.stdout),
+                stderr=ensure_text(result.stderr)) from e
+>>>>>>> BRANCH (99cf37 pre-upload: fix internal_failure setting)
     finally:
         if proc is not None:
             # Ensure the process is dead.
             _kill_child_process(proc, int_timeout, kill_timeout, cmd, None,
                                 None, None)
 
+<<<<<<< HEAD   (d92f71 Snap for 5754798 from 7eb84db2dfe76643baa4723e1c9f76b89b0013)
     return cmd_result
 # pylint: enable=redefined-builtin
+=======
+    # Make sure output is returned as a string rather than bytes.
+    result.stdout = ensure_text(result.stdout)
+    result.stderr = ensure_text(result.stderr)
+>>>>>>> BRANCH (99cf37 pre-upload: fix internal_failure setting)
 
+<<<<<<< HEAD   (d92f71 Snap for 5754798 from 7eb84db2dfe76643baa4723e1c9f76b89b0013)
 
 def collection(classname, **kwargs):
     """Create a new class with mutable named members.
@@ -514,3 +748,7 @@ def collection(classname, **kwargs):
     new_class.__repr__ = sn_repr
 
     return new_class
+=======
+    return result
+# pylint: enable=redefined-builtin
+>>>>>>> BRANCH (99cf37 pre-upload: fix internal_failure setting)
