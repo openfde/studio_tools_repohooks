@@ -17,8 +17,12 @@
 
 import argparse
 import os
+import shutil
 import sys
+<<<<<<< HEAD   (d2d18e Snap for 8691180 from e0447aa1766a3e1cb73c82c41ff9d411d45b57)
 from distutils.spawn import find_executable
+=======
+>>>>>>> BRANCH (2976a4 Merge "hooks: bpfmt: display formatting diff on errors" into)
 
 _path = os.path.realpath(__file__ + '/../..')
 if sys.path[0] != _path:
@@ -60,11 +64,15 @@ def main(argv):
     parser = get_parser()
     opts = parser.parse_args(argv)
 
+<<<<<<< HEAD   (d2d18e Snap for 8691180 from e0447aa1766a3e1cb73c82c41ff9d411d45b57)
     # google-java-format-diff.py looks for google-java-format in $PATH, so find
     # the parent dir up front and inject it into $PATH when launching it.
     # TODO: Pass the path in directly once this issue is resolved:
     # https://github.com/google/google-java-format/issues/108
     format_path = find_executable(opts.google_java_format)
+=======
+    format_path = shutil.which(opts.google_java_format)
+>>>>>>> BRANCH (2976a4 Merge "hooks: bpfmt: display formatting diff on errors" into)
     if not format_path:
         print(
             f'Unable to find google-java-format at: {opts.google_java_format}',
@@ -82,14 +90,22 @@ def main(argv):
     diff_cmd.extend(['--'] + opts.files)
     diff = rh.utils.run(diff_cmd, capture_output=True).stdout
 
+<<<<<<< HEAD   (d2d18e Snap for 8691180 from e0447aa1766a3e1cb73c82c41ff9d411d45b57)
     cmd = [opts.google_java_format_diff, '-p1', '--aosp']
+=======
+    cmd = [opts.google_java_format_diff, '-p1', '--aosp', '-b', format_path]
+>>>>>>> BRANCH (2976a4 Merge "hooks: bpfmt: display formatting diff on errors" into)
     if opts.fix:
         cmd.extend(['-i'])
     if not opts.sort_imports:
         cmd.extend(['--skip-sorting-imports'])
 
+<<<<<<< HEAD   (d2d18e Snap for 8691180 from e0447aa1766a3e1cb73c82c41ff9d411d45b57)
     stdout = rh.utils.run(cmd, input=diff, capture_output=True,
                           extra_env=extra_env).stdout
+=======
+    stdout = rh.utils.run(cmd, input=diff, capture_output=True).stdout
+>>>>>>> BRANCH (2976a4 Merge "hooks: bpfmt: display formatting diff on errors" into)
     if stdout:
         print('One or more files in your commit have Java formatting errors.')
         print(f'You can run: {sys.argv[0]} --fix {rh.shell.cmd_to_str(argv)}')
