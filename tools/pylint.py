@@ -21,7 +21,7 @@ import os
 import shutil
 import sys
 import subprocess
-
+from typing import Dict, List, Optional
 
 assert (sys.version_info.major, sys.version_info.minor) >= (3, 6), (
     f'Python 3.6 or newer is required; found {sys.version}')
@@ -61,6 +61,94 @@ def find_pylint3():
 
     return 'pylint'
 
+def run_lint(pylint: str, unknown: Optional[List[str]],
+             files: Optional[List[str]], init_hook: str,
+             pylintrc: Optional[str] = None) -> bool:
+    """Run lint command.
+
+    Upon error the stdout from pylint will be dumped to stdout and
+    False will be returned.
+    """
+    cmd = [pylint]
+
+    if not files:
+        # No files to analyze for this pylintrc file
+        return True
+
+    if pylintrc:
+        cmd += ['--rcfile', pylintrc]
+
+    files.sort()
+    cmd += unknown + files
+
+    if init_hook:
+        cmd += ['--init-hook', init_hook]
+
+    try:
+        result = subprocess.run(cmd, stdout=subprocess.PIPE, text=True,
+                                check=False)
+        if result.returncode != 0:
+            print(f'{__file__}: Using pylintrc: {pylintrc}')
+            print(result.stdout)
+            return False
+    except OSError as e:
+        if e.errno == errno.ENOENT:
+            print(f'{__file__}: unable to run `{cmd[0]}`: {e}',
+                  file=sys.stderr)
+            print(f'{__file__}: Try installing pylint: sudo apt-get install '
+                  f'{os.path.basename(cmd[0])}', file=sys.stderr)
+            return False
+
+        raise
+    return True
+
+
+def map_pyfiles_to_pylintrc(use_default_conf: bool,
+                            files: List[str]) -> Dict[str, List[str]]:
+    """ Map all python files to a pylintrc file
+
+        Generate dictionary with pylintrc-file dirnames (including trailing /)
+        as key containing sets with corresponding python files."""
+
+    pylintrc_map = {}
+    if not use_default_conf:
+        # We assume pylint is running in the top directory of the project,
+        # so load the pylintrc file from there if it is available.
+        pylintrc = os.path.abspath('pylintrc')
+        if not os.path.exists(pylintrc):
+            pylintrc = DEFAULT_PYLINTRC_PATH
+            # Using the default pylint file is a special case, add current dir.
+            key = os.path.abspath(".") + os.sep
+            pylintrc_map[key] = set()
+            # If we pass a non-existent rcfile to pylint, it'll happily ignore
+            # it.
+            assert os.path.exists(pylintrc), f'Could not find {pylintrc}'
+
+        # Find all pylintrc files, store the path. The path must end with '/'
+        # to make sure that string compare can be used to compare with full
+        # path to python files later.
+        for root, _, walk_files in os.walk('.'):
+            for name in walk_files:
+                if name == 'pylintrc':
+                    key = os.path.abspath(root) + os.sep
+                    pylintrc_map[key] = set()
+
+    # List of directories where pylintrc files are stored, most
+    # specific path first.
+    rc_dir_names = sorted(pylintrc_map.keys(), key=lambda x: x.count(os.sep),
+                          reverse=True)
+    # Map all python files to a pylintrc file.
+    for f in files:
+        f_full = os.path.abspath(f)
+        for rc_dir in rc_dir_names:
+            if rc_dir in f_full:
+                pylintrc_map[rc_dir].add(f)
+                break
+        else:
+            assert False, f'Failed to map file {f} to a pylintrc file.'
+
+    return pylintrc_map
+
 
 def get_parser():
     """Return a command line parser."""
@@ -70,7 +158,7 @@ def get_parser():
                         help='Force Python 3 mode')
     parser.add_argument('--executable-path',
                         help='The path of the pylint executable.')
-    parser.add_argument('--no-rcfile',
+    parser.add_argument('--no-rcfile', dest="use_default_conf",
                         help='Specify to use the executable\'s default '
                         'configuration.',
                         action='store_true')
@@ -82,6 +170,7 @@ def main(argv):
     """The main entry."""
     parser = get_parser()
     opts, unknown = parser.parse_known_args(argv)
+    ret = 0
 
     pylint = opts.executable_path
     if pylint is None:
@@ -94,36 +183,25 @@ def main(argv):
     if opts.py3:
         is_pylint3(pylint)
 
-    cmd = [pylint]
-    if not opts.no_rcfile:
-        # We assume pylint is running in the top directory of the project,
-        # so load the pylintrc file from there if it's available.
-        pylintrc = os.path.abspath('pylintrc')
-        if not os.path.exists(pylintrc):
-            pylintrc = DEFAULT_PYLINTRC_PATH
-            # If we pass a non-existent rcfile to pylint, it'll happily ignore
-            # it.
-            assert os.path.exists(pylintrc), f'Could not find {pylintrc}'
-        cmd += ['--rcfile', pylintrc]
+    pylintrc_map = map_pyfiles_to_pylintrc(opts.use_default_conf, opts.files)
+    if not opts.use_default_conf:
+        first = True
+        for rc_dir in sorted(pylintrc_map):
+            pylintrc = os.path.join(rc_dir, 'pylintrc')
+            if first:
+                first = False
+                assert os.path.abspath(rc_dir) == os.path.abspath('.'), (
+                    f'{__file__}: pylintrc in top dir not first in list')
+                if not os.path.exists(pylintrc):
+                    pylintrc = DEFAULT_PYLINTRC_PATH
+            if not run_lint(pylint, unknown, list(pylintrc_map[rc_dir]),
+                            opts.init_hook, pylintrc):
+                ret = 1
+    # Not using rc files, pylint default behaviour.
+    elif not run_lint(pylint, unknown, opts.files, opts.init_hook):
+        ret = 1
 
-    cmd += unknown + opts.files
-
-    if opts.init_hook:
-        cmd += ['--init-hook', opts.init_hook]
-
-    try:
-        os.execvp(cmd[0], cmd)
-        return 0
-    except OSError as e:
-        if e.errno == errno.ENOENT:
-            print(f'{__file__}: unable to run `{cmd[0]}`: {e}',
-                  file=sys.stderr)
-            print(f'{__file__}: Try installing pylint: sudo apt-get install '
-                  f'{os.path.basename(cmd[0])}', file=sys.stderr)
-            return 1
-
-        raise
-
+    return ret
 
 if __name__ == '__main__':
     sys.exit(main(sys.argv[1:]))
