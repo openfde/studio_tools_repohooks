@@ -42,23 +42,32 @@ def timedelta_str(delta):
     total = delta.total_seconds()
     hours, rem = divmod(total, 3600)
     mins, secs = divmod(rem, 60)
-    ret = f'{int(secs)}.{delta.microseconds // 1000:03}s'
+    ret = '%i.%03is' % (secs, delta.microseconds // 1000)
     if mins:
-        ret = f'{int(mins)}m{ret}'
+        ret = '%im%s' % (mins, ret)
     if hours:
-        ret = f'{int(hours)}h{ret}'
+        ret = '%ih%s' % (hours, ret)
     return ret
 
 
-class CompletedProcess(subprocess.CompletedProcess):
+class CompletedProcess(getattr(subprocess, 'CompletedProcess', object)):
     """An object to store various attributes of a child process.
 
     This is akin to subprocess.CompletedProcess.
     """
 
+    # The linter is confused by the getattr usage above.
+    # TODO(vapier): Drop this once we're Python 3-only and we drop getattr.
+    # pylint: disable=bad-option-value,super-on-old-class
     def __init__(self, args=None, returncode=None, stdout=None, stderr=None):
-        super().__init__(
-            args=args, returncode=returncode, stdout=stdout, stderr=stderr)
+        if sys.version_info.major < 3:
+            self.args = args
+            self.stdout = stdout
+            self.stderr = stderr
+            self.returncode = returncode
+        else:
+            super().__init__(
+                args=args, returncode=returncode, stdout=stdout, stderr=stderr)
 
     @property
     def cmd(self):
@@ -81,27 +90,25 @@ class CalledProcessError(subprocess.CalledProcessError):
       returncode: The exit code of the process.
       cmd: The command that triggered this exception.
       msg: Short explanation of the error.
+      exception: The underlying Exception if available.
     """
 
-    def __init__(self, returncode, cmd, stdout=None, stderr=None, msg=None):
-        super().__init__(returncode, cmd, stdout, stderr=stderr)
+    def __init__(self, returncode, cmd, stdout=None, stderr=None, msg=None,
+                 exception=None):
+        if exception is not None and not isinstance(exception, Exception):
+            raise TypeError('exception must be an exception instance; got %r'
+                            % (exception,))
 
-        # The parent class will set |output|, so delete it. If Python ever drops
-        # this output/stdout compat logic, we can drop this to match.
+        super().__init__(returncode, cmd, stdout)
+        # The parent class will set |output|, so delete it.
         del self.output
-        self._stdout = stdout
-
+        # TODO(vapier): When we're Python 3-only, delete this assignment as the
+        # parent handles it for us.
+        self.stdout = stdout
+        # TODO(vapier): When we're Python 3-only, move stderr to the init above.
+        self.stderr = stderr
         self.msg = msg
-
-    @property
-    def stdout(self):
-        """Override parent's usage of .output"""
-        return self._stdout
-
-    @stdout.setter
-    def stdout(self, value):
-        """Override parent's usage of .output"""
-        self._stdout = value
+        self.exception = exception
 
     @property
     def cmdstr(self):
@@ -119,7 +126,7 @@ class CalledProcessError(subprocess.CalledProcessError):
           A summary string for this result.
         """
         items = [
-            f'return code: {self.returncode}; command: {self.cmdstr}',
+            'return code: %s; command: %s' % (self.returncode, self.cmdstr),
         ]
         if stderr and self.stderr:
             items.append(self.stderr)
@@ -173,7 +180,7 @@ def _kill_child_process(proc, int_timeout, kill_timeout, cmd, original_handler,
                 # Still doesn't want to die.  Too bad, so sad, time to die.
                 proc.kill()
         except EnvironmentError as e:
-            print(f'Ignoring unhandled exception in _kill_child_process: {e}',
+            print('Ignoring unhandled exception in _kill_child_process: %s' % e,
                   file=sys.stderr)
 
         # Ensure our child process has been reaped, but don't wait forever.
@@ -182,7 +189,7 @@ def _kill_child_process(proc, int_timeout, kill_timeout, cmd, original_handler,
     if not rh.signals.relay_signal(original_handler, signum, frame):
         # Mock up our own, matching exit code for signaling.
         raise TerminateCalledProcessError(
-            signum << 8, cmd, msg=f'Received signal {signum}')
+            signum << 8, cmd, msg='Received signal %i' % signum)
 
 
 class _Popen(subprocess.Popen):
@@ -198,7 +205,7 @@ class _Popen(subprocess.Popen):
     process has knowingly been waitpid'd already.
     """
 
-    # pylint: disable=arguments-differ,arguments-renamed
+    # pylint: disable=arguments-differ
     def send_signal(self, signum):
         if self.returncode is not None:
             # The original implementation in Popen allows signaling whatever
@@ -247,10 +254,11 @@ class _Popen(subprocess.Popen):
 
 
 # We use the keyword arg |input| which trips up pylint checks.
-# pylint: disable=redefined-builtin
+# pylint: disable=redefined-builtin,input-builtin
 def run(cmd, redirect_stdout=False, redirect_stderr=False, cwd=None, input=None,
         shell=False, env=None, extra_env=None, combine_stdout_stderr=False,
-        check=True, int_timeout=1, kill_timeout=1, capture_output=False):
+        check=True, int_timeout=1, kill_timeout=1, capture_output=False,
+        close_fds=True):
     """Runs a command.
 
     Args:
@@ -276,6 +284,7 @@ def run(cmd, redirect_stdout=False, redirect_stderr=False, cwd=None, input=None,
       kill_timeout: If we're interrupted, how long (in seconds) should we give
           the invoked process to shutdown from a SIGTERM before we SIGKILL it.
       capture_output: Set |redirect_stdout| and |redirect_stderr| to True.
+      close_fds: Whether to close all fds before running |cmd|.
 
     Returns:
       A CompletedProcess object.
@@ -364,32 +373,23 @@ def run(cmd, redirect_stdout=False, redirect_stderr=False, cwd=None, input=None,
     try:
         proc = _Popen(cmd, cwd=cwd, stdin=stdin, stdout=popen_stdout,
                       stderr=popen_stderr, shell=False, env=env,
-                      close_fds=True)
+                      close_fds=close_fds)
 
         old_sigint = signal.getsignal(signal.SIGINT)
         handler = functools.partial(_kill_child_process, proc, int_timeout,
                                     kill_timeout, cmd, old_sigint)
-        # We have to ignore ValueError in case we're run from a thread.
-        try:
-            signal.signal(signal.SIGINT, handler)
-        except ValueError:
-            old_sigint = None
+        signal.signal(signal.SIGINT, handler)
 
         old_sigterm = signal.getsignal(signal.SIGTERM)
         handler = functools.partial(_kill_child_process, proc, int_timeout,
                                     kill_timeout, cmd, old_sigterm)
-        try:
-            signal.signal(signal.SIGTERM, handler)
-        except ValueError:
-            old_sigterm = None
+        signal.signal(signal.SIGTERM, handler)
 
         try:
             (result.stdout, result.stderr) = proc.communicate(input)
         finally:
-            if old_sigint is not None:
-                signal.signal(signal.SIGINT, old_sigint)
-            if old_sigterm is not None:
-                signal.signal(signal.SIGTERM, old_sigterm)
+            signal.signal(signal.SIGINT, old_sigint)
+            signal.signal(signal.SIGTERM, old_sigterm)
 
             if popen_stdout:
                 # The linter is confused by how stdout is a file & an int.
@@ -408,9 +408,9 @@ def run(cmd, redirect_stdout=False, redirect_stderr=False, cwd=None, input=None,
         result.returncode = proc.returncode
 
         if check and proc.returncode:
-            msg = f'cwd={cwd}'
+            msg = 'cwd=%s' % cwd
             if extra_env:
-                msg += f', extra env={extra_env}'
+                msg += ', extra env=%s' % extra_env
             raise CalledProcessError(
                 result.returncode, result.cmd, msg=msg,
                 stdout=ensure_text(result.stdout),
@@ -429,7 +429,7 @@ def run(cmd, redirect_stdout=False, redirect_stderr=False, cwd=None, input=None,
             result = CompletedProcess(args=cmd, stderr=estr, returncode=255)
         else:
             raise CalledProcessError(
-                result.returncode, result.cmd, msg=estr,
+                result.returncode, result.cmd, msg=estr, exception=e,
                 stdout=ensure_text(result.stdout),
                 stderr=ensure_text(result.stderr)) from e
     finally:
@@ -445,4 +445,4 @@ def run(cmd, redirect_stdout=False, redirect_stderr=False, cwd=None, input=None,
     result.stderr = ensure_text(result.stderr)
 
     return result
-# pylint: enable=redefined-builtin
+# pylint: enable=redefined-builtin,input-builtin
