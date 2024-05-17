@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "34dae80c_54ba8706",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 117,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-05-17T14:09:34Z",
+      "side": 1,
+      "message": "```suggestion\n* `${REPO_PATH}`: The path to the project relative to the root.\n  e.g. `tools/repohooks`\n* `${REPO_PROJECT}`: The name of the project.\n  e.g. `platform/tools/repohooks`\n```",
+      "range": {
+        "startLine": 116,
+        "startChar": 0,
+        "endLine": 117,
+        "endChar": 45
+      },
+      "revId": "b4310eaa7fc028d2152344f65766e166fd94e61a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
