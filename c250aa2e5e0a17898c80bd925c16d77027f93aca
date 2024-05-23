@@ -3,6 +3,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "b52ec2b2_35357001",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-05-23T18:31:30Z",
+      "side": 1,
+      "message": "\"pylint: support per-directory pylintrc files\"\n\nit\u0027s not clear what \"for a git\" means",
+      "revId": "c250aa2e5e0a17898c80bd925c16d77027f93aca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "6304afde_42a3704a",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 2
@@ -32,6 +49,131 @@
       "side": 1,
       "message": "Common typo found: \"containg\" -- should it be \"containing\"?",
       "parentUuid": "6304afde_42a3704a",
+      "revId": "c250aa2e5e0a17898c80bd925c16d77027f93aca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a8bbd2db_7c00ce5c",
+        "filename": "tools/pylint.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-05-23T18:31:30Z",
+      "side": 1,
+      "message": "this should be above get_parser",
+      "revId": "c250aa2e5e0a17898c80bd925c16d77027f93aca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a0751047_87f95f6e",
+        "filename": "tools/pylint.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-05-23T18:31:30Z",
+      "side": 1,
+      "message": "please add typing to new functions",
+      "revId": "c250aa2e5e0a17898c80bd925c16d77027f93aca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "80aaecb4_21e1c0cb",
+        "filename": "tools/pylint.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 115,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-05-23T18:31:30Z",
+      "side": 1,
+      "message": "this is returning an int, but you return a bool everywhere else.  it should only be one type.",
+      "revId": "c250aa2e5e0a17898c80bd925c16d77027f93aca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "411a2dce_aaa6f8a7",
+        "filename": "tools/pylint.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 137,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-05-23T18:31:30Z",
+      "side": 1,
+      "message": "Please fix this ERROR reported by Common Typos: Common typo found: \"containg\" -- should it be \"containing\"?\n\nAnalyzer Description: Linter for catching common typos motivated by go/todo-fail and go/lol-codesearch. Shared with google3 common typos library go/common-typos.\nOwner: ayeaye-team@google.com\n\nCommon typo found: \"containg\" -- should it be \"containing\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line or include \u0027No-Typo-Check: \u003creason\u003e\u0027in the commit message.",
+      "range": {
+        "startLine": 137,
+        "startChar": 6,
+        "endLine": 137,
+        "endChar": 14
+      },
+      "revId": "c250aa2e5e0a17898c80bd925c16d77027f93aca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "13b0d20d_b51946fa",
+        "filename": "tools/pylint.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 145,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-05-23T18:31:30Z",
+      "side": 1,
+      "message": "comments are full sentences, and sentences end in periods",
+      "revId": "c250aa2e5e0a17898c80bd925c16d77027f93aca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5fd09175_06211679",
+        "filename": "tools/pylint.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 152,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-05-23T18:31:30Z",
+      "side": 1,
+      "message": "this is too much business logic in main.  please create some dedicated functions.",
+      "revId": "c250aa2e5e0a17898c80bd925c16d77027f93aca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f075edb7_6f7cef2b",
+        "filename": "tools/pylint.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 199,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-05-23T18:31:30Z",
+      "side": 1,
+      "message": "`return` values, don\u0027t use `sys.exit`",
       "revId": "c250aa2e5e0a17898c80bd925c16d77027f93aca",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
