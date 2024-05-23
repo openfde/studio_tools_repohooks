@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6304afde_42a3704a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1246512
+      },
+      "writtenOn": "2024-05-23T09:52:04Z",
+      "side": 1,
+      "message": "Could you please assist in with information about what lint complains about? \nThanks!",
+      "revId": "c250aa2e5e0a17898c80bd925c16d77027f93aca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
