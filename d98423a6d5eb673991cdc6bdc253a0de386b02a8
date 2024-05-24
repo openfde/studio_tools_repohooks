@@ -16,6 +16,24 @@
       "message": "self CR+1 doesn\u0027t really mean anything",
       "revId": "d98423a6d5eb673991cdc6bdc253a0de386b02a8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "57bbae08_475cba52",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1055888
+      },
+      "writtenOn": "2024-05-24T20:21:58Z",
+      "side": 1,
+      "message": "Oh, on my team we use it to mean \"this is ready for review,\" but I guess that\u0027s not broader standard practice.",
+      "parentUuid": "3d6587fc_c184f7ae",
+      "revId": "d98423a6d5eb673991cdc6bdc253a0de386b02a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
