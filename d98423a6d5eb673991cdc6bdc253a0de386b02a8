@@ -52,6 +52,24 @@
       "parentUuid": "57bbae08_475cba52",
       "revId": "d98423a6d5eb673991cdc6bdc253a0de386b02a8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5e44a601_382128c9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1055888
+      },
+      "writtenOn": "2024-05-24T20:26:56Z",
+      "side": 1,
+      "message": "Yeah.\nMy habit is older than the attention set feature, though (and also IMO sometimes a little more convenient, if everyone involved is onboard).\nAnyway, one way or the other, that\u0027s why I did it.",
+      "parentUuid": "02394f05_ca80c441",
+      "revId": "d98423a6d5eb673991cdc6bdc253a0de386b02a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
