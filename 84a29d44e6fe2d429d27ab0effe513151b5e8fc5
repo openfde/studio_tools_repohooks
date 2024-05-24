@@ -1,0 +1,196 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f5503785_bd34e293",
+        "filename": "tools/pylint.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-05-24T19:12:08Z",
+      "side": 1,
+      "message": "delete this blank line",
+      "fixSuggestions": [
+        {
+          "fixId": "a1c6dd7b_c2177f31",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "tools/pylint.py",
+              "range": {
+                "startLine": 24,
+                "startChar": 0,
+                "endLine": 25,
+                "endChar": 0
+              },
+              "replacement": ""
+            }
+          ]
+        }
+      ],
+      "revId": "84a29d44e6fe2d429d27ab0effe513151b5e8fc5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8fb38a39_b00d562d",
+        "filename": "tools/pylint.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-05-24T19:12:08Z",
+      "side": 1,
+      "message": "typing gets an exception for multiple imports",
+      "revId": "84a29d44e6fe2d429d27ab0effe513151b5e8fc5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "50f8cb61_bd5915f6",
+        "filename": "tools/pylint.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 107,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-05-24T19:12:08Z",
+      "side": 1,
+      "message": "2 blank lines between module-level funcs",
+      "revId": "84a29d44e6fe2d429d27ab0effe513151b5e8fc5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "74677ef1_8c4149eb",
+        "filename": "tools/pylint.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-05-24T19:12:08Z",
+      "side": 1,
+      "message": "don\u0027t use negative variable names like `no_` or `disable_`",
+      "revId": "84a29d44e6fe2d429d27ab0effe513151b5e8fc5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f87df965_c524a7ce",
+        "filename": "tools/pylint.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 151,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-05-24T19:12:08Z",
+      "side": 1,
+      "message": "you don\u0027t need `found`.  use `else` with the for loop instead.",
+      "fixSuggestions": [
+        {
+          "fixId": "cbc38de3_8dc012f7",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "tools/pylint.py",
+              "range": {
+                "startLine": 145,
+                "startChar": 0,
+                "endLine": 146,
+                "endChar": 0
+              },
+              "replacement": ""
+            },
+            {
+              "path": "tools/pylint.py",
+              "range": {
+                "startLine": 149,
+                "startChar": 0,
+                "endLine": 150,
+                "endChar": 0
+              },
+              "replacement": ""
+            },
+            {
+              "path": "tools/pylint.py",
+              "range": {
+                "startLine": 151,
+                "startChar": 0,
+                "endLine": 152,
+                "endChar": 0
+              },
+              "replacement": "        else:\n            assert False, f\u0027Failed to map file {f} to a pylintrc file.\u0027\n"
+            }
+          ]
+        }
+      ],
+      "revId": "84a29d44e6fe2d429d27ab0effe513151b5e8fc5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6dab4a90_b8de876c",
+        "filename": "tools/pylint.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 154,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-05-24T19:12:08Z",
+      "side": 1,
+      "message": "2 blank lines between module-level funcs",
+      "revId": "84a29d44e6fe2d429d27ab0effe513151b5e8fc5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d2d21540_393b901a",
+        "filename": "tools/pylint.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 174,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-05-24T19:12:08Z",
+      "side": 1,
+      "message": "`ret` suffices",
+      "revId": "84a29d44e6fe2d429d27ab0effe513151b5e8fc5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d2e5532e_a2b7bb23",
+        "filename": "tools/pylint.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 190,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-05-24T19:12:08Z",
+      "side": 1,
+      "message": "`.keys()` is redundant",
+      "revId": "84a29d44e6fe2d429d27ab0effe513151b5e8fc5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
