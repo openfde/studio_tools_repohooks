@@ -36,6 +36,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "16bff3ce_1f84744a",
+        "filename": "tools/pylint.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1246512
+      },
+      "writtenOn": "2024-05-24T20:51:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f5503785_bd34e293",
+      "revId": "84a29d44e6fe2d429d27ab0effe513151b5e8fc5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8fb38a39_b00d562d",
@@ -49,6 +67,24 @@
       "writtenOn": "2024-05-24T19:12:08Z",
       "side": 1,
       "message": "typing gets an exception for multiple imports",
+      "revId": "84a29d44e6fe2d429d27ab0effe513151b5e8fc5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "64ea296e_030dc066",
+        "filename": "tools/pylint.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1246512
+      },
+      "writtenOn": "2024-05-24T20:51:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8fb38a39_b00d562d",
       "revId": "84a29d44e6fe2d429d27ab0effe513151b5e8fc5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -70,6 +106,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "539aea5e_39deb88d",
+        "filename": "tools/pylint.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 107,
+      "author": {
+        "id": 1246512
+      },
+      "writtenOn": "2024-05-24T20:51:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "50f8cb61_bd5915f6",
+      "revId": "84a29d44e6fe2d429d27ab0effe513151b5e8fc5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "74677ef1_8c4149eb",
@@ -83,6 +137,24 @@
       "writtenOn": "2024-05-24T19:12:08Z",
       "side": 1,
       "message": "don\u0027t use negative variable names like `no_` or `disable_`",
+      "revId": "84a29d44e6fe2d429d27ab0effe513151b5e8fc5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b0245918_36bae972",
+        "filename": "tools/pylint.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1246512
+      },
+      "writtenOn": "2024-05-24T20:51:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "74677ef1_8c4149eb",
       "revId": "84a29d44e6fe2d429d27ab0effe513151b5e8fc5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -142,6 +214,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "dda23c42_90c6c658",
+        "filename": "tools/pylint.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 151,
+      "author": {
+        "id": 1246512
+      },
+      "writtenOn": "2024-05-24T20:51:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f87df965_c524a7ce",
+      "revId": "84a29d44e6fe2d429d27ab0effe513151b5e8fc5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6dab4a90_b8de876c",
@@ -155,6 +245,24 @@
       "writtenOn": "2024-05-24T19:12:08Z",
       "side": 1,
       "message": "2 blank lines between module-level funcs",
+      "revId": "84a29d44e6fe2d429d27ab0effe513151b5e8fc5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e066ef49_fe3d0ac6",
+        "filename": "tools/pylint.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 154,
+      "author": {
+        "id": 1246512
+      },
+      "writtenOn": "2024-05-24T20:51:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6dab4a90_b8de876c",
       "revId": "84a29d44e6fe2d429d27ab0effe513151b5e8fc5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -176,6 +284,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "932c083d_ae10a2d1",
+        "filename": "tools/pylint.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 174,
+      "author": {
+        "id": 1246512
+      },
+      "writtenOn": "2024-05-24T20:51:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d2d21540_393b901a",
+      "revId": "84a29d44e6fe2d429d27ab0effe513151b5e8fc5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d2e5532e_a2b7bb23",
@@ -189,6 +315,24 @@
       "writtenOn": "2024-05-24T19:12:08Z",
       "side": 1,
       "message": "`.keys()` is redundant",
+      "revId": "84a29d44e6fe2d429d27ab0effe513151b5e8fc5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fceb83ce_cec5e11c",
+        "filename": "tools/pylint.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 190,
+      "author": {
+        "id": 1246512
+      },
+      "writtenOn": "2024-05-24T20:51:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d2e5532e_a2b7bb23",
       "revId": "84a29d44e6fe2d429d27ab0effe513151b5e8fc5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
