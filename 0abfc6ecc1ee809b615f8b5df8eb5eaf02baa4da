@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "117557fe_302c871c",
+        "filename": "tools/pylint.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 63,
+      "author": {
+        "id": 1246512
+      },
+      "writtenOn": "2024-05-31T08:56:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e14651f9_41e4de57",
+      "revId": "0abfc6ecc1ee809b615f8b5df8eb5eaf02baa4da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "693081ba_a0240631",
@@ -41,6 +59,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d153a3b5_b898fd2d",
+        "filename": "tools/pylint.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1246512
+      },
+      "writtenOn": "2024-05-31T08:56:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "693081ba_a0240631",
+      "range": {
+        "startLine": 90,
+        "startChar": 0,
+        "endLine": 93,
+        "endChar": 24
+      },
+      "revId": "0abfc6ecc1ee809b615f8b5df8eb5eaf02baa4da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e9d1d6a3_f1a5fa75",
@@ -54,6 +96,24 @@
       "writtenOn": "2024-05-28T15:54:18Z",
       "side": 1,
       "message": "```suggestion\n                            files: List[str]) -\u003e Dict[str, Set[str]]:\n```",
+      "revId": "0abfc6ecc1ee809b615f8b5df8eb5eaf02baa4da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "18b605e3_1ab6aeb3",
+        "filename": "tools/pylint.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 107,
+      "author": {
+        "id": 1246512
+      },
+      "writtenOn": "2024-05-31T08:56:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e9d1d6a3_f1a5fa75",
       "revId": "0abfc6ecc1ee809b615f8b5df8eb5eaf02baa4da",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -103,6 +163,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1e7f4acd_4fec0e66",
+        "filename": "tools/pylint.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1246512
+      },
+      "writtenOn": "2024-05-31T08:56:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "73f0bd56_9611b892",
+      "revId": "0abfc6ecc1ee809b615f8b5df8eb5eaf02baa4da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9fccdb24_dcd2a906",
@@ -116,6 +194,24 @@
       "writtenOn": "2024-05-28T15:54:18Z",
       "side": 1,
       "message": "if we\u0027re in a big repo with many dirs \u0026 files, enumerating all the paths will be unnecessarily expensive.  really the only dirs we care about are the ones that are affected by `files`.  so what if instead you did something like:\n\n```\nsearch_dirs \u003d {os.path.dirname(x) for x in files}\nfor search_dir in search_dirs:\n  if os.path.exists(os.path.join(search_dir, \u0027pylintrc\u0027)):\n    ...\n```",
+      "revId": "0abfc6ecc1ee809b615f8b5df8eb5eaf02baa4da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "37040050_e43dedb5",
+        "filename": "tools/pylint.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 130,
+      "author": {
+        "id": 1246512
+      },
+      "writtenOn": "2024-05-31T08:56:13Z",
+      "side": 1,
+      "message": "We also need to look in the parent directories of the files.",
+      "parentUuid": "9fccdb24_dcd2a906",
       "revId": "0abfc6ecc1ee809b615f8b5df8eb5eaf02baa4da",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -143,6 +239,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7dab5d25_4f91c1ab",
+        "filename": "tools/pylint.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1246512
+      },
+      "writtenOn": "2024-05-31T08:56:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d2e1e732_e6a504f8",
+      "range": {
+        "startLine": 131,
+        "startChar": 0,
+        "endLine": 132,
+        "endChar": 38
+      },
+      "revId": "0abfc6ecc1ee809b615f8b5df8eb5eaf02baa4da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8a427469_71d8aefb",
@@ -160,6 +280,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "bb950bb4_64291c65",
+        "filename": "tools/pylint.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 148,
+      "author": {
+        "id": 1246512
+      },
+      "writtenOn": "2024-05-31T08:56:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8a427469_71d8aefb",
+      "revId": "0abfc6ecc1ee809b615f8b5df8eb5eaf02baa4da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8ab74902_2165b651",
@@ -173,6 +311,24 @@
       "writtenOn": "2024-05-28T15:54:18Z",
       "side": 1,
       "message": "```suggestion\n    parser.add_argument(\u0027--no-rcfile\u0027, dest\u003d\u0027use_default_conf\u0027,\n```",
+      "revId": "0abfc6ecc1ee809b615f8b5df8eb5eaf02baa4da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "99f3ca34_329830c7",
+        "filename": "tools/pylint.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 161,
+      "author": {
+        "id": 1246512
+      },
+      "writtenOn": "2024-05-31T08:56:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8ab74902_2165b651",
       "revId": "0abfc6ecc1ee809b615f8b5df8eb5eaf02baa4da",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
