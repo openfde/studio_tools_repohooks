@@ -31,6 +31,12 @@ del _path
 import rh.shell
 import rh.utils
 
+class IgnoreAction(argparse.Action):
+    def __call__(self, parser, namespace, values, option_string=None):
+        print(
+            f'The option `{option_string}` is deprecated and will be ignored.',
+            file=sys.stderr
+        )
 
 def get_parser():
     """Return a command line parser."""
@@ -44,11 +50,13 @@ def get_parser():
                         help='Fix any formatting errors automatically.')
     parser.add_argument('--commit', type=str, default='HEAD',
                         help='Specify the commit to validate.')
-    # While the formatter defaults to sorting imports, in the Android codebase,
-    # the standard import order doesn't match the formatter's, so flip the
-    # default to not sort imports, while letting callers override as desired.
-    parser.add_argument('--sort-imports', action='store_true',
-                        help='If true, imports will be sorted.')
+    parser.register('action', 'ignore', IgnoreAction)
+    # Historically, the formatter was not sorting the import the same way as in
+    # the Android codebase. Keeping the option to not break usages
+    parser.add_argument('--sort-imports', action='ignore',
+                        help='Deprecated, import are sorted by default')
+    parser.add_argument('--skip-sorting-imports', action='store_true',
+                        help='If true, imports will not be sorted.')
     parser.add_argument('files', nargs='*',
                         help='If specified, only consider differences in '
                              'these files.')
@@ -77,7 +85,7 @@ def main(argv):
     cmd = [opts.google_java_format_diff, '-p1', '--aosp', '-b', format_path]
     if opts.fix:
         cmd.extend(['-i'])
-    if not opts.sort_imports:
+    if opts.skip_sorting_imports:
         cmd.extend(['--skip-sorting-imports'])
 
     stdout = rh.utils.run(cmd, input=diff, capture_output=True).stdout
