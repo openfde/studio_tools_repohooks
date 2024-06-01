@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6972d815_299c6715",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-06-01T03:31:03Z",
+      "side": 1,
+      "message": "we use a prebuilt.  has that prebuilt been updated to include this ?",
+      "revId": "51c8a5f497458e1e936eacb4c85e24b2e81ccd14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f2673742_4336922f",
+        "filename": "tools/google-java-format.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-06-01T03:31:03Z",
+      "side": 1,
+      "message": "2 blank lines between module level definitions",
+      "revId": "51c8a5f497458e1e936eacb4c85e24b2e81ccd14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "048057fb_b40ca980",
+        "filename": "tools/google-java-format.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-06-01T03:31:03Z",
+      "side": 1,
+      "message": "you don\u0027t need to register it to use it.  just pass it as `action\u003d`.\n\nhttps://docs.python.org/3/library/argparse.html#action\n\nthat said, i don\u0027t think we need this.  make it a no-op, do an LSC to delete it in Android main (cs/ suggests there\u0027s only 11 users of it), and then delete the option here.",
+      "revId": "51c8a5f497458e1e936eacb4c85e24b2e81ccd14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
