@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "893953c3_d940e782",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2024-06-03T18:29:15Z",
+      "side": 1,
+      "message": "I believe so because:\n* current version in the tree is [v1.21.0](https://r.android.com/3001476)\n* v1.21.0 was [released in March 2024](https://github.com/google/google-java-format/releases/tag/v1.21.0)\n* [github commit](https://github.com/google/google-java-format/pull/370/files) to integrate this was merged in 2019.\n\nI have applied the formatting to the whole Bluetooth repo with aosp/3110401 and it worked fine.\n\nresolving this comment",
+      "parentUuid": "6972d815_299c6715",
+      "revId": "51c8a5f497458e1e936eacb4c85e24b2e81ccd14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f2673742_4336922f",
@@ -35,6 +53,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f35fb99d_4ec1e882",
+        "filename": "tools/google-java-format.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2024-06-03T18:29:15Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "f2673742_4336922f",
+      "revId": "51c8a5f497458e1e936eacb4c85e24b2e81ccd14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "048057fb_b40ca980",
@@ -48,6 +84,24 @@
       "writtenOn": "2024-06-01T03:31:03Z",
       "side": 1,
       "message": "you don\u0027t need to register it to use it.  just pass it as `action\u003d`.\n\nhttps://docs.python.org/3/library/argparse.html#action\n\nthat said, i don\u0027t think we need this.  make it a no-op, do an LSC to delete it in Android main (cs/ suggests there\u0027s only 11 users of it), and then delete the option here.",
+      "revId": "51c8a5f497458e1e936eacb4c85e24b2e81ccd14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "677825ca_9f26df8c",
+        "filename": "tools/google-java-format.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2024-06-03T18:29:15Z",
+      "side": 1,
+      "message": "Ack, I was wondering it myself. Will do it then.\nCL need to be moved internally first since a lot of these usage are not on AOSP",
+      "parentUuid": "048057fb_b40ca980",
       "revId": "51c8a5f497458e1e936eacb4c85e24b2e81ccd14",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
