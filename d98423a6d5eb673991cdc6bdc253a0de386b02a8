@@ -16,6 +16,24 @@
       "message": "if you delete the option entirely, upload will fail immediately for the projects whose PREUPLOAD.cfg hasn\u0027t been updated",
       "revId": "d98423a6d5eb673991cdc6bdc253a0de386b02a8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "18fb5c98_f5fc9c46",
+        "filename": "tools/google-java-format.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2024-06-03T21:14:51Z",
+      "side": 0,
+      "message": "Yes, I have uploaded ag/27660155 inside the following topic to do that:\n\nhttps://googleplex-android-review.git.corp.google.com/q/topic:%22google_java_format_sort_import_by_default%22\n\nI will upload this CL with associated aosp repository too.",
+      "parentUuid": "16acf5c0_13cf6cab",
+      "revId": "d98423a6d5eb673991cdc6bdc253a0de386b02a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
