@@ -104,6 +104,24 @@
       "parentUuid": "048057fb_b40ca980",
       "revId": "51c8a5f497458e1e936eacb4c85e24b2e81ccd14",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e3994a23_5ecd3c02",
+        "filename": "tools/google-java-format.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-06-03T18:33:16Z",
+      "side": 1,
+      "message": "not sure what you mean by moved internally.  the AOSP version of repohooks is automerged to the internal Android GoB host.  we only develop/merge repohooks CLs in AOSP.",
+      "parentUuid": "677825ca_9f26df8c",
+      "revId": "51c8a5f497458e1e936eacb4c85e24b2e81ccd14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }

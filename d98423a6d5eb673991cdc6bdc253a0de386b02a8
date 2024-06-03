@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "16acf5c0_13cf6cab",
+        "filename": "tools/google-java-format.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-06-03T18:33:16Z",
+      "side": 0,
+      "message": "if you delete the option entirely, upload will fail immediately for the projects whose PREUPLOAD.cfg hasn\u0027t been updated",
+      "revId": "d98423a6d5eb673991cdc6bdc253a0de386b02a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
