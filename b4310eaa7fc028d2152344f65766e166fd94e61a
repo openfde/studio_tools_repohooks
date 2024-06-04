@@ -22,6 +22,30 @@
       },
       "revId": "b4310eaa7fc028d2152344f65766e166fd94e61a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "64e71487_b9c69864",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 117,
+      "author": {
+        "id": 1061009
+      },
+      "writtenOn": "2024-06-04T12:05:10Z",
+      "side": 1,
+      "message": "Fix applied.",
+      "parentUuid": "34dae80c_54ba8706",
+      "range": {
+        "startLine": 116,
+        "startChar": 0,
+        "endLine": 117,
+        "endChar": 45
+      },
+      "revId": "b4310eaa7fc028d2152344f65766e166fd94e61a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
