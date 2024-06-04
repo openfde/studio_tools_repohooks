@@ -34,6 +34,24 @@
       "parentUuid": "16acf5c0_13cf6cab",
       "revId": "d98423a6d5eb673991cdc6bdc253a0de386b02a8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5958e437_90f4c320",
+        "filename": "tools/google-java-format.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-06-04T03:44:32Z",
+      "side": 0,
+      "message": "i don\u0027t know why you\u0027re making it this complicated.  leave the option in the parser, land this CL, update all the preupload config files, then delete the option.  no need for cross-host topics.",
+      "parentUuid": "18fb5c98_f5fc9c46",
+      "revId": "d98423a6d5eb673991cdc6bdc253a0de386b02a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
