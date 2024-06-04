@@ -52,6 +52,24 @@
       "parentUuid": "18fb5c98_f5fc9c46",
       "revId": "d98423a6d5eb673991cdc6bdc253a0de386b02a8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cc79f156_c34963b2",
+        "filename": "tools/google-java-format.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2024-06-04T15:25:43Z",
+      "side": 0,
+      "message": "Most of the time, when contributing to an external repository, people does not want this to happen as they don\u0027t trust the follow-up cleanup will be done.\n\nHence why I proceeded this way.\n\nBut I agree, landing in 2 times is easier.",
+      "parentUuid": "5958e437_90f4c320",
+      "revId": "d98423a6d5eb673991cdc6bdc253a0de386b02a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
