@@ -70,6 +70,24 @@
       "parentUuid": "5958e437_90f4c320",
       "revId": "d98423a6d5eb673991cdc6bdc253a0de386b02a8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6132bde4_125c7eb9",
+        "filename": "tools/google-java-format.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-06-05T18:32:44Z",
+      "side": 0,
+      "message": "i generally prefer to avoid landing multiple CLs across multiple repos \"atomically\".  it\u0027s disruptive for everyone, and a pita to coordinate, and rollback has a larger blast radius.  even if it means you have to write an extra CL or two to pull it off.\n\nyou\u0027ve posted the repohooks followup, so if you don\u0027t get around to cleaning up all the other repos, we can always force the hand by making it a failure ;).",
+      "parentUuid": "cc79f156_c34963b2",
+      "revId": "d98423a6d5eb673991cdc6bdc253a0de386b02a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
