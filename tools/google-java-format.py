@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# -*- coding:utf-8 -*-
 # Copyright 2016 The Android Open Source Project
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
@@ -14,6 +15,8 @@
 # limitations under the License.
 
 """Wrapper to run google-java-format to check for any malformatted changes."""
+
+from __future__ import print_function
 
 import argparse
 import os

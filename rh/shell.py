@@ -1,3 +1,4 @@
+# -*- coding:utf-8 -*-
 # Copyright 2016 The Android Open Source Project
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
@@ -14,6 +15,8 @@
 
 """Functions for working with shell code."""
 
+from __future__ import print_function
+
 import os
 import sys
 
@@ -21,6 +24,9 @@ _path = os.path.realpath(__file__ + '/../..')
 if sys.path[0] != _path:
     sys.path.insert(0, _path)
 del _path
+
+# pylint: disable=wrong-import-position
+from rh.sixish import string_types
 
 
 # For use by ShellQuote.  Match all characters that the shell might treat
@@ -150,7 +156,7 @@ def boolean_shell_value(sval, default):
     if sval is None:
         return default
 
-    if isinstance(sval, str):
+    if isinstance(sval, string_types):
         s = sval.lower()
         if s in ('yes', 'y', '1', 'true'):
             return True
