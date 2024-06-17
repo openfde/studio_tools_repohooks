@@ -1,0 +1,214 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d9e41b23_9d4ad7c6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-06-17T19:51:25Z",
+      "side": 1,
+      "message": "almost there i think.  hopefully this is the last review round.",
+      "revId": "4004af7e516d68028366699ec65fdbc5f45739ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4930c90e_efd3187f",
+        "filename": "tools/pylint.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-06-17T19:51:25Z",
+      "side": 1,
+      "message": "keep 2 blank lines",
+      "revId": "4004af7e516d68028366699ec65fdbc5f45739ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e07ceb9a_add7c5cd",
+        "filename": "tools/pylint.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-06-17T19:51:25Z",
+      "side": 1,
+      "message": "```suggestion\n        # No files to analyze for this pylintrc file.\n```",
+      "revId": "4004af7e516d68028366699ec65fdbc5f45739ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "92a240a2_01e60d78",
+        "filename": "tools/pylint.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-06-17T19:51:25Z",
+      "side": 1,
+      "message": "```suggestion\n    if result.returncode:\n```",
+      "revId": "4004af7e516d68028366699ec65fdbc5f45739ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ac58b725_4220bd51",
+        "filename": "tools/pylint.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 110,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-06-17T19:51:25Z",
+      "side": 1,
+      "message": "```suggestion\n                                   pylintrc_map: Dict[str, Set[str]]) -\u003e None:\n```",
+      "revId": "4004af7e516d68028366699ec65fdbc5f45739ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b4386b3c_b454f0ea",
+        "filename": "tools/pylint.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 130,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-06-17T19:51:25Z",
+      "side": 1,
+      "message": "```suggestion\n            pylintrc_map.setdefault(key, set())\n```",
+      "revId": "4004af7e516d68028366699ec65fdbc5f45739ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6afe4d96_d843fb6c",
+        "filename": "tools/pylint.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 134,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-06-17T19:51:25Z",
+      "side": 1,
+      "message": "`key` is already abspath at the top of the func, so you don\u0027t need to keep resolving it.\n\n```suggestion\n        key \u003d os.path.dirname(key) + os.sep\n```",
+      "revId": "4004af7e516d68028366699ec65fdbc5f45739ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c5215dd0_3e47dff9",
+        "filename": "tools/pylint.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 141,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-06-17T19:51:25Z",
+      "side": 1,
+      "message": "closing `\"\"\"` goes on line by itself",
+      "revId": "4004af7e516d68028366699ec65fdbc5f45739ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "461f78d5_4846db24",
+        "filename": "tools/pylint.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 154,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-06-17T19:51:25Z",
+      "side": 1,
+      "message": "be consistent with quotes",
+      "revId": "4004af7e516d68028366699ec65fdbc5f45739ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c3b02a4f_0e75e1ab",
+        "filename": "tools/pylint.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 164,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-06-17T19:51:25Z",
+      "side": 1,
+      "message": "this isn\u0027t a stable sort.  i think letting it sort using default suffices since the only thing we want to make sure is that longer values (subdirs) come after shorter values (parents).  siblings don\u0027t matter (e.g. /var/fo-o/ and /var/fo/ and /var/foo/).  also see below.\n\n```suggestion\n    rc_dir_names \u003d sorted(pylintrc_map, reverse\u003dTrue)\n```",
+      "range": {
+        "startLine": 163,
+        "startChar": 0,
+        "endLine": 164,
+        "endChar": 39
+      },
+      "revId": "4004af7e516d68028366699ec65fdbc5f45739ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fdb9f4cd_85076b96",
+        "filename": "tools/pylint.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 169,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-06-17T19:51:25Z",
+      "side": 1,
+      "message": "this is a substring search which we def don\u0027t want.  pathological situation like `/home/foo/` showing up under `/home/bar/home/foo/`.  pretty sure we just want a prefix check.\n\n```suggestion\n            # The pylintrc map keys always have trailing /.\n            if f_full.startswith(rc_dir):\n```",
+      "revId": "4004af7e516d68028366699ec65fdbc5f45739ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bfc83f3e_69d17f50",
+        "filename": "tools/pylint.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 222,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-06-17T19:51:25Z",
+      "side": 1,
+      "message": "instead of pulling the value back out, get it from the for loop which already iterates over the map\n\nprob also sort the values to make sure the input files passed to the linter is stable.  i\u0027ve seen pylint in the past behave differently based on ordering of inputs :(, so we should make sure the weirdness is semi-consistent at least.\n\n```\nfor rc_dir, files in sorted(pylintrc_map.items()):\n  ...\n  if not run_lint(pylint, unknown, sorted(files)),\n```",
+      "revId": "4004af7e516d68028366699ec65fdbc5f45739ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
