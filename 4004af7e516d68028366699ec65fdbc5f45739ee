@@ -35,6 +35,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1e4fefa6_77f2cabb",
+        "filename": "tools/pylint.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1246512
+      },
+      "writtenOn": "2024-06-24T11:34:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4930c90e_efd3187f",
+      "revId": "4004af7e516d68028366699ec65fdbc5f45739ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e07ceb9a_add7c5cd",
@@ -48,6 +66,24 @@
       "writtenOn": "2024-06-17T19:51:25Z",
       "side": 1,
       "message": "```suggestion\n        # No files to analyze for this pylintrc file.\n```",
+      "revId": "4004af7e516d68028366699ec65fdbc5f45739ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5ae99b97_aa903cca",
+        "filename": "tools/pylint.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1246512
+      },
+      "writtenOn": "2024-06-24T11:34:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e07ceb9a_add7c5cd",
       "revId": "4004af7e516d68028366699ec65fdbc5f45739ee",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -69,6 +105,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "788930e3_eb9bdc97",
+        "filename": "tools/pylint.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1246512
+      },
+      "writtenOn": "2024-06-24T11:34:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "92a240a2_01e60d78",
+      "revId": "4004af7e516d68028366699ec65fdbc5f45739ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ac58b725_4220bd51",
@@ -82,6 +136,24 @@
       "writtenOn": "2024-06-17T19:51:25Z",
       "side": 1,
       "message": "```suggestion\n                                   pylintrc_map: Dict[str, Set[str]]) -\u003e None:\n```",
+      "revId": "4004af7e516d68028366699ec65fdbc5f45739ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8dd03ee2_f645e3a8",
+        "filename": "tools/pylint.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 110,
+      "author": {
+        "id": 1246512
+      },
+      "writtenOn": "2024-06-24T11:34:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ac58b725_4220bd51",
       "revId": "4004af7e516d68028366699ec65fdbc5f45739ee",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -103,6 +175,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "0f2d2ada_1822d1de",
+        "filename": "tools/pylint.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 130,
+      "author": {
+        "id": 1246512
+      },
+      "writtenOn": "2024-06-24T11:34:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b4386b3c_b454f0ea",
+      "revId": "4004af7e516d68028366699ec65fdbc5f45739ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6afe4d96_d843fb6c",
@@ -116,6 +206,24 @@
       "writtenOn": "2024-06-17T19:51:25Z",
       "side": 1,
       "message": "`key` is already abspath at the top of the func, so you don\u0027t need to keep resolving it.\n\n```suggestion\n        key \u003d os.path.dirname(key) + os.sep\n```",
+      "revId": "4004af7e516d68028366699ec65fdbc5f45739ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "92628fc6_6ff01063",
+        "filename": "tools/pylint.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 134,
+      "author": {
+        "id": 1246512
+      },
+      "writtenOn": "2024-06-24T11:34:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6afe4d96_d843fb6c",
       "revId": "4004af7e516d68028366699ec65fdbc5f45739ee",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -137,6 +245,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5a70c0db_5837b39e",
+        "filename": "tools/pylint.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 141,
+      "author": {
+        "id": 1246512
+      },
+      "writtenOn": "2024-06-24T11:34:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c5215dd0_3e47dff9",
+      "revId": "4004af7e516d68028366699ec65fdbc5f45739ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "461f78d5_4846db24",
@@ -150,6 +276,24 @@
       "writtenOn": "2024-06-17T19:51:25Z",
       "side": 1,
       "message": "be consistent with quotes",
+      "revId": "4004af7e516d68028366699ec65fdbc5f45739ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "69a4469b_33591fc9",
+        "filename": "tools/pylint.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 154,
+      "author": {
+        "id": 1246512
+      },
+      "writtenOn": "2024-06-24T11:34:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "461f78d5_4846db24",
       "revId": "4004af7e516d68028366699ec65fdbc5f45739ee",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -177,6 +321,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4093aa6c_3a8c2cc3",
+        "filename": "tools/pylint.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 164,
+      "author": {
+        "id": 1246512
+      },
+      "writtenOn": "2024-06-24T11:34:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c3b02a4f_0e75e1ab",
+      "range": {
+        "startLine": 163,
+        "startChar": 0,
+        "endLine": 164,
+        "endChar": 39
+      },
+      "revId": "4004af7e516d68028366699ec65fdbc5f45739ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "fdb9f4cd_85076b96",
@@ -194,6 +362,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4a8a6a3a_49429731",
+        "filename": "tools/pylint.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 169,
+      "author": {
+        "id": 1246512
+      },
+      "writtenOn": "2024-06-24T11:34:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fdb9f4cd_85076b96",
+      "revId": "4004af7e516d68028366699ec65fdbc5f45739ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "bfc83f3e_69d17f50",
@@ -207,6 +393,24 @@
       "writtenOn": "2024-06-17T19:51:25Z",
       "side": 1,
       "message": "instead of pulling the value back out, get it from the for loop which already iterates over the map\n\nprob also sort the values to make sure the input files passed to the linter is stable.  i\u0027ve seen pylint in the past behave differently based on ordering of inputs :(, so we should make sure the weirdness is semi-consistent at least.\n\n```\nfor rc_dir, files in sorted(pylintrc_map.items()):\n  ...\n  if not run_lint(pylint, unknown, sorted(files)),\n```",
+      "revId": "4004af7e516d68028366699ec65fdbc5f45739ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5bb04d03_baf3b45b",
+        "filename": "tools/pylint.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 222,
+      "author": {
+        "id": 1246512
+      },
+      "writtenOn": "2024-06-24T11:34:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bfc83f3e_69d17f50",
       "revId": "4004af7e516d68028366699ec65fdbc5f45739ee",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
