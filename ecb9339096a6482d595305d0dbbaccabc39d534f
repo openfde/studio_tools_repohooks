@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "42704505_448d7f14",
+        "filename": "tools/pylint.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 232,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-06-27T21:18:18Z",
+      "side": 1,
+      "message": "2 blank lines please",
+      "revId": "ecb9339096a6482d595305d0dbbaccabc39d534f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
