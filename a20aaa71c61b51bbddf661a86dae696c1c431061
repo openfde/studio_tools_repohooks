@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3c84732c_8ed749c0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1246512
+      },
+      "writtenOn": "2024-07-02T12:54:25Z",
+      "side": 1,
+      "message": "Thank you for the review.\n\n\nAre there any other reviewers that should be added?AOSP now requires +2 from two reviewers, could you please suggest additional reviewers to add?",
+      "revId": "a20aaa71c61b51bbddf661a86dae696c1c431061",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
