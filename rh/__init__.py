@@ -1,3 +1,4 @@
+# -*- coding:utf-8 -*-
 # Copyright 2016 The Android Open Source Project
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
@@ -13,6 +14,8 @@
 # limitations under the License.
 
 """Common repohook objects/constants."""
+
+from __future__ import print_function
 
 import collections
 
