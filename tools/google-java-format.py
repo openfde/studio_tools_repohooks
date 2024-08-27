@@ -44,11 +44,8 @@ def get_parser():
                         help='Fix any formatting errors automatically.')
     parser.add_argument('--commit', type=str, default='HEAD',
                         help='Specify the commit to validate.')
-    # While the formatter defaults to sorting imports, in the Android codebase,
-    # the standard import order doesn't match the formatter's, so flip the
-    # default to not sort imports, while letting callers override as desired.
-    parser.add_argument('--sort-imports', action='store_true',
-                        help='If true, imports will be sorted.')
+    parser.add_argument('--skip-sorting-imports', action='store_true',
+                        help='If true, imports will not be sorted.')
     parser.add_argument('files', nargs='*',
                         help='If specified, only consider differences in '
                              'these files.')
@@ -84,9 +81,15 @@ def main(argv):
     	format_path,
     ]
     if opts.fix:
+<<<<<<< HEAD   (4ac8a5 Snap for 9446185 from ffb3d1c1972a116e651a1da0ecc88155daecdf)
         format_cmd.extend(['-i'])
     if not opts.sort_imports:
         format_cmd.extend(['--skip-sorting-imports'])
+=======
+        cmd.extend(['-i'])
+    if opts.skip_sorting_imports:
+        cmd.extend(['--skip-sorting-imports'])
+>>>>>>> BRANCH (995f35 pylint: fix infinite loop in map_pyfiles_to_pylintrc)
 
     format_cmd_result = rh.utils.run(
     	format_cmd, input=diff, capture_output=True)
