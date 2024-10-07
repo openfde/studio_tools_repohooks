@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0bf5fd20_336b8f8a",
+        "filename": "rh/hooks.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 500,
+      "author": {
+        "id": 3495086
+      },
+      "writtenOn": "2024-10-07T16:29:17Z",
+      "side": 1,
+      "message": "Let\u0027s update the docstring to state that \u0027Fix:\u0027 is also acceptable.",
+      "revId": "64b715535efd3b35f55bf42ee56fb231b92d2062",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
