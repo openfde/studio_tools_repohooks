@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fbac1ec3_060688bb",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1648079
+      },
+      "writtenOn": "2024-11-07T20:45:22Z",
+      "side": 1,
+      "message": "could you quantify this based on your test done on packages/modules/Bluetooth? Given that git push is probably the slowest in the critical path, I think everything less than 1s increase is acceptable.",
+      "revId": "d78712f6795e73b643154df2942d77f03e72007b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
