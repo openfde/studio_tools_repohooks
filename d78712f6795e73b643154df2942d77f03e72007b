@@ -16,6 +16,24 @@
       "message": "could you quantify this based on your test done on packages/modules/Bluetooth? Given that git push is probably the slowest in the critical path, I think everything less than 1s increase is acceptable.",
       "revId": "d78712f6795e73b643154df2942d77f03e72007b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c6df18d4_35b0b30c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2024-11-08T02:11:33Z",
+      "side": 1,
+      "message": "Before I put some data, just a bit of history.\nRepo upload was initially running all the hooks in sequence, which was taking forever. But since aosp/2636770 there is some async.\nSo even if this change make it slower than current state, we are still way faster than what it was before.\n\n(Also some improvement are made in parallel like b/330929464#comment9 that improve google-java-format by close to 50x, currently only at ~20x but there are some known change that could give an extra 3x)\n\nMy test were done in package/modules/Bluetooth with:\n```\nrepo upload . --cbr\n```\n\nand a relation chain of 11 CLs (some are small, some around 500 lines of change -- aosp/3336196 and all its ancestor)\n\n----\n\nI run the experiment with a few scenario. \nCase 1:\n* without the fix\n* using yes to validate the prompt and run all the formatter\n\nCase 2:\n* without the fix\n* manually press `n \u003center\u003e` during execution to anticipate skipping the formatter\n\nCase 3:\n* with the fix\n\nCase 4:\n* by limiting the number of worker to 1 to emulate the behavior \"back in the day\"\n\nNote that only case 3 \u0026 4 will allow to upload the change without using `--ignore-hooks`\n\n----\n\nCase 1:\n`( yes | repo upload . --cbr --ignore-hooks -n -y; )`  144.49s user 26.48s system 803% cpu 21.271 total\n\nCase 2:\n`repo upload . --cbr --ignore-hooks -n -y`  146.13s user 25.34s system 856% cpu 20.021 total\n\nCase 3:\n`repo upload . --cbr -n -y` 144.92s user 24.94s system 523% cpu 32.458 total\n\nCase 4:\n`repo upload . --cbr -n -y`  140.28s user 25.46s system 396% cpu 41.822 total\n\n\n---\n\nSo this is slowing down the hook check of approximately 50% but it will allow people to actually use the repo upload command correctly.\nI personally am fine with this slight slow down, if this means that I don\u0027t have to run it twice (first time it shows error, offer a prompt to run the fix, you do it, notice nothing has change, so re-run upload with `--no-verify`... or you start getting use of ignore-hooks and you upload knowing there may be format error but nobody will knows because gerrit doesn\u0027t enforce all lint...)\n\nFYI: None of these time include the git push operation\n\n----\n\nIf you have some hint about how we can fix the initial issue that checkstyle and clang-format are failing to access the .lock index at the same time, that may be even better, but I personally don\u0027t know how to do that.",
+      "parentUuid": "fbac1ec3_060688bb",
+      "revId": "d78712f6795e73b643154df2942d77f03e72007b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
