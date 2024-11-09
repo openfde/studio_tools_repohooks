@@ -34,6 +34,24 @@
       "parentUuid": "fbac1ec3_060688bb",
       "revId": "d78712f6795e73b643154df2942d77f03e72007b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9d375519_ebb61688",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1648079
+      },
+      "writtenOn": "2024-11-09T00:12:33Z",
+      "side": 1,
+      "message": "Thanks! I checked the linked bug and, some linked there too. I was able to reproduce the issue once (the very first time), but not after that. I suspect multiple jobs are creating git trees at the same time since the lock is needed only for write operations.\n\nI can\u0027t think of a good way to fix the issue unless we create framework around hooks so at most one tree is created per commit. I don\u0027t think it\u0027s worth pursuing that as we want to rely more on AyeAye for this anyways.\n\nWhile adding 10s is not great, it\u0027s better than broken state that we have today. The change still lgtm.",
+      "parentUuid": "c6df18d4_35b0b30c",
+      "revId": "d78712f6795e73b643154df2942d77f03e72007b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
