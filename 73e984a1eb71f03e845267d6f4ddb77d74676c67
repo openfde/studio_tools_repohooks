@@ -1,0 +1,49 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e449b002_61c1e8d6",
+        "filename": "rh/utils.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 431,
+      "author": {
+        "id": 3495086
+      },
+      "writtenOn": "2024-12-05T22:18:38Z",
+      "side": 1,
+      "message": "Is `\u003d` actually the operator you want to use, or do you want `+\u003d`? (If stderr/stdout have actual content, are you really looking to replace that content rather than append?)",
+      "fixSuggestions": [
+        {
+          "fixId": "39328610_d39250e9",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "rh/utils.py",
+              "range": {
+                "startLine": 431,
+                "startChar": 0,
+                "endLine": 432,
+                "endChar": 0
+              },
+              "replacement": "                result.stdout +\u003d estr\n"
+            },
+            {
+              "path": "rh/utils.py",
+              "range": {
+                "startLine": 433,
+                "startChar": 0,
+                "endLine": 434,
+                "endChar": 0
+              },
+              "replacement": "                result.stderr +\u003d estr\n"
+            }
+          ]
+        }
+      ],
+      "revId": "73e984a1eb71f03e845267d6f4ddb77d74676c67",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
