@@ -62,6 +62,24 @@
       "parentUuid": "e449b002_61c1e8d6",
       "revId": "73e984a1eb71f03e845267d6f4ddb77d74676c67",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f35d08eb_10df295c",
+        "filename": "rh/utils.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 431,
+      "author": {
+        "id": 3495086
+      },
+      "writtenOn": "2024-12-06T15:58:32Z",
+      "side": 1,
+      "message": "Oops, didn\u0027t read that closely enough. In my mind result was still the one from the try block so this would be overwriting the content that might have gotten into these field at e.g. line 398.",
+      "parentUuid": "8e4de46f_c3c1512e",
+      "revId": "73e984a1eb71f03e845267d6f4ddb77d74676c67",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
