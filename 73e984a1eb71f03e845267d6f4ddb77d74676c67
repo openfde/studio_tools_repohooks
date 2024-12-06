@@ -44,6 +44,24 @@
       ],
       "revId": "73e984a1eb71f03e845267d6f4ddb77d74676c67",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8e4de46f_c3c1512e",
+        "filename": "rh/utils.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 431,
+      "author": {
+        "id": 3552976
+      },
+      "writtenOn": "2024-12-06T00:59:14Z",
+      "side": 1,
+      "message": "There is no existing content, we just created the CompletedProcess object on line 429 with the defaults of None for stdout and stderr. The only output in this OSError exception case is the text that we construct in estr from the exception.",
+      "parentUuid": "e449b002_61c1e8d6",
+      "revId": "73e984a1eb71f03e845267d6f4ddb77d74676c67",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
