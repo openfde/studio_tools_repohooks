@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6e185398_3c1ff8c3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1550296
+      },
+      "writtenOn": "2024-12-18T12:46:25Z",
+      "side": 1,
+      "message": "Looks the the pylint shipped with glinux is broken, and a lot of options defined in our pylintrc are no longer valid...\n\nbtw, do we have a formatter here?",
+      "revId": "48d808ca63bb1152b391ccef99a53c0b761f99da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
