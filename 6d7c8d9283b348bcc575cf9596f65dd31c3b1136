@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4295fb1e_36693740",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 3495086
+      },
+      "writtenOn": "2024-12-18T16:48:21Z",
+      "side": 1,
+      "message": "```suggestion\nThis will ignore **all** hook errors and not just specific ones.\n```",
+      "revId": "6d7c8d9283b348bcc575cf9596f65dd31c3b1136",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
