@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "38f72baa_77ec6560",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1550296
+      },
+      "writtenOn": "2024-12-18T08:49:04Z",
+      "side": 1,
+      "message": "Thanks for the review and suggestions!\n\nI\u0027ll upload another patch for fixing the style issues, but I probably won\u0027t have cycle to do major refactor now. Feel free to change it if you want.",
+      "revId": "82ba8f2745247f78b568b99845a886f7d0bb0899",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d6a22d02_e1d8bc49",
@@ -76,6 +93,24 @@
       "writtenOn": "2024-12-18T08:13:17Z",
       "side": 1,
       "message": "why does this need to be a dedicated tool ?  by putting it in a sep process, you aren\u0027t reusing the existing content that the common hook code loaded into memory.  i.e. you\u0027re running git on every file to read data that has already been loaded.\n\nlook at pre-upload.py:_run_project_hooks_in_cwd -- it loads the diff via git and passes it to the hooks.  since you\u0027re only checking newly created files, the diff will contain the full conent, so you don\u0027t have to use rh.git.get_file_content at all.",
+      "revId": "82ba8f2745247f78b568b99845a886f7d0bb0899",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "eaa27147_a1b9ce92",
+        "filename": "tools/check_aosp_license.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1550296
+      },
+      "writtenOn": "2024-12-18T08:49:04Z",
+      "side": 1,
+      "message": "Thanks for the questions.\n\n\u003e why does this need to be a dedicated tool ? \n\nOne pros in my mind is that this can be invoked without repo so that it can be easily reused at other places (integrated into other tools when needed).",
+      "parentUuid": "ed45dc42_0fddef9f",
       "revId": "82ba8f2745247f78b568b99845a886f7d0bb0899",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
