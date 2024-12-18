@@ -36,6 +36,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9d68fb96_6bee039d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1550296
+      },
+      "writtenOn": "2024-12-18T16:22:44Z",
+      "side": 1,
+      "message": "Cool, thanks!",
+      "parentUuid": "cdf29c72_5f2aa06d",
+      "revId": "48d808ca63bb1152b391ccef99a53c0b761f99da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "fee460db_99977156",
@@ -49,6 +67,30 @@
       "writtenOn": "2024-12-18T16:03:11Z",
       "side": 1,
       "message": "this fits on one line now",
+      "range": {
+        "startLine": 71,
+        "startChar": 0,
+        "endLine": 73,
+        "endChar": 5
+      },
+      "revId": "48d808ca63bb1152b391ccef99a53c0b761f99da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "75c8f323_39bc1302",
+        "filename": "tools/check_aosp_license.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1550296
+      },
+      "writtenOn": "2024-12-18T16:22:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fee460db_99977156",
       "range": {
         "startLine": 71,
         "startChar": 0,
