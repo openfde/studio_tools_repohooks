@@ -16,6 +16,24 @@
       "message": "```suggestion\nThis will ignore **all** hook errors and not just specific ones.\n```",
       "revId": "6d7c8d9283b348bcc575cf9596f65dd31c3b1136",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0baef82a_3d07c5ea",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-12-18T18:13:26Z",
+      "side": 1,
+      "message": "Fix applied.",
+      "parentUuid": "4295fb1e_36693740",
+      "revId": "6d7c8d9283b348bcc575cf9596f65dd31c3b1136",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
