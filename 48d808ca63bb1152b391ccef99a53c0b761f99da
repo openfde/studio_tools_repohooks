@@ -16,6 +16,47 @@
       "message": "Looks the the pylint shipped with glinux is broken, and a lot of options defined in our pylintrc are no longer valid...\n\nbtw, do we have a formatter here?",
       "revId": "48d808ca63bb1152b391ccef99a53c0b761f99da",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cdf29c72_5f2aa06d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-12-18T16:03:11Z",
+      "side": 1,
+      "message": "b/382098607 is tracking pylint troubles\n\ni have a CL locally for black formatting, but i need to reformat the codebase first",
+      "parentUuid": "6e185398_3c1ff8c3",
+      "revId": "48d808ca63bb1152b391ccef99a53c0b761f99da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fee460db_99977156",
+        "filename": "tools/check_aosp_license.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-12-18T16:03:11Z",
+      "side": 1,
+      "message": "this fits on one line now",
+      "range": {
+        "startLine": 71,
+        "startChar": 0,
+        "endLine": 73,
+        "endChar": 5
+      },
+      "revId": "48d808ca63bb1152b391ccef99a53c0b761f99da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
