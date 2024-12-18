@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e6779855_42bc8391",
+        "filename": "rh/hooks.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 501,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-12-18T07:27:25Z",
+      "side": 0,
+      "message": "the use of this variable is intentional.  it makes it easier to compare against other footer checks in here to keep them in sync, and to possibly unify them with (yet another) helper function.  just look at all the check funcs with `field \u003d \"...\"` in them.\n\ni get that you made the change because you adjusted the regex, but you can do that without touching the other places.",
+      "revId": "2036f4659ac04ac8cc73bda58aad214bf6888898",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
