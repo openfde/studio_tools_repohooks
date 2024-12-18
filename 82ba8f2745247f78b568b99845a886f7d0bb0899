@@ -1,0 +1,512 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d6a22d02_e1d8bc49",
+        "filename": "rh/hooks.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 351,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-12-18T08:13:17Z",
+      "side": 1,
+      "message": "constants should be tuples",
+      "fixSuggestions": [
+        {
+          "fixId": "27ced0e2_15515ab6",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "rh/hooks.py",
+              "range": {
+                "startLine": 351,
+                "startChar": 0,
+                "endLine": 352,
+                "endChar": 0
+              },
+              "replacement": "    include_list \u003d (\n"
+            },
+            {
+              "path": "rh/hooks.py",
+              "range": {
+                "startLine": 366,
+                "startChar": 0,
+                "endLine": 367,
+                "endChar": 0
+              },
+              "replacement": "    )\n"
+            }
+          ]
+        }
+      ],
+      "revId": "82ba8f2745247f78b568b99845a886f7d0bb0899",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dadf640b_fd41e5b5",
+        "filename": "rh/hooks.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 353,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-12-18T08:13:17Z",
+      "side": 1,
+      "message": "instead of duplicating these regexes, create a single one.  look at xmllint as an example.",
+      "revId": "82ba8f2745247f78b568b99845a886f7d0bb0899",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ed45dc42_0fddef9f",
+        "filename": "tools/check_aosp_license.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-12-18T08:13:17Z",
+      "side": 1,
+      "message": "why does this need to be a dedicated tool ?  by putting it in a sep process, you aren\u0027t reusing the existing content that the common hook code loaded into memory.  i.e. you\u0027re running git on every file to read data that has already been loaded.\n\nlook at pre-upload.py:_run_project_hooks_in_cwd -- it loads the diff via git and passes it to the hooks.  since you\u0027re only checking newly created files, the diff will contain the full conent, so you don\u0027t have to use rh.git.get_file_content at all.",
+      "revId": "82ba8f2745247f78b568b99845a886f7d0bb0899",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5df08061_495be159",
+        "filename": "tools/check_aosp_license.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-12-18T08:13:17Z",
+      "side": 1,
+      "message": "module constants should be uppercase",
+      "fixSuggestions": [
+        {
+          "fixId": "a6ef0249_84957ed2",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "tools/check_aosp_license.py",
+              "range": {
+                "startLine": 57,
+                "startChar": 0,
+                "endLine": 58,
+                "endChar": 0
+              },
+              "replacement": "LICENSE_RE \u003d re.compile(AOSP_LICENSE_HEADER, re.MULTILINE)\n"
+            },
+            {
+              "path": "tools/check_aosp_license.py",
+              "range": {
+                "startLine": 65,
+                "startChar": 0,
+                "endLine": 66,
+                "endChar": 0
+              },
+              "replacement": "    return LICENSE_RE.search(contents) is not None\n"
+            }
+          ]
+        }
+      ],
+      "revId": "82ba8f2745247f78b568b99845a886f7d0bb0899",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5b6ca384_c0717f0c",
+        "filename": "tools/check_aosp_license.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-12-18T08:13:17Z",
+      "side": 1,
+      "message": "argparse.ArgumentParser description should always be set to `__doc__` in tools",
+      "fixSuggestions": [
+        {
+          "fixId": "7a9ec091_550d1467",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "tools/check_aosp_license.py",
+              "range": {
+                "startLine": 69,
+                "startChar": 0,
+                "endLine": 74,
+                "endChar": 0
+              },
+              "replacement": "    parser \u003d argparse.ArgumentParser(description\u003d__doc__)\n"
+            }
+          ]
+        }
+      ],
+      "revId": "82ba8f2745247f78b568b99845a886f7d0bb0899",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4ecccaa8_ebf103ee",
+        "filename": "tools/check_aosp_license.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-12-18T08:13:17Z",
+      "side": 1,
+      "message": "\"file paths\" is redundant.  simply \"files\" suffices here.",
+      "fixSuggestions": [
+        {
+          "fixId": "1abe1379_ce9365e4",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "tools/check_aosp_license.py",
+              "range": {
+                "startLine": 75,
+                "startChar": 0,
+                "endLine": 76,
+                "endChar": 0
+              },
+              "replacement": "        \u0027files\u0027,\n"
+            },
+            {
+              "path": "tools/check_aosp_license.py",
+              "range": {
+                "startLine": 95,
+                "startChar": 0,
+                "endLine": 96,
+                "endChar": 0
+              },
+              "replacement": "    files \u003d args.files\n"
+            },
+            {
+              "path": "tools/check_aosp_license.py",
+              "range": {
+                "startLine": 98,
+                "startChar": 0,
+                "endLine": 99,
+                "endChar": 0
+              },
+              "replacement": "    for file_path in files:\n"
+            }
+          ]
+        }
+      ],
+      "revId": "82ba8f2745247f78b568b99845a886f7d0bb0899",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ed19b612_55788492",
+        "filename": "tools/check_aosp_license.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-12-18T08:13:17Z",
+      "side": 1,
+      "message": "long options use kebab-case, not snake_case, when separating words",
+      "fixSuggestions": [
+        {
+          "fixId": "d80cc741_7d9c26c7",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "tools/check_aosp_license.py",
+              "range": {
+                "startLine": 80,
+                "startChar": 0,
+                "endLine": 81,
+                "endChar": 0
+              },
+              "replacement": "        \u0027--commit-hash\u0027,\n"
+            }
+          ]
+        }
+      ],
+      "revId": "82ba8f2745247f78b568b99845a886f7d0bb0899",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "37baf73d_a7e9fc6f",
+        "filename": "tools/check_aosp_license.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 90,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-12-18T08:13:17Z",
+      "side": 1,
+      "message": "missing return typing info",
+      "fixSuggestions": [
+        {
+          "fixId": "fc42da2d_8d997ee0",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "tools/check_aosp_license.py",
+              "range": {
+                "startLine": 90,
+                "startChar": 0,
+                "endLine": 91,
+                "endChar": 0
+              },
+              "replacement": "def main(argv: list[str]) -\u003e int:\n"
+            }
+          ]
+        }
+      ],
+      "revId": "82ba8f2745247f78b568b99845a886f7d0bb0899",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "436db97e_f77d5a79",
+        "filename": "tools/check_aosp_license.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 90,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-12-18T08:13:17Z",
+      "side": 1,
+      "message": "this requires Python 3.9+.  the codebase currently only requires Python 3.6.  the tricky part is that ToT repohooks is used with older branches, so i\u0027ve been conservative as to what versions this requires.  Ubuntu Bionic LTS only has Python 3.6, and it doesn\u0027t go EOL until 2030.\n\ni\u0027m not saying we need to limit ourselves to Python 3.6 until 2030, but we should have very specific needs to justify dropping users.  i don\u0027t think `list` vs `List` (from `typing` module) is sufficient.",
+      "range": {
+        "startLine": 90,
+        "startChar": 15,
+        "endLine": 90,
+        "endChar": 19
+      },
+      "revId": "82ba8f2745247f78b568b99845a886f7d0bb0899",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3b81fe46_97eb3bb3",
+        "filename": "tools/check_aosp_license.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-12-18T08:13:17Z",
+      "side": 1,
+      "message": "the return value of parse_args should be named `opts` so that `args` can be reserved for `*args` in func definitions",
+      "fixSuggestions": [
+        {
+          "fixId": "7070e3f5_d699eaf7",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "tools/check_aosp_license.py",
+              "range": {
+                "startLine": 93,
+                "startChar": 0,
+                "endLine": 96,
+                "endChar": 0
+              },
+              "replacement": "    opts \u003d parser.parse_args(argv)\n    commit_hash \u003d opts.commit_hash\n    file_paths \u003d opts.file_paths\n"
+            }
+          ]
+        }
+      ],
+      "revId": "82ba8f2745247f78b568b99845a886f7d0bb0899",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f967aaa5_f26704a2",
+        "filename": "tools/check_aosp_license.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-12-18T08:13:17Z",
+      "side": 1,
+      "message": "you use this once, so inline it\n\nyou should never use .find for bool checks.  Pythonic is to use native operators.",
+      "fixSuggestions": [
+        {
+          "fixId": "1156b9fc_e3173225",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "tools/check_aosp_license.py",
+              "range": {
+                "startLine": 101,
+                "startChar": 0,
+                "endLine": 103,
+                "endChar": 0
+              },
+              "replacement": "            if AOSP_LICENSE_SUBSTR in contents:\n"
+            }
+          ]
+        }
+      ],
+      "revId": "82ba8f2745247f78b568b99845a886f7d0bb0899",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "286a442b_35a89eba",
+        "filename": "tools/check_aosp_license.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 103,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-12-18T08:13:17Z",
+      "side": 1,
+      "message": "error messages must always be printed to stderr",
+      "fixSuggestions": [
+        {
+          "fixId": "ce110e16_19766efd",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "tools/check_aosp_license.py",
+              "range": {
+                "startLine": 103,
+                "startChar": 0,
+                "endLine": 104,
+                "endChar": 0
+              },
+              "replacement": "                print(f\u0027Malformed AOSP license in {file_path}\u0027, file\u003dsys.stderr)\n"
+            },
+            {
+              "path": "tools/check_aosp_license.py",
+              "range": {
+                "startLine": 105,
+                "startChar": 0,
+                "endLine": 106,
+                "endChar": 0
+              },
+              "replacement": "                print(f\u0027Missing AOSP license in {file_path}\u0027, file\u003dsys.stderr)\n"
+            }
+          ]
+        }
+      ],
+      "revId": "82ba8f2745247f78b568b99845a886f7d0bb0899",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b50bd5a8_8945f03a",
+        "filename": "tools/check_aosp_license.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 105,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-12-18T08:13:17Z",
+      "side": 1,
+      "message": "please reverse the error format so that things are prefixed.  it more standard and makes scanning easier.",
+      "fixSuggestions": [
+        {
+          "fixId": "4d368efb_808bb303",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "tools/check_aosp_license.py",
+              "range": {
+                "startLine": 103,
+                "startChar": 0,
+                "endLine": 104,
+                "endChar": 0
+              },
+              "replacement": "                print(f\u0027{file_path}: Malformed AOSP license\u0027)\n"
+            },
+            {
+              "path": "tools/check_aosp_license.py",
+              "range": {
+                "startLine": 105,
+                "startChar": 0,
+                "endLine": 106,
+                "endChar": 0
+              },
+              "replacement": "                print(f\u0027{file_path}: Missing AOSP license\u0027)\n"
+            }
+          ]
+        }
+      ],
+      "revId": "82ba8f2745247f78b568b99845a886f7d0bb0899",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "12040fed_1287404c",
+        "filename": "tools/check_aosp_license.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-12-18T08:13:17Z",
+      "side": 1,
+      "message": "one line it and invert the bool",
+      "range": {
+        "startLine": 107,
+        "startChar": 0,
+        "endLine": 109,
+        "endChar": 12
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "2f83a7cb_c6a6e22f",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "tools/check_aosp_license.py",
+              "range": {
+                "startLine": 107,
+                "startChar": 0,
+                "endLine": 110,
+                "endChar": 0
+              },
+              "replacement": "    return 0 if all_passed else 1\n"
+            }
+          ]
+        }
+      ],
+      "revId": "82ba8f2745247f78b568b99845a886f7d0bb0899",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
