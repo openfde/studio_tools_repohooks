@@ -16,6 +16,23 @@
       "message": "The pylint PREUPLOAD check failed for this file without my change. I bypassed the check.",
       "revId": "60026d89aa94e5bc0af831f48810a2aaa446c318",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "66d10d7e_1e5edd93",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3141861
+      },
+      "writtenOn": "2024-12-20T01:06:37Z",
+      "side": 1,
+      "message": "I had to skip pylint due to a local configuration issue?, see https://b.corp.google.com/issues/382098607#comment10\n\nHowever, this fixes the problem for me.",
+      "revId": "60026d89aa94e5bc0af831f48810a2aaa446c318",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
