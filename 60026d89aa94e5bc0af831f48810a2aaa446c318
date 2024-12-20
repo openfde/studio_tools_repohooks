@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "145746cb_e26e8d44",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3141861
+      },
+      "writtenOn": "2024-12-20T00:48:49Z",
+      "side": 1,
+      "message": "The pylint PREUPLOAD check failed for this file without my change. I bypassed the check.",
+      "revId": "60026d89aa94e5bc0af831f48810a2aaa446c318",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
