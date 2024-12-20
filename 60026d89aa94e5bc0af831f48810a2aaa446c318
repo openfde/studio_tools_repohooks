@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "6ebbe1a3_4bf8939c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2024-12-20T01:43:32Z",
+      "side": 1,
+      "message": "this project is \"repohooks\", so using that prefix doesn\u0027t make sense.  everything in here is repohooks.\n\n`check_aosp_license:` would be a more approriate scope.",
+      "revId": "60026d89aa94e5bc0af831f48810a2aaa446c318",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "145746cb_e26e8d44",
