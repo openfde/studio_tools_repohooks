@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9c30c897_4f93a263",
+        "filename": "tools/cpplint.py-update",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2025-02-12T21:29:35Z",
+      "side": 1,
+      "message": "the general guidance is to not update copyright dates for existing content.  since this is a rewrite inplace, i figured i\u0027d follow that rule.  it\u0027s basically a 1-to-1 port of the shell.",
+      "parentUuid": "2cebef46_7cbef5f5",
+      "range": {
+        "startLine": 2,
+        "startChar": 12,
+        "endLine": 2,
+        "endChar": 16
+      },
+      "revId": "7a4948f7b5f932bdc5aa6e959ed846db4a74f7cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d5fb36ea_2f38a5cc",
@@ -37,6 +61,30 @@
       "writtenOn": "2025-02-12T21:18:05Z",
       "side": 1,
       "message": "Can you add a comment explaining why we require this?",
+      "range": {
+        "startLine": 26,
+        "startChar": 6,
+        "endLine": 26,
+        "endChar": 37
+      },
+      "revId": "7a4948f7b5f932bdc5aa6e959ed846db4a74f7cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a79f2c09_1a81de0b",
+        "filename": "tools/cpplint.py-update",
+        "patchSetId": 1
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2025-02-12T21:29:35Z",
+      "side": 1,
+      "message": "in this particular case, how i used typing below.  other code is written to Python 3.6 as a baeline, but since this script is only run by devs directly and never by actual repohooks, we can force much newer.\n\ni\u0027ll add some general guidance in the README about this.",
+      "parentUuid": "d5fb36ea_2f38a5cc",
       "range": {
         "startLine": 26,
         "startChar": 6,
