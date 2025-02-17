@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3b1e81a7_1a532a9f",
+        "filename": "tools/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1318142
+      },
+      "writtenOn": "2025-02-17T02:27:45Z",
+      "side": 1,
+      "message": "```suggestion\n// limitations under the License.\n//\n\npackage {\n    default_applicable_licenses: [\"Android-Apache-2.0\"],\n}\n```",
+      "range": {
+        "startLine": 14,
+        "startChar": 0,
+        "endLine": 15,
+        "endChar": 2
+      },
+      "revId": "a1cbd6f8f5df25fa84d7dc9596c294562e389526",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
