@@ -104,6 +104,24 @@
       "parentUuid": "5cfa6110_7da51a4b",
       "revId": "325d858b2389743057799e57bd56ed1337b2c7d6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "018d7d1f_7ac65aab",
+        "filename": "tools/Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1307893
+      },
+      "writtenOn": "2025-02-20T09:14:45Z",
+      "side": 1,
+      "message": "Updated to use SPDX-license-identifier-BSD-3-Clause license.\n\nHi @weiwli@google.com, \n\nWhether I try to remove the `Apache License` in Android.bp or add content related to the `BSD License`(see patch set 4 aosp/3491530/4), I receive a message on Gerrit. Therefore, I kept the Apache License as it is, but as the owner mentioned, this file uses BSD-3. Is there a better way to change this setting?",
+      "parentUuid": "ee1b6984_9321aed7",
+      "revId": "325d858b2389743057799e57bd56ed1337b2c7d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
