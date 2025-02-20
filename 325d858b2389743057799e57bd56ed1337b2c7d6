@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "07a68b1f_e3823796",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1307893
+      },
+      "writtenOn": "2025-02-20T09:04:11Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "68ba2a40_d79ddb37",
+      "revId": "325d858b2389743057799e57bd56ed1337b2c7d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "707d5f42_c49f347d",
@@ -37,6 +55,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "9d433e41_6c605bc2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1307893
+      },
+      "writtenOn": "2025-02-20T09:04:11Z",
+      "side": 1,
+      "message": "This python_binary is not always built. It is only built when it is used by other modules.",
+      "parentUuid": "707d5f42_c49f347d",
+      "revId": "325d858b2389743057799e57bd56ed1337b2c7d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "5cfa6110_7da51a4b",
         "filename": "tools/Android.bp",
         "patchSetId": 3
@@ -48,6 +84,24 @@
       "writtenOn": "2025-02-19T04:50:18Z",
       "side": 1,
       "message": "cpplint is not Apache, it\u0027s Google BSD-3.  this might be a reasonable default, but shouldn\u0027t cpplint be set to the correct value ?",
+      "revId": "325d858b2389743057799e57bd56ed1337b2c7d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ee1b6984_9321aed7",
+        "filename": "tools/Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1307893
+      },
+      "writtenOn": "2025-02-20T09:04:11Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5cfa6110_7da51a4b",
       "revId": "325d858b2389743057799e57bd56ed1337b2c7d6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
