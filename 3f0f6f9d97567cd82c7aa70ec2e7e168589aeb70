@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "877f4372_52e089f5",
+        "filename": "tools/Android.bp",
+        "patchSetId": 5
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2025-02-20T15:36:38Z",
+      "side": 1,
+      "message": "it\u0027s messy ... tools/ doesn\u0027t have a consistent license.  it\u0027s per-tool.  so this should be named \"cpplint_tools_license\".\n\ni suspect we might have to restructure the code to use third_party/ subdirs to follow some Android guidelines, but i\u0027m not super familiar with these details.",
+      "revId": "3f0f6f9d97567cd82c7aa70ec2e7e168589aeb70",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
