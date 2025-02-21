@@ -34,6 +34,24 @@
       "parentUuid": "877f4372_52e089f5",
       "revId": "3f0f6f9d97567cd82c7aa70ec2e7e168589aeb70",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3356a70d_dd6740e4",
+        "filename": "tools/Android.bp",
+        "patchSetId": 5
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2025-02-21T04:00:26Z",
+      "side": 1,
+      "message": "my point wrt third_party/ was more a general policy, not one specific to Android.bp license handling\n\nif SPDX-license-identifier-BSD-3-Clause is allowed in general, then that\u0027s fine.  normally BSD requires attribution because it calls out a specific copyright holder as part of the license.",
+      "parentUuid": "3229e661_fe493ccf",
+      "revId": "3f0f6f9d97567cd82c7aa70ec2e7e168589aeb70",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
