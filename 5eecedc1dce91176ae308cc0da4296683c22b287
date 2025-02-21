@@ -16,6 +16,23 @@
       "message": "@iankaz@google.com could you please help review the LICENSE file added for cpplint.py?",
       "revId": "5eecedc1dce91176ae308cc0da4296683c22b287",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e9e0a1b6_c8d6076d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1307230
+      },
+      "writtenOn": "2025-02-21T14:08:10Z",
+      "side": 1,
+      "message": "Overriding lint, we are documenting an existing license.",
+      "revId": "5eecedc1dce91176ae308cc0da4296683c22b287",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
