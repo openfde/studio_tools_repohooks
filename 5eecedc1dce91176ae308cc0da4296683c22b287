@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f4324b95_d8004bb0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1318142
+      },
+      "writtenOn": "2025-02-21T05:53:19Z",
+      "side": 1,
+      "message": "@iankaz@google.com could you please help review the LICENSE file added for cpplint.py?",
+      "revId": "5eecedc1dce91176ae308cc0da4296683c22b287",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
