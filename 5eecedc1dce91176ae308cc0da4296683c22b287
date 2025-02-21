@@ -51,6 +51,24 @@
       "parentUuid": "f4324b95_d8004bb0",
       "revId": "5eecedc1dce91176ae308cc0da4296683c22b287",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0ae23507_f2e1cc0b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1307230
+      },
+      "writtenOn": "2025-02-21T16:38:48Z",
+      "side": 1,
+      "message": "If feasible we always prefer 3p code to live in external/* (on the Android side) - these licenses won\u0027t trigger in external/ as that\u0027s where we expect them. So for Chroome stuff that\u0027s somewhere in platform/external/chromium_org/third_party/*?",
+      "parentUuid": "4967dd8d_3eaa48ac",
+      "revId": "5eecedc1dce91176ae308cc0da4296683c22b287",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
