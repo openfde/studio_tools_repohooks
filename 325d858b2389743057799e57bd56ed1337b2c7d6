@@ -140,6 +140,24 @@
       "parentUuid": "ee1b6984_9321aed7",
       "revId": "325d858b2389743057799e57bd56ed1337b2c7d6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a4fb2c4a_eb57c8c7",
+        "filename": "tools/Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1318142
+      },
+      "writtenOn": "2025-02-21T05:49:55Z",
+      "side": 1,
+      "message": "I uploaded patchset 7 for this. File LICENSE is added for cpplint.py and its content is from cpplint.py which contains copyright and license information. The license module in Android.bp should point to the LICENSE file with license_text and should be used on the module directly.",
+      "parentUuid": "018d7d1f_7ac65aab",
+      "revId": "325d858b2389743057799e57bd56ed1337b2c7d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
