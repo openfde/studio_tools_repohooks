@@ -16,6 +16,24 @@
       "message": "it\u0027s messy ... tools/ doesn\u0027t have a consistent license.  it\u0027s per-tool.  so this should be named \"cpplint_tools_license\".\n\ni suspect we might have to restructure the code to use third_party/ subdirs to follow some Android guidelines, but i\u0027m not super familiar with these details.",
       "revId": "3f0f6f9d97567cd82c7aa70ec2e7e168589aeb70",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3229e661_fe493ccf",
+        "filename": "tools/Android.bp",
+        "patchSetId": 5
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1307893
+      },
+      "writtenOn": "2025-02-21T02:34:13Z",
+      "side": 1,
+      "message": "Thank you, I have changed the license name to `cpplint_tools_license` and only declared `cpplint` under this license.\n\nAs far as I know, there is no need to specifically move it to another directory. Each license can have its own `license_text`.\n\n1. Define license_text in Android.bp:\nIn this example, you can add license_text:[\"MY_LICENSE_TEXT\"] to cpplint_tools_license, as follows:\n```\nlicense {\n    name: \"cpplint_tools_license\",\n    visibility: [\":__subpackages__\"],\n    license_kinds: [\"SPDX-license-identifier-BSD-3-Clause\"],\n    license_text:[\"MY_LICENSE_TEXT\"]\n}\n```\n2. Add the content of `MY_LICENSE_TEXT`:\nSince I cannot currently find the specific content of the cpplint related license, I am using `SPDX-license-identifier-BSD-3-Clause` from `build/soong/licenses/Android.bp` as follows:\n```\nlicense_kind {\n    name: \"SPDX-license-identifier-BSD-3-Clause\",\n    conditions: [\"notice\"],\n    url: \"https://spdx.org/licenses/BSD-3-Clause.html\",\n}\n```\n\nIf you are aware of a more specific `license_text` for `cpplint`, or if its license is demonstrably different from the one at https://spdx.org/licenses/BSD-3-Clause.html, could you please provide it to me?  This would allow me to create a `LICENSE` file and include the correct license information within it.",
+      "parentUuid": "877f4372_52e089f5",
+      "revId": "3f0f6f9d97567cd82c7aa70ec2e7e168589aeb70",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
