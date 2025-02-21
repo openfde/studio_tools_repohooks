@@ -69,6 +69,24 @@
       "parentUuid": "4967dd8d_3eaa48ac",
       "revId": "5eecedc1dce91176ae308cc0da4296683c22b287",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a34ac9fc_8de664a0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2025-02-21T17:05:27Z",
+      "side": 1,
+      "message": "repohooks is a bit tricky in that it\u0027s not Android-only which is why uncommon tools are vendored into tools/.  it\u0027s designed to be usable with other repo (non-Android) users out of the box.\n\ni wonder if we should forklift the project out of Android entirely and to Gerrit.",
+      "parentUuid": "0ae23507_f2e1cc0b",
+      "revId": "5eecedc1dce91176ae308cc0da4296683c22b287",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
