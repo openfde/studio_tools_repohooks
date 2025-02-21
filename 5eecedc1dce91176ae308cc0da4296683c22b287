@@ -33,6 +33,24 @@
       "message": "Overriding lint, we are documenting an existing license.",
       "revId": "5eecedc1dce91176ae308cc0da4296683c22b287",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4967dd8d_3eaa48ac",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2025-02-21T16:31:34Z",
+      "side": 1,
+      "message": "i can try reorganizing this tree into third_party/$project/ to try and help",
+      "parentUuid": "f4324b95_d8004bb0",
+      "revId": "5eecedc1dce91176ae308cc0da4296683c22b287",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
