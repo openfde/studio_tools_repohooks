@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f71118f5_6fe5d2fd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 9
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2025-02-26T22:52:23Z",
+      "side": 1,
+      "message": "hmm, i\u0027m wondering if we should take a different approach here.  manifests typically don\u0027t branch this repo, they track HEAD.  so landing changes in here will show up in old Android releases, and if we\u0027re using them at build/test time, break older releases when linting rules/etc... change.",
+      "revId": "dfda9bcf07fbab25efe44fe603f6ebe9ed643ea7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
