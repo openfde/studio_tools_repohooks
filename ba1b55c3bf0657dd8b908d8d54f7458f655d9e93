@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "59976751_b6f8061b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2025-03-05T17:36:22Z",
+      "side": 1,
+      "message": "i\u0027m not sure if we need to pull out https://r.android.com/3496710 too.  let\u0027s see what presubmit thinks.",
+      "revId": "ba1b55c3bf0657dd8b908d8d54f7458f655d9e93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
