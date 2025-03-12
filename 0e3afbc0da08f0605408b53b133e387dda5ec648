@@ -98,6 +98,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "4e620c3e_0cbda871",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2025-03-12T15:26:20Z",
+      "side": 1,
+      "message": "repohooks is not specific to Android\n\nonce we have cpplint in the tree, we can configure repohooks to use that copy at preupload time:\nhttps://android.googlesource.com/platform/manifest/+/refs/heads/main/GLOBAL-PREUPLOAD.cfg\n\nso the bundled copy wouldn\u0027t be used in Android manifests.",
+      "parentUuid": "0b5ec74c_06ba69b4",
+      "range": {
+        "startLine": 13,
+        "startChar": 0,
+        "endLine": 15,
+        "endChar": 13
+      },
+      "revId": "0e3afbc0da08f0605408b53b133e387dda5ec648",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "23e35521_4b635ba3",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 4
