@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "a59ee62c_c5577435",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1307893
+      },
+      "writtenOn": "2025-03-12T05:01:42Z",
+      "side": 1,
+      "message": "Thanks for the clarification! I\u0027ve updated the change description to reflect that repohooks is intended to be used in its latest version, even in older branches, and to better highlight the remaining cpplint versioning issue.",
+      "parentUuid": "dabc2ce4_353c6d06",
+      "range": {
+        "startLine": 13,
+        "startChar": 0,
+        "endLine": 15,
+        "endChar": 13
+      },
+      "revId": "0e3afbc0da08f0605408b53b133e387dda5ec648",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "23e35521_4b635ba3",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 4
