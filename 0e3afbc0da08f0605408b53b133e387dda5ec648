@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "23e35521_4b635ba3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2025-03-12T04:32:40Z",
+      "side": 1,
+      "message": "this avoids one of the failure modes (incompatible blueprint settings), but not the other (incompatible cpplint versions).  we need to import cpplint into the tree as a dedicated/separate project that can be versioned as part of each manifest.  repohooks ToT is used directly in old branches, and thus needs to stay compatible, which means it cannot be used as a source for build tools.\n\nsee b/400992229 for getting cpplint imported into the Android hosts, then we can add it to the manifest, then you can add bp files with proper license tags, and depend on that for build time tooling.",
+      "revId": "0e3afbc0da08f0605408b53b133e387dda5ec648",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
