@@ -3,6 +3,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "dabc2ce4_353c6d06",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1040868
+      },
+      "writtenOn": "2025-03-12T04:33:43Z",
+      "side": 1,
+      "message": "this statement is incorrect.  thie is the intention of repohooks: use the latest version even in old manifests.  we do not want it branched.",
+      "range": {
+        "startLine": 13,
+        "startChar": 0,
+        "endLine": 15,
+        "endChar": 13
+      },
+      "revId": "0e3afbc0da08f0605408b53b133e387dda5ec648",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "23e35521_4b635ba3",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 4
