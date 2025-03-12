@@ -122,6 +122,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "b26bdadc_275d44ad",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 3495086
+      },
+      "writtenOn": "2025-03-12T15:28:00Z",
+      "side": 1,
+      "message": "Perfect, thanks for confirming.",
+      "parentUuid": "4e620c3e_0cbda871",
+      "range": {
+        "startLine": 13,
+        "startChar": 0,
+        "endLine": 15,
+        "endChar": 13
+      },
+      "revId": "0e3afbc0da08f0605408b53b133e387dda5ec648",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "23e35521_4b635ba3",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 4
