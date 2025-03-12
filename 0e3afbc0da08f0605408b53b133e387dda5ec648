@@ -74,6 +74,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "0b5ec74c_06ba69b4",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 3495086
+      },
+      "writtenOn": "2025-03-12T15:13:07Z",
+      "side": 1,
+      "message": "Mike, are you saying that you don\u0027t think repohooks should be able to invoke cpplint from within the tree once it\u0027s imported as an external, or just that it shouldn\u0027t be the mechanism for exposing cpplint to make it available? The latter seems reasonable, but if you mean the former I\u0027d have questions about why repohooks shouldn\u0027t be able to support that (even if maybe it\u0027s not possible today and would require feature work that might not be prioritized anytime soon).",
+      "parentUuid": "fff0e544_28554969",
+      "range": {
+        "startLine": 13,
+        "startChar": 0,
+        "endLine": 15,
+        "endChar": 13
+      },
+      "revId": "0e3afbc0da08f0605408b53b133e387dda5ec648",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "23e35521_4b635ba3",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 4
