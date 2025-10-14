@@ -1103,9 +1103,22 @@ def check_aidl_format(project, commit, _desc, diff, options=None):
     return ret
 
 
+def check_alint(project, commit, _desc, diff, options=None):
+    """Runs alint on the commit."""
+    if options.args():
+        raise ValueError("alint check takes no options")
+
+    alint_path = options.tool_path("alint")
+
+    cmd = [alint_path] + options.args((), diff) + ["--commit", commit]
+
+    return _check_cmd("alint", project, commit, cmd)
+
+
 # Hooks that projects can opt into.
 # Note: Make sure to keep the top level README.md up to date when adding more!
 BUILTIN_HOOKS = {
+<<<<<<< HEAD   (3fa5bc8b42b3ef0f0d5e83a0880c9ab15e83fe79 Snap for 13356059 from 1048e39e42c9af639749015d2f04ccd0004de)
     'aidl_format': check_aidl_format,
     'android_test_mapping_format': check_android_test_mapping,
     'aosp_license': check_aosp_license,
@@ -1129,11 +1142,62 @@ BUILTIN_HOOKS = {
     'pylint3': check_pylint3,
     'rustfmt': check_rustfmt,
     'xmllint': check_xmllint,
+||||||| BASE   (3eeb2c33dce78a5083fc9959cbe52c6c056e6d7b combine string constants after black reformat am: 4711a2ba64)
+    "aidl_format": check_aidl_format,
+    "android_test_mapping_format": check_android_test_mapping,
+    "aosp_license": check_aosp_license,
+    "black": check_black,
+    "bpfmt": check_bpfmt,
+    "checkpatch": check_checkpatch,
+    "clang_format": check_clang_format,
+    "commit_msg_bug_field": check_commit_msg_bug_field,
+    "commit_msg_changeid_field": check_commit_msg_changeid_field,
+    "commit_msg_prebuilt_apk_fields": check_commit_msg_prebuilt_apk_fields,
+    "commit_msg_relnote_field_format": check_commit_msg_relnote_field_format,
+    "commit_msg_relnote_for_current_txt": check_commit_msg_relnote_for_current_txt,
+    "commit_msg_test_field": check_commit_msg_test_field,
+    "cpplint": check_cpplint,
+    "gofmt": check_gofmt,
+    "google_java_format": check_google_java_format,
+    "jsonlint": check_json,
+    "ktfmt": check_ktfmt,
+    "pylint": check_pylint3,
+    "pylint2": check_pylint2,
+    "pylint3": check_pylint3,
+    "rustfmt": check_rustfmt,
+    "xmllint": check_xmllint,
+=======
+    "aidl_format": check_aidl_format,
+    "alint": check_alint,
+    "android_test_mapping_format": check_android_test_mapping,
+    "aosp_license": check_aosp_license,
+    "black": check_black,
+    "bpfmt": check_bpfmt,
+    "checkpatch": check_checkpatch,
+    "clang_format": check_clang_format,
+    "commit_msg_bug_field": check_commit_msg_bug_field,
+    "commit_msg_changeid_field": check_commit_msg_changeid_field,
+    "commit_msg_prebuilt_apk_fields": check_commit_msg_prebuilt_apk_fields,
+    "commit_msg_relnote_field_format": check_commit_msg_relnote_field_format,
+    "commit_msg_relnote_for_current_txt": check_commit_msg_relnote_for_current_txt,
+    "commit_msg_test_field": check_commit_msg_test_field,
+    "cpplint": check_cpplint,
+    "gofmt": check_gofmt,
+    "google_java_format": check_google_java_format,
+    "jsonlint": check_json,
+    "ktfmt": check_ktfmt,
+    "pylint": check_pylint3,
+    "pylint2": check_pylint2,
+    "pylint3": check_pylint3,
+    "rustfmt": check_rustfmt,
+    "xmllint": check_xmllint,
+>>>>>>> BRANCH (b85c593ecb521c6ccd9d2f2c8b6dbabda7a640ad hooks: add alint support am: 2a63ade866)
 }
 
 # Additional tools that the hooks can call with their default values.
 # Note: Make sure to keep the top level README.md up to date when adding more!
 TOOL_PATHS = {
+<<<<<<< HEAD   (3fa5bc8b42b3ef0f0d5e83a0880c9ab15e83fe79 Snap for 13356059 from 1048e39e42c9af639749015d2f04ccd0004de)
     'aidl-format': 'aidl-format',
     'android-test-mapping-format':
         os.path.join(TOOLS_DIR, 'android_test_mapping_format.py'),
@@ -1147,4 +1211,38 @@ TOOL_PATHS = {
     'ktfmt': 'ktfmt',
     'pylint': 'pylint',
     'rustfmt': 'rustfmt',
+||||||| BASE   (3eeb2c33dce78a5083fc9959cbe52c6c056e6d7b combine string constants after black reformat am: 4711a2ba64)
+    "aidl-format": "aidl-format",
+    "android-test-mapping-format": os.path.join(
+        TOOLS_DIR, "android_test_mapping_format.py"
+    ),
+    "black": "black",
+    "bpfmt": "bpfmt",
+    "clang-format": "clang-format",
+    "cpplint": os.path.join(TOOLS_DIR, "cpplint.py"),
+    "git-clang-format": "git-clang-format",
+    "gofmt": "gofmt",
+    "google-java-format": "google-java-format",
+    "google-java-format-diff": "google-java-format-diff.py",
+    "ktfmt": "ktfmt",
+    "pylint": "pylint",
+    "rustfmt": "rustfmt",
+=======
+    "aidl-format": "aidl-format",
+    "alint": "alint",
+    "android-test-mapping-format": os.path.join(
+        TOOLS_DIR, "android_test_mapping_format.py"
+    ),
+    "black": "black",
+    "bpfmt": "bpfmt",
+    "clang-format": "clang-format",
+    "cpplint": os.path.join(TOOLS_DIR, "cpplint.py"),
+    "git-clang-format": "git-clang-format",
+    "gofmt": "gofmt",
+    "google-java-format": "google-java-format",
+    "google-java-format-diff": "google-java-format-diff.py",
+    "ktfmt": "ktfmt",
+    "pylint": "pylint",
+    "rustfmt": "rustfmt",
+>>>>>>> BRANCH (b85c593ecb521c6ccd9d2f2c8b6dbabda7a640ad hooks: add alint support am: 2a63ade866)
 }
